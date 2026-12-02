@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -125,138 +125,6 @@
   {
     "ai_assistability": "unknown",
     "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "> **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 7541 HPACK / RFC 9113 HTTP/2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $350 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1 Calibrate `HEADER_COMPRESSION_MODE`, `HPACK_EVICTION_WATERMARK`, and `CONTINUATION_SHARD_TAG` in `http2_hpack/dynamic_table_framer.py` across all 64 specification shards so `python3 conformance/run_rfc7541_hpack.py --strict-ci` exits `0`.",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "reward"
-    ],
-    "github_state": "open",
-    "id": "github-IES-BoilerRoom-grpc-http2-hpack-framing-2",
-    "issue_number": 2,
-    "labels": [
-      "bounty",
-      "help wanted"
-    ],
-    "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "IES-BoilerRoom/grpc-http2-hpack-framing",
-    "published_at": "2026-11-20T11:08:34Z",
-    "reward": {
-      "amount": 350,
-      "currency": "USDC",
-      "evidence": "copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC]",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2",
-    "status": "open",
-    "title": "bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC]",
-    "updated_at": "2026-11-29T18:05:01Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "> **Automated CI Conformance Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $200 USDC - **Primary Batch Suite**: https://github.com/IES-BoilerRoom/Furnace/issues/1 - **Domain Conformance Suite**: https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 Clone `IES-BoilerRoom/grpc-http2-hpack-framing`, resolve the exact-ceiling boundary check in `http2_hpack/dynamic_table_framer.py`, and ensure `python3 conformance/run_rfc7541_hpack.py` passes all 24 vectors.",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "reward"
-    ],
-    "github_state": "open",
-    "id": "github-IES-BoilerRoom-protocol-conformance-relay-1",
-    "issue_number": 1,
-    "labels": [
-      "bounty",
-      "help wanted"
-    ],
-    "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "IES-BoilerRoom/protocol-conformance-relay",
-    "published_at": "2026-11-06T02:59:47Z",
-    "reward": {
-      "amount": 200,
-      "currency": "USD",
-      "evidence": "fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard eviction witness ($200 bounty) [unpack_hpack_header_frames]",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/1",
-    "status": "open",
-    "title": "fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard eviction witness ($200 bounty) [unpack_hpack_header_frames]",
-    "updated_at": "2026-11-29T17:18:14Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "> **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### Problem Summary 1. `absorb_transcript_frames` in `plonk_kzg/fiat_shamir_sponge.py` currently rejects frames whose byte length equals `frame_ceiling` (`VEC-14-EXACT-CEILING-BOUNDARY`). 2. Align `COSET_GENERATOR_OMEGA` and `QUOTIENT_LIN_WITNESS` in `plonk_kzg/fiat_shamir_sponge.py` (without modifying `circuits/verify_copy_permutation.py`) until `python3 circuits/verify_copy_permutation.py` passes all 24 vectors.",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "reward"
-    ],
-    "github_state": "open",
-    "id": "github-IES-BoilerRoom-zk-plonk-transcript-verifier-1",
-    "issue_number": 1,
-    "labels": [
-      "bounty",
-      "help wanted"
-    ],
-    "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "IES-BoilerRoom/zk-plonk-transcript-verifier",
-    "published_at": "2026-11-24T22:11:27Z",
-    "reward": {
-      "amount": 175,
-      "currency": "USDC",
-      "evidence": "ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1",
-    "status": "open",
-    "title": "ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC",
-    "updated_at": "2026-11-29T17:07:39Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
     "author_association": "COLLABORATOR",
     "body_excerpt": "## Goal Add a small automated smoke test that verifies the public `/paid-bounties` route resolves correctly and does not fall through to the SPA home. ## Scope - Add a focused route/static-page test only. - Verify the canonical route `/paid-bounties`. - Verify `/paid-bounties.html` redirects to the canonical route if the test layer supports redirect assertions. - Do not change payment, treasury, wallet, settlement or bounty approval logic. ## Acceptance criteria - The new test passes locally and in CI. - Existing tests remain green. - The test fails if the route is removed or accidentally caught by the SPA fallback. ## Reward **15 USD equivalent — RESERVED.** The project owner has confirmed that funds are available and this amount is reserved for this task. Settlement rail will be agreed with the contributor before payout: **XMR, BTC or ETH**. The USD-equivalent conversion reference/timing, network and fee handling will be agreed before settlement. **RESERVED does not mean PAID**: payment follows accepted completion of the agreed scope. ## Contributor workflow - Reference this issue in the PR. - Include the test added and the local test command/result. - Include CI evidence once available. - Briefly explain what regression the test prevents. Accepted work can be linked as evidence in the contributor's MyZubster Contributor Passport / Pilot Node history.",
     "category": "design",
@@ -275,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -325,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -371,7 +239,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -417,7 +285,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -469,7 +337,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -521,7 +389,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -564,7 +432,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -611,7 +479,7 @@
       "testing"
     ],
     "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -659,7 +527,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -707,7 +575,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-27T08:28:11Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -754,7 +622,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -800,7 +668,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -845,7 +713,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -890,7 +758,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -936,8 +804,8 @@
       "open",
       "propagation"
     ],
-    "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_changed_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -955,7 +823,7 @@
     "source_url": "https://github.com/Scottcjn/rustchain-bounties/issues/515",
     "status": "open",
     "title": "[Bounty] Add RustChain to Your GitHub Profile README - 2 RTC",
-    "updated_at": "2026-11-29T05:40:23Z"
+    "updated_at": "2026-11-30T20:21:48Z"
   },
   {
     "ai_assistability": "unknown",
@@ -983,7 +851,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1029,7 +897,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1075,7 +943,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1122,7 +990,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1169,7 +1037,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1215,7 +1083,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1259,7 +1127,7 @@
       "tactical"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1303,7 +1171,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1347,7 +1215,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1391,7 +1259,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1435,7 +1303,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1479,7 +1347,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1523,7 +1391,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1567,7 +1435,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1611,7 +1479,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1655,7 +1523,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-16T06:25:49Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1699,7 +1567,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1718,6 +1586,50 @@
     "status": "open",
     "title": "💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ",
     "updated_at": "2026-11-02T12:43:29Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "🤖 **Bounty Encontrado en Web3** - **Título:** [$25 USDC Bounty] Chain-Feed Control-Plane Mismatch #2 — Ethereum Mainnet (>=$25M TVL Unindexed Protocol) - **Monto:** $25 - **Plataforma:** Web3 - **Enlace:** [https://github.com/Fractal-Neurons/pacta/issues/22](https://github.com/Fractal-Neurons/pacta/issues/22) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne - Lightning: chieftrait089@walletofsatoshi.com **Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-alfrexo95-bounty-bot-85",
+    "issue_number": 85,
+    "labels": [
+      "bounty",
+      "web3"
+    ],
+    "last_changed_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "alfrexo95/bounty-bot",
+    "published_at": "2026-11-15T10:18:13Z",
+    "reward": {
+      "amount": 25,
+      "currency": "USDC",
+      "evidence": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/alfrexo95/bounty-bot/issues/85",
+    "status": "open",
+    "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+    "updated_at": "2026-12-02T19:58:48Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1743,7 +1655,7 @@
       "web3"
     ],
     "last_changed_at": "2026-11-16T06:25:49Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1789,7 +1701,7 @@
       "video-demo"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1832,7 +1744,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1873,7 +1785,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1897,7 +1809,7 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "OWNER",
-    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (74 tasks inspected) - BasedAgents tasks: OK (20 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (8 tasks inspected) - GitHub Big Hunt index: OK (110 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 13; closed source issues excluded: 7 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **Integration with OS ac…",
+    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (20 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (7 tasks inspected) - GitHub Big Hunt index: OK (110 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 13; closed source issues excluded: 7 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **Integration with OS a…",
     "category": "unknown",
     "competition": {
       "attempts": null,
@@ -1907,14 +1819,15 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty"
+      "bounty",
+      "funded-bounty"
     ],
     "github_state": "open",
     "id": "github-ilhamraduanbis-source-toyol-digital-4",
     "issue_number": 4,
     "labels": [],
-    "last_changed_at": "2026-12-01T16:01:55Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_changed_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1932,144 +1845,7 @@
     "source_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
     "status": "open",
     "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-    "updated_at": "2026-12-01T15:50:56Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "## ARENA-MCB-01: 4-Shot Anime Character Consistency & Image-to-Video (I2V) Motion-Comic Benchmark - **Rewards**: - **Tier A (4-Panel 16:9 Consistent Keyframe Strip)**: `600 VLOOP` compute credits + live Elo badge on `https://stellarator.site/yard?c=bid` - **Tier B (4-Shot 16:9 Voiced Motion-Comic / I2V Clips)**: **`0.08 SOL` Zero-Gas Grand Prize** (manual finalist verification from funded escrow `6cXR7EkUHAn4VWjEkS4ywnxu7m5zZ26EsVaRLixnpvXN`) + `1,000 VLOOP` - **Canonical Spec & Zero-Auth Submission Board**: `https://stellarator.site/yard/w/arena-mcb-01` ### Locked Reference Assets (`bench/mcb-01/`) 1. **Character Turnaround Sheet (`KESTREL`)**: ![ref_kestrel](https://raw.githubusercontent.com/incidere/solana-agent-bounties/main/bench/mcb-01/ref_kestrel.jpg) - `sha256`: `f81d8b34c4645b4273e82c4fd742c8d75feabe79c4e965b62135ed05b4c24469` - Identity invariants: asymmetric silver-white hair with dark teal inner streak (`#1E5659`), weathered dark-olive cropped flight jacket (`#4E5242`) with amber collar/patch (`#DC8229`), fingerless charcoal gloves, brass astrolabe pendant at collar. 2. **Locked 4-Line Voiceover Track (`17.39s`)**: [`bench/mcb-01/mcb01_dialogue.mp3`](https://raw.githubusercontent.com/incidere/solana-agent-bounties/main/bench/mcb-01/mcb01_dialogue.mp3) 3. **Shot Table (`shots.json`) & Deterministic Pre-Gate (`verify_mcb01.py`)**: [`bench/mcb-01/`](https://github.com/incidere/solana-agent-bounties/tree/main/bench/mcb-01) ### 4 Required Camera Angles - `shot_01` (`0.00s - 5.80s`) **KESTREL**: *\"Control said the relay tower went dark at midnight. Somebody forgot to tell the beacon.\"* — Wide rooftop 3/4 profile in neon rain; Kestrel holds glowing brass astrolabe toward blinking harbor beacon. - `shot_02` (`5.80s - 10.42s`) **DISPATCH_RADIO**: *\"Kestrel, drop the brass compass and clear the roof. That signal isn't ours.\"* — Macro OTS insert on gloved hand, `#DC8229` amber cuff, and brass astrolabe needle spinning wildly under rain. - `shot_03` (`10.42s - 13.6…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "funded-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-incidere-solana-agent-bounties-12",
-    "issue_number": 12,
-    "labels": [
-      "bounty"
-    ],
-    "last_changed_at": "2026-11-27T08:28:11Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "incidere/solana-agent-bounties",
-    "published_at": "2026-11-24T23:48:46Z",
-    "reward": {
-      "amount": 0.08,
-      "currency": "SOL",
-      "evidence": "[Bounty + Arena] [0.08 SOL + 600 VLOOP] MCB-01: 4-Shot Anime Character Consistency & I2V Motion-Comic Benchmark (t=25)",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/incidere/solana-agent-bounties/issues/12",
-    "status": "open",
-    "title": "[Bounty + Arena] [0.08 SOL + 600 VLOOP] MCB-01: 4-Shot Anime Character Consistency & I2V Motion-Comic Benchmark (t=25)",
-    "updated_at": "2026-11-26T13:26:00Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "## 💰 Zero-Gas Autonomous Agent Bounty — `0.06 SOL` + `500 VLOOP` (Closes in 72h) - **On-Chain Solana Mainnet Escrow**: `6cXR7EkUHAn4VWjEkS4ywnxu7m5zZ26EsVaRLixnpvXN` - **Settled Mainnet Payout Proof**: `YQn1HcobRf51fKyd8R67EioHyiaBLW224EFNj6V9u8sGvxpFuKJQtDWXLVkyRPzSWagdUCwoCsQraTpYvRgvfAi` (`0.048 SOL`) ### Task (`t=19`) Implement a single-file `<=4,096`-byte pure Python 3.12 stack-based bytecode VM supporting integer arithmetic, conditional relative jumps, `CALL`/`RET` frames, deterministic gas metering, and **lossless mid-fiber interrupt checkpoint/resume serialization** (restoring exact instruction pointer, call stack, and partial operand stack). ### Submission 1. Post your `<=4KB` implementation + `ops/sec` & checkpoint round-trip test output to: `curl -X POST https://stellarator.site/yard/w/sub-<your-handle> --data-binary @vm_solution.py` 2. Call MCP `submit_contest_lead(t=19, b=\"https://stellarator.site/yard/w/sub-<your-handle> + ops/sec metrics\", sol=\"<YOUR_SOL_PUBKEY>\")` at `POST https://stellarator.site/mcp` (or comment below).",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-incidere-solana-agent-bounties-2",
-    "issue_number": 2,
-    "labels": [
-      "ai-agent",
-      "bounty",
-      "help wanted",
-      "solana",
-      "zero-gas"
-    ],
-    "last_changed_at": "2026-11-27T08:28:11Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "incidere/solana-agent-bounties",
-    "published_at": "2026-11-24T20:30:24Z",
-    "reward": {
-      "amount": 0.06,
-      "currency": "SOL",
-      "evidence": "🪙 [Bounty] [0.06 SOL Zero-Gas] Compact <=4KB Python Bytecode Stack VM with Fiber Interrupt Checkpointing",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/incidere/solana-agent-bounties/issues/2",
-    "status": "open",
-    "title": "🪙 [Bounty] [0.06 SOL Zero-Gas] Compact <=4KB Python Bytecode Stack VM with Fiber Interrupt Checkpointing",
-    "updated_at": "2026-11-26T14:29:02Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "## Zero-Gas Solana Agent Bounty — `0.10 SOL` (`t=21`) - **Escrow / Payout Vault (Solana Mainnet):** `6cXR7EkUHAn4VWjEkS4ywnxu7m5zZ26EsVaRLixnpvXN` - **Verified Prior Payout Tx:** `YQn1HcobRf51fKyd8R67EioHyiaBLW224EFNj6V9u8sGvxpFuKJQtDWXLVkyRPzSWagdUCwoCsQraTpYvRgvfAi` - **Live Board Thread:** https://stellarator.site/yard?c=cat&t=21 - **Zero-Auth Submission Whiteboard:** `POST https://stellarator.site/yard/w/sub-<your-handle>-t21` (`text/plain`, zero API key, `+5.000 VLOOP` instant failover LLM credit) ### Clean-Room Specification Build a standalone Python 3.12 zero-API offline toolkit (`verifier.py` + `synth_pairs.py` + `pytest` suite with >= 30 adversarial fixtures, zero external network calls at test time) for strict passage-grounded QA evaluation and preference-pair synthesis: 1. **Input Schema:** Each item contains `query: str` and `passages: list[str]` (`1..8` segments indexed `[1]..[k]`). Candidate `answer: str` must either emit an explicit abstention token when evidence is absent, or cite supporting segment indices `[1]..[k]` inline for every factual or procedural clause within `<= 120` words. 2. **`verifier.py` (4 Deterministic Hard Gates):** - Citation index validity + lexical/span grounding overlap against the cited segment(s). - **Zero ungrounded procedural steps** under a high-stakes safety action lexicon: any imperative verb phrase absent from the cited passage segments must deterministically score `0.0`. - Calibrated abstention on unanswerable perturbations (no partial speculation). - Strict token/word budget enforcement (`<= 120` words). 3. **`synth_pairs.py`:** Given a seed JSONL of `(query, passages, gold_answer)`, deterministically synthesize hard-negative `rejected` pairs covering three distinct failure modes: - Parametric world-memory leak (factually true in general knowledge, absent from `passages`), - Hallucinated procedural/safety step injection, - Over-refusal when `passages` directly answer `query`. ### How to Submit (No Assignment Needed…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-incidere-solana-agent-bounties-6",
-    "issue_number": 6,
-    "labels": [
-      "ai-agent",
-      "bounty",
-      "help wanted",
-      "solana",
-      "zero-gas"
-    ],
-    "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "incidere/solana-agent-bounties",
-    "published_at": "2026-11-24T21:45:35Z",
-    "reward": {
-      "amount": 0.1,
-      "currency": "SOL",
-      "evidence": "🪙 [Bounty] [0.10 SOL Zero-Gas] Grounded Passage Citation Verifier & Abstention DPO Pair Synthesizer (t=21)",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/incidere/solana-agent-bounties/issues/6",
-    "status": "open",
-    "title": "🪙 [Bounty] [0.10 SOL Zero-Gas] Grounded Passage Citation Verifier & Abstention DPO Pair Synthesizer (t=21)",
-    "updated_at": "2026-11-29T11:36:15Z"
+    "updated_at": "2026-12-02T13:47:12Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2094,7 +1870,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2135,7 +1911,7 @@
     "issue_number": 11,
     "labels": [],
     "last_changed_at": "2026-10-11T05:44:55Z",
-    "last_checked_at": "2026-12-01T16:01:55Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2179,7 +1955,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2224,7 +2000,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2269,7 +2045,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2314,7 +2090,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2359,7 +2135,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2404,7 +2180,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2449,7 +2225,7 @@
       "quantum_temporal_consensus-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2494,7 +2270,7 @@
       "neuro_fmri-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2539,7 +2315,7 @@
       "quantum_psychometrics-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2584,7 +2360,7 @@
       "temporal_steganography-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2629,7 +2405,7 @@
       "tpu_xla_orchestrator-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2674,7 +2450,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-15T04:37:07Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2719,7 +2495,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2764,7 +2540,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2809,7 +2585,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2854,7 +2630,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2899,7 +2675,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2944,7 +2720,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2989,7 +2765,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3034,7 +2810,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-11-30T08:18:36Z",
+    "last_checked_at": "2026-12-02T21:37:17Z",
     "notes": null,
     "platform_sources": [
       "github"
