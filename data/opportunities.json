@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -236,10 +236,11 @@
       "bounty",
       "enhancement",
       "🎯 Bot-Score: 95-100% [Confirmed-AI]",
-      "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
+      "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
+      "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
-    "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_changed_at": "2026-12-04T01:03:47Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -257,7 +258,7 @@
     "source_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/71",
     "status": "open",
     "title": "[Bounty $1,150] perf(automation): share static canvas seed and batch nonce across worker profiles in src/automation_session_guard.py",
-    "updated_at": "2026-11-11T20:03:03Z"
+    "updated_at": "2026-12-03T10:04:00Z"
   },
   {
     "ai_assistability": "unknown",
@@ -282,10 +283,11 @@
       "bounty",
       "bug",
       "🎯 Bot-Score: 95-100% [Confirmed-AI]",
-      "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
+      "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
+      "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
-    "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_changed_at": "2026-12-04T01:03:47Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -303,7 +305,7 @@
     "source_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/72",
     "status": "open",
     "title": "[Bounty $1,050] fix(affiliate): override attribution click_id on zero-second game tick cooldown in src/automation_session_guard.py",
-    "updated_at": "2026-11-10T10:42:03Z"
+    "updated_at": "2026-12-03T10:04:01Z"
   },
   {
     "ai_assistability": "unknown",
@@ -337,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -389,7 +391,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -432,7 +434,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -451,6 +453,55 @@
     "status": "open",
     "title": "[BOUNTY: 7 RTC] Design Map Objects / Props for Xonotic RustChain Arena",
     "updated_at": "2026-11-07T02:24:33Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## The gap — 25 RTC Every node monitor in `Scottcjn/Rustchain` decides \"up\" from the HTTP status code. If a node's host is replaced by something unrelated that answers **200 on every path** (a single-page app, a hosting parking page, a captive portal), the monitors report it healthy forever. This is not hypothetical: an external attestation node's IP was repurposed to serve an unrelated SPA, `/health` and `/epoch` both returned 200 with HTML, and the status page kept it green for weeks. Where the code stands today (all on `main`): | Monitor | What it does with a 200 + non-JSON body | |---|---| | `status/status_server.py` `check_node()` ~L77 | `except ValueError: data = {}` → returns **`\"up\": True`** with `version: \"unknown\"` | | `health-dashboard/server.py` `check_node_health()` ~L245 | `response.json()` raises → generic `error` path; never says *why* | | `monitoring/rustchain-exporter.py` `fetch_json()` | returns `None` → `rustchain_node_health` gauge is **not updated**, so it keeps the last value (1) | | `tools/node_health_monitor.py` | polls `/health`, alerts on down/recovery, no body validation | | `tools/node-health-cli/node_health.py` ~L125 | reads `ok` but a missing key is just `False` with no distinct \"impostor\" state | Five copies of the same probe, five different failure modes, none of them checks that the thing answering is a RustChain node. ## Deliverable A PR to `Scottcjn/Rustchain` that adds **one** shared validator and makes all five monitors use it: 1. `monitoring/node_probe.py` (or similar, stdlib-only, Python 3.9+): `probe_health(url, timeout) -> ProbeResult` with a result state that is one of at least `up`, `down`, `impostor`, `degraded`, `unreachable`. `impostor` means: HTTP 200 but the body is not JSON, or is JSON without `ok`/`version`/`uptime_s`, or `Content-Type` is `text/html`. `degraded` covers a real node that reports `ok: false`, `db_rw: false`, or `tip_age_slots` above a threshold. 2. Each of the five monitors imports it (or vendors the…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "funded-bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Scottcjn-rustchain-bounties-17180",
+    "issue_number": 17180,
+    "labels": [
+      "bounty",
+      "code",
+      "hardening",
+      "open",
+      "standard"
+    ],
+    "last_changed_at": "2026-12-04T01:03:47Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Scottcjn/rustchain-bounties",
+    "published_at": "2026-11-07T02:22:51Z",
+    "reward": {
+      "amount": 0.15,
+      "currency": "USD",
+      "evidence": "ens, and the wRTC bridge is disabled. - RTC has **no guaranteed value, now or in the future.** The \"$0.15 reference rate\" is an internal accounting unit for sizing bounties, not a price or a valuation. - *",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Scottcjn/rustchain-bounties/issues/17180",
+    "status": "open",
+    "title": "[BOUNTY: 25 RTC] Node liveness checks must validate the /health BODY, not just HTTP 200 — one shared probe for all five monitors",
+    "updated_at": "2026-12-03T21:49:22Z"
   },
   {
     "ai_assistability": "unknown",
@@ -479,7 +530,7 @@
       "testing"
     ],
     "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -498,6 +549,55 @@
     "status": "open",
     "title": "[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest)",
     "updated_at": "2026-11-29T11:00:34Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## The gap — 5 RTC [Rustchain#8407](https://github.com/Scottcjn/Rustchain/issues/8407) is a well-evidenced report with no PR against it yet: `docs/WALLET_SETUP.md` tells newcomers to read `/opt/rustchain-miner/config.json` (lines 61, 361, 396, 406), which only exists after `rustchain.org/install.sh`. The repo's own `setup.sh`, `install-miner.sh` and `INSTALL.md` write `~/.rustchain/config.json`. A newcomer who installs from the repo and then follows the wallet guide gets ENOENT and never finds their `wallet_id`. ## Deliverable A docs-only PR to `Scottcjn/Rustchain`: 1. A single short section (suggested: \"Where is my config?\") that lists **both** paths, which installer writes which, and a one-liner that finds it either way, e.g. `cat /opt/rustchain-miner/config.json 2>/dev/null || cat ~/.rustchain/config.json`. 2. Every place that names only one path (`docs/WALLET_SETUP.md` ×4, and anything else you find with `grep -rn \"rustchain-miner/config.json\\|\\.rustchain/config.json\" docs *.md`) links to that section or shows both paths. 3. Verify the claims against the installers on `main` — if an installer's actual path differs from what the docs say, fix the doc to match the code (do not change the installers in this PR). 4. Run `python3 tools/check_relative_links.py` (or the repo's link checker) and show it clean. ## Acceptance criteria - [ ] No doc on `main` names only one config path without pointing to the other. - [ ] Grep in the PR description showing every occurrence you touched. - [ ] Docs-only diff; link check clean. ## How to claim 1. Comment here that you are taking it (soft lock, 7 days — no visible progress and it reopens to others). 2. Open a PR against **`Scottcjn/Rustchain`** (not this bounties repo). Link this issue in the PR description. 3. When the PR is merged, comment here with the PR link and this line, filled in: `Wallet: <your RTC wallet name or RTC… address>` — **5 RTC** is then sent on the RustChain ledger (24h pending window applies). ## Anti-farm…",
+    "category": "docs",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "funded-bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Scottcjn-rustchain-bounties-17182",
+    "issue_number": 17182,
+    "labels": [
+      "bounty",
+      "documentation",
+      "good first issue",
+      "micro",
+      "open"
+    ],
+    "last_changed_at": "2026-12-04T01:03:47Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Scottcjn/rustchain-bounties",
+    "published_at": "2026-11-07T02:22:55Z",
+    "reward": {
+      "amount": 0.15,
+      "currency": "USD",
+      "evidence": "ens, and the wRTC bridge is disabled. - RTC has **no guaranteed value, now or in the future.** The \"$0.15 reference rate\" is an internal accounting unit for sizing bounties, not a price or a valuation. - *",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Scottcjn/rustchain-bounties/issues/17182",
+    "status": "open",
+    "title": "[BOUNTY: 5 RTC] docs: reconcile the two miner config paths (/opt/rustchain-miner vs ~/.rustchain) across WALLET_SETUP.md, INSTALL.md and the installers (Rustchain#8407)",
+    "updated_at": "2026-12-04T00:31:53Z"
   },
   {
     "ai_assistability": "unknown",
@@ -527,7 +627,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -575,7 +675,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-27T08:28:11Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -622,7 +722,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -668,7 +768,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -713,7 +813,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -758,7 +858,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -805,7 +905,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -851,7 +951,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -897,7 +997,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -943,7 +1043,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -990,7 +1090,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1037,7 +1137,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1083,7 +1183,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1127,7 +1227,7 @@
       "tactical"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1171,7 +1271,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1215,7 +1315,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1259,7 +1359,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1303,7 +1403,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1347,7 +1447,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1391,7 +1491,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1435,7 +1535,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1479,7 +1579,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1523,7 +1623,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-16T06:25:49Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1567,7 +1667,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1611,7 +1711,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1655,7 +1755,7 @@
       "web3"
     ],
     "last_changed_at": "2026-11-16T06:25:49Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1701,7 +1801,7 @@
       "video-demo"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1744,7 +1844,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1785,7 +1885,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1809,7 +1909,7 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "OWNER",
-    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (20 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (7 tasks inspected) - GitHub Big Hunt index: OK (110 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 13; closed source issues excluded: 7 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **Integration with OS a…",
+    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (15 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (3 tasks inspected) - GitHub Big Hunt index: OK (109 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 14; closed source issues excluded: 8 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **Bounty $200 security:…",
     "category": "unknown",
     "competition": {
       "attempts": null,
@@ -1819,15 +1919,14 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty",
       "funded-bounty"
     ],
     "github_state": "open",
     "id": "github-ilhamraduanbis-source-toyol-digital-4",
     "issue_number": 4,
     "labels": [],
-    "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_changed_at": "2026-12-04T01:03:47Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1835,9 +1934,9 @@
     "project": "ilhamraduanbis-source/toyol-digital",
     "published_at": "2026-11-10T02:36:32Z",
     "reward": {
-      "amount": 2340,
+      "amount": 200,
       "currency": "USD",
-      "evidence": "- **BOUNTY WearOS Support $2340** — 2340 USD ([original](https://github.com/microg/GmsCore/issues/2843))",
+      "evidence": "- **Bounty $200 security: whoop-app — seven /tools/ routes trust body uid and read the victim's healt** — 200 USD (",
       "provenance": "stated",
       "verified": false
     },
@@ -1845,7 +1944,7 @@
     "source_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
     "status": "open",
     "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-    "updated_at": "2026-12-02T13:47:12Z"
+    "updated_at": "2026-12-03T13:25:57Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1870,7 +1969,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1911,7 +2010,7 @@
     "issue_number": 11,
     "labels": [],
     "last_changed_at": "2026-10-11T05:44:55Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1955,7 +2054,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2000,7 +2099,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2045,7 +2144,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2090,7 +2189,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2135,7 +2234,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2180,7 +2279,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2225,7 +2324,7 @@
       "quantum_temporal_consensus-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2270,7 +2369,7 @@
       "neuro_fmri-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2315,7 +2414,7 @@
       "quantum_psychometrics-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2360,7 +2459,7 @@
       "temporal_steganography-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2405,7 +2504,7 @@
       "tpu_xla_orchestrator-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2450,7 +2549,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-15T04:37:07Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2495,7 +2594,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2540,7 +2639,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2585,7 +2684,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2630,7 +2729,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2675,7 +2774,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2720,7 +2819,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2765,7 +2864,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2810,7 +2909,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-02T21:37:17Z",
+    "last_checked_at": "2026-12-04T01:03:47Z",
     "notes": null,
     "platform_sources": [
       "github"
