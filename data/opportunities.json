@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-11-30T08:18:36Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +240,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +287,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +382,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -429,7 +429,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -476,7 +476,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -524,7 +524,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -572,7 +572,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-27T08:28:11Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -619,7 +619,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -665,7 +665,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -710,7 +710,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -755,7 +755,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -802,7 +802,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -848,7 +848,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -894,7 +894,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -940,7 +940,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -987,7 +987,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1034,7 +1034,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1080,7 +1080,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1099,6 +1099,47 @@
     "status": "open",
     "title": "[BOUNTY] 🔴 Red Team: Block Explorer & Dashboard Hardening (50 RTC)",
     "updated_at": "2026-11-11T16:40:27Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "@toly — full report of our Round 7 work: an independent re-pin of the deployed set against `lean-mainnet-v4.json` (cli HEAD `7b54d16`), a live conservation check, and a capture assessment of the new cross-margin surface. Prepared from a fresh environment (no prior hunt state, no hunt wallet). **Bottom line up front: no capturable bug found. Conservation holds exactly on live mainnet. Two accounting paths remain open and are flagged below for rehearsal; one real mechanism is disclosure-grade only.** ## 1. What Round 7 is Round 6's money was migrated 2026-12-09 into Round 7: **$6,934.20 in ten $693.42 targets**, same five programs, two NEW markets (BTC id 7, ETH id 8) at IM 500 / MM 250 bps (max 20x), and a single **19.55x cross-margined portfolio** (long BTC + short ETH) against a new ownerless OracleAmm whose LP holds the other side. First round to put a real, liquidatable, cross-margined position + LP inventory + fronting insurance under live keepers. ## 2. Program set — live-verified byte-for-byte Verify method: `ProgramData[45 : 45+len]`, sha256, remainder zero. Upgrade authority on all five = funder `A3Mu2nQdjJXhJkuUDBbF2BdvgDs5KodNE9XsetXNMrCK` (unburned, unmoved). Read @ slot **479231547**. | program | id | len | sha256 | live | |---|---|---|---|---| | percolator (core) | `HYFrkpedXyt3sbUVx1BRaN8NifWyRtJR2u7DBJFxphFn` | 97416 | `b5c6ff8bd87d29e3cb9e96205111a5640760aa0d5afeb3c98cb89f48dc7ad14f` | ✅ match | | oracle_adapter | `DDBZLhYyyxXsPGnTZXk8ncvY5ePk2zRXb9NpzdWSYMuU` | 20368 | `2f060ed911f41335a72591ab2e8aaad83202739fa59a0310ebe4b27b2221a9ef` | ✅ match | | reward_module | `FZvzefaXuLqXgZnWABdshXudXosZi1W8T4U1AEnmDRXV` | 23560 | `7f067ab8dfc04e8c7bd3ccbcdf996bd19b493b300cbb8f1298986a60755a279c` | ✅ match | | insurance_module | `8sBbYVTLMaxKKo4BRiWQGkeyVoVoZU5ynDkpFcre7qpB` | 16256 | `013d3dac31acab3f83adebb193c05a2058e91ec89b1feccf7f848de933e0ff2c` | ✅ match | | oracle_amm_matcher | `C1sXGX9ud6n21sxGkYqxxVSamHZ6PZpa3bbbKHj8cHNB` | 25656 | `1fb047e96e73f109a…",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-percolator-bounties-2",
+    "issue_number": 2,
+    "labels": [],
+    "last_changed_at": "2026-12-09T11:17:23Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/percolator-bounties",
+    "published_at": "2026-12-09T04:19:48Z",
+    "reward": {
+      "amount": 1,
+      "currency": "USD",
+      "evidence": "- Reward-pot auction: < $1 gate + negative carry.",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/percolator-bounties/issues/2",
+    "status": "open",
+    "title": "Round 7 (cross-amm, build `8dc1bbe`) — independent re-pin, live conservation check, and capture assessment",
+    "updated_at": "2026-12-09T06:24:10Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1124,7 +1165,7 @@
       "tactical"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1168,7 +1209,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1212,7 +1253,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1256,7 +1297,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1300,7 +1341,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1344,7 +1385,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1388,7 +1429,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1432,7 +1473,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1476,7 +1517,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1520,7 +1561,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1564,7 +1605,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1608,7 +1649,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1652,7 +1693,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1671,52 +1712,6 @@
     "status": "open",
     "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
     "updated_at": "2026-12-04T16:46:39Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "## 🏆 Bounty: 1 SOL **Film a real demo of osModa self-healing after destructive deletion. Upload to YouTube. Earn 1 SOL.** --- ## The Demo **Title:** \"I Mass Deleted My Server's Nginx Config. Watch What Happens.\" **Format:** 45-90 second screen recording with real camera filming your laptop/monitor. Uncut, no fakes. **Hook (first 3 seconds):** \"What happens when I `rm -rf /etc/nginx` on an AI-managed server?\" ### What to show: 1. **Setup:** osModa running on a real server (use `spawn.os.moda` to provision, or install via `curl -sSL https://raw.githubusercontent.com/bolivian-peru/os-moda/main/scripts/install.sh | bash`) 2. **The destruction:** Run `rm -rf /etc/nginx` (or another critical config) on camera 3. **The recovery:** Show the watchdog catching it. Show the AI diagnosing it. Show NixOS rolling back. Show nginx coming back online. 4. **The proof:** Show the timestamp — total downtime. Show the hash-chained audit log entry with the AI's reasoning. 5. **The punchline:** \"Try this on your Ubuntu server. I dare you.\" ### What makes this demoable (verified working): - ✅ **SafeSwitch + NixOS rollback** — calls real `nix-env --rollback` + `switch-to-configuration switch` - ✅ **Autopilot watchers** — real health checks (systemd unit, TCP port, HTTP GET) with escalation (restart → rollback → notify) - ✅ **Hash-chained audit log** — every action logged with SHA-256 chain, tamper-evident - ✅ **Approval gate** — destructive commands blocked until approved (35 dangerous patterns detected) - ✅ **194 tests passing** across 10 Rust crates ### Requirements: - [ ] Real camera filming real screen (not just screen recording — we want to see the laptop/monitor) - [ ] Uncut deletion → recovery sequence (no jump cuts during the critical moment) - [ ] Show the audit log after recovery - [ ] Show the timestamp / total downtime - [ ] Upload to YouTube (public, not unlisted) - [ ] Minimum 720p quality - [ ] Link osModa repo and `spawn.os.moda` in description - [ ] Post the YouTube link…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-bolivian-peru-os-moda-2",
-    "issue_number": 2,
-    "labels": [
-      "bounty",
-      "good first issue",
-      "testing",
-      "video-demo"
-    ],
-    "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "bolivian-peru/os-moda",
-    "published_at": "2026-03-01T05:41:36Z",
-    "reward": {
-      "amount": 1,
-      "currency": "SOL",
-      "evidence": "🏆 BOUNTY (1 SOL): Film \"I Deleted My Nginx Config — Watch What Happens\" Demo",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/bolivian-peru/os-moda/issues/2",
-    "status": "open",
-    "title": "🏆 BOUNTY (1 SOL): Film \"I Deleted My Nginx Config — Watch What Happens\" Demo",
-    "updated_at": "2026-10-11T13:00:40Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1741,7 +1736,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1782,7 +1777,7 @@
     "issue_number": 36,
     "labels": [],
     "last_changed_at": "2026-12-07T08:05:18Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1823,7 +1818,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1847,7 +1842,7 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "OWNER",
-    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (3 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (0 tasks inspected) - GitHub Big Hunt index: OK (108 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 11; closed source issues excluded: 6 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **🪢 Knots Revisited: How…",
+    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (4 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (6 tasks inspected) - GitHub Big Hunt index: OK (106 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 12; closed source issues excluded: 7 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **🗿 Gable Guardians Revi…",
     "category": "unknown",
     "competition": {
       "attempts": null,
@@ -1864,8 +1859,8 @@
     "id": "github-ilhamraduanbis-source-toyol-digital-4",
     "issue_number": 4,
     "labels": [],
-    "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_changed_at": "2026-12-09T11:17:23Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1883,7 +1878,7 @@
     "source_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
     "status": "open",
     "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-    "updated_at": "2026-12-08T07:42:45Z"
+    "updated_at": "2026-12-09T05:45:14Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1908,7 +1903,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1949,7 +1944,7 @@
     "issue_number": 11,
     "labels": [],
     "last_changed_at": "2026-10-11T05:44:55Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1993,7 +1988,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2038,7 +2033,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2083,7 +2078,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2128,7 +2123,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2173,7 +2168,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2218,7 +2213,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2263,7 +2258,7 @@
       "quantum_temporal_consensus-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2308,7 +2303,7 @@
       "neuro_fmri-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2353,7 +2348,7 @@
       "quantum_psychometrics-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2398,7 +2393,7 @@
       "temporal_steganography-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2443,7 +2438,7 @@
       "tpu_xla_orchestrator-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2488,7 +2483,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-15T04:37:07Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2533,7 +2528,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2578,7 +2573,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2623,7 +2618,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2668,7 +2663,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2713,7 +2708,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2758,7 +2753,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2803,7 +2798,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2848,7 +2843,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-08T10:54:52Z",
+    "last_checked_at": "2026-12-09T11:17:23Z",
     "notes": null,
     "platform_sources": [
       "github"
