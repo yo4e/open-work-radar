@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -60,8 +60,8 @@
     "id": "github-BitgesellOfficial-bitgesell-81",
     "issue_number": 81,
     "labels": [],
-    "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_changed_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -79,7 +79,7 @@
     "source_url": "https://github.com/BitgesellOfficial/bitgesell/issues/81",
     "status": "open",
     "title": "BGL (Bitgesell) Bounty/Improvement Program ($50000 budget)",
-    "updated_at": "2026-12-15T16:46:52Z"
+    "updated_at": "2026-12-20T09:58:01Z"
   },
   {
     "ai_assistability": "unknown",
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +240,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +287,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +382,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -429,7 +429,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -476,7 +476,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -524,7 +524,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -558,7 +558,6 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty",
       "funded-bounty"
     ],
     "github_state": "open",
@@ -572,8 +571,8 @@
       "rip-302",
       "standard"
     ],
-    "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_changed_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -620,7 +619,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -666,7 +665,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -711,7 +710,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -756,7 +755,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -803,7 +802,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -849,7 +848,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -895,7 +894,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -941,7 +940,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -988,7 +987,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1035,7 +1034,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1081,7 +1080,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1125,7 +1124,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1169,7 +1168,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1213,7 +1212,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1257,7 +1256,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1301,7 +1300,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1345,7 +1344,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1389,7 +1388,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1433,7 +1432,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1477,7 +1476,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1521,7 +1520,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1565,7 +1564,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1609,7 +1608,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1652,7 +1651,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1693,7 +1692,7 @@
     "issue_number": 36,
     "labels": [],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1737,7 +1736,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1771,7 +1770,6 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty",
       "docs-bounty"
     ],
     "github_state": "open",
@@ -1781,8 +1779,8 @@
       "core-team",
       "enhancement"
     ],
-    "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_changed_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1800,13 +1798,13 @@
     "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/33",
     "status": "open",
     "title": "Alternative Package Suggestions",
-    "updated_at": "2026-12-20T02:20:14Z"
+    "updated_at": "2026-12-20T23:08:41Z"
   },
   {
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "MEMBER",
-    "body_excerpt": "## Description AI-powered system to suggest related or commonly-installed packages. ## Requirements - Analyze installation patterns - Suggest related packages - \"Users who installed X also installed Y\" - Context-aware recommendations (dev tools vs server tools) - Learn from user choices - Configurable recommendation aggressiveness ## Acceptance Criteria - [ ] Tracks package co-installation patterns - [ ] Suggests related packages after install - [ ] Context-aware suggestions - [ ] User can accept/decline suggestions - [ ] Learns from user preferences - [ ] Integration with LLM for smart suggestions - [ ] Unit tests included (>80% coverage) - [ ] Documentation with examples ## Example Usage ```bash $ cortex install nodejs ✓ nodejs 20.x installed 💡 Recommended packages: - npm (package manager) [commonly installed] - nvm (version manager) [recommended for development] - yarn (alternative package manager) Install recommendations? [y/N]: y ✓ Installing npm, nvm... ``` **Skills:** Python, ML/patterns, LangChain integration **Bounty:** $25 upon merge **Priority:** Low",
+    "body_excerpt": "## Description Understand complex, multi-step installation requests and break them into actionable plans. ## Requirements - Parse complex natural language requests - Identify multiple intents in single request - Generate installation plan - Handle ambiguous requests (ask clarifying questions) - Context from previous interactions - Suggest optimizations to user's request ## Acceptance Criteria - [ ] Parses multi-step requests - [ ] Creates installation plan - [ ] Asks clarifying questions when needed - [ ] Uses context from previous commands - [ ] Suggests better alternatives - [ ] Integration with LLM - [ ] Unit tests included (>80% coverage) - [ ] Documentation with complex examples ## Example Usage ```bash $ cortex install \"I need to run machine learning models on my gpu\" 🧠 Understanding your request... Installation Plan: 1. Detect GPU: NVIDIA RTX 4090 ✓ 2. Install CUDA 12.3 + cuDNN 3. Install Python ML stack: - PyTorch 2.1.0 (GPU support) - TensorFlow 2.15.0 (GPU support) - Jupyter Lab 4. Verify GPU acceleration 💡 Optional additions: - Conda (recommended for ML environment management) - VS Code with Python extensions Proceed with plan? [Y/n]: ``` **Skills:** Python, LangChain, prompt engineering, Claude API **Bounty:** $25 upon merge **Priority:** High",
     "category": "unknown",
     "competition": {
       "attempts": null,
@@ -1819,20 +1817,20 @@
       "docs-bounty"
     ],
     "github_state": "open",
-    "id": "github-cxlinux-ai-cx-distro-43",
-    "issue_number": 43,
+    "id": "github-cxlinux-ai-cx-distro-42",
+    "issue_number": 42,
     "labels": [
       "core-team",
       "enhancement"
     ],
-    "last_changed_at": "2026-12-18T05:19:37Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_changed_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
     ],
     "project": "cxlinux-ai/cx-distro",
-    "published_at": "2025-11-12T02:12:20Z",
+    "published_at": "2025-11-12T02:12:26Z",
     "reward": {
       "amount": 25,
       "currency": "USD",
@@ -1841,10 +1839,10 @@
       "verified": false
     },
     "source": "github",
-    "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/43",
+    "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/42",
     "status": "open",
-    "title": "Package Recommendation Engine",
-    "updated_at": "2026-12-17T12:45:35Z"
+    "title": "Advanced Installation Intent Detection",
+    "updated_at": "2026-12-20T15:43:45Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1871,7 +1869,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1917,7 +1915,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1963,7 +1961,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2004,7 +2002,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2027,48 +2025,6 @@
   {
     "ai_assistability": "unknown",
     "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (2 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (1 tasks inspected) - GitHub Big Hunt index: OK (92 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 12; closed source issues excluded: 8 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **⚔️ Mycelium vs. The Com…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty",
-      "funded-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-ilhamraduanbis-source-toyol-digital-4",
-    "issue_number": 4,
-    "labels": [],
-    "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "ilhamraduanbis-source/toyol-digital",
-    "published_at": "2026-11-10T02:36:32Z",
-    "reward": {
-      "amount": 2340,
-      "currency": "USD",
-      "evidence": "- **BOUNTY WearOS Support $2340** — 2340 USD ([original](https://github.com/microg/GmsCore/issues/2843))",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
-    "status": "open",
-    "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-    "updated_at": "2026-12-20T00:57:45Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
     "author_association": "MEMBER",
     "body_excerpt": "**Board item:** ERC-7710 Liquid Democracy Production — Contracts + UI **Status:** Blocked | **Priority:** P0 **Reward:** $3,000 USDC + iBox token **Target:** Solidity / full-stack developer with smart account and governance experience **Validation:** Hard requirement — Intuition Team must validate before payout **Chain:** Intuition Network (mainnet: 1155, testnet: 13579) **Prerequisite:** Mission 10 (POC) must be completed and validated first > ⚠️ **This mission is blocked.** It opens once [Mission 10](https://github.com/intuition-box/Liquid-Democracy/issues/1) is completed and validated by the Intuition Box core contributors. --- ## Context Mission 10 delivers a proof-of-concept for ERC-7710 liquid democracy with Intuition graph domain caveats. This mission takes the POC to production: hardened contracts, a full-featured governance UI, and mainnet deployment. The core mechanic (proven in Mission 10): a voter delegates their voting power scoped to a domain (e.g., `design`), and the caveat enforcer resolves that scope semantically via the Intuition knowledge graph — so a `branding` proposal automatically passes a `design`-scoped delegation because `branding - is a sub-domain of - design` exists onchain. ## Objective Ship a production-ready liquid democracy system on the Intuition chain: robust, auditable contracts with a full governance UI that any community could use to set up scoped delegation chains and vote on proposals. ## Deliverables ### Contracts - [ ] **Production Graph Domain Caveat Enforcer** — harden the POC enforcer: - Chosen traversal approach solidified (onchain reads or proof-based — informed by POC writeup) - Full snapshot/root hash support — graph state is captured at delegation time, recomputed and verified at enforcement time to prevent graph manipulation attacks - Comprehensive edge case handling: circular graph paths, deleted atoms, type mismatches - Gas-optimized traversal with clear documented limits - Natspec documentation - [ ] **Delegation…",
     "category": "design",
@@ -2086,8 +2042,8 @@
     "id": "github-intuition-box-Liquid-Democracy-2",
     "issue_number": 2,
     "labels": [],
-    "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_changed_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2105,7 +2061,7 @@
     "source_url": "https://github.com/intuition-box/Liquid-Democracy/issues/2",
     "status": "open",
     "title": "Mission 11: ERC-7710 Liquid Democracy — Production Implementation",
-    "updated_at": "2026-12-19T13:22:38Z"
+    "updated_at": "2026-12-20T08:41:03Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2130,7 +2086,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2174,7 +2130,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2219,7 +2175,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2264,7 +2220,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2309,7 +2265,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2354,7 +2310,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2399,7 +2355,7 @@
       "level-3"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2444,7 +2400,7 @@
       "quantum_temporal_consensus-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2489,7 +2445,7 @@
       "neuro_fmri-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2534,7 +2490,7 @@
       "quantum_psychometrics-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2579,7 +2535,7 @@
       "temporal_steganography-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2624,7 +2580,7 @@
       "tpu_xla_orchestrator-subbounty-question"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2669,7 +2625,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-15T04:37:07Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2714,7 +2670,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2759,7 +2715,7 @@
       "level-2"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2804,7 +2760,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2849,7 +2805,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2894,7 +2850,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2939,7 +2895,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2984,7 +2940,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3029,7 +2985,7 @@
       "level-4"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3072,7 +3028,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3115,7 +3071,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3157,8 +3113,8 @@
     "labels": [
       "bounty"
     ],
-    "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_changed_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3176,7 +3132,7 @@
     "source_url": "https://github.com/siccfo/sic-escrow/issues/24",
     "status": "open",
     "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
-    "updated_at": "2026-12-19T22:14:58Z"
+    "updated_at": "2026-12-20T17:07:51Z"
   },
   {
     "ai_assistability": "unknown",
@@ -3202,7 +3158,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-20T04:57:16Z",
+    "last_checked_at": "2026-12-21T05:37:30Z",
     "notes": null,
     "platform_sources": [
       "github"
