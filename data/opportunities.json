@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +240,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +287,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +382,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -401,100 +401,6 @@
     "status": "open",
     "title": "[BOUNTY: 7 RTC] Design Map Objects / Props for Xonotic RustChain Arena",
     "updated_at": "2026-11-07T02:24:33Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "## The gap — 25 RTC Every node monitor in `Scottcjn/Rustchain` decides \"up\" from the HTTP status code. If a node's host is replaced by something unrelated that answers **200 on every path** (a single-page app, a hosting parking page, a captive portal), the monitors report it healthy forever. This is not hypothetical: an external attestation node's IP was repurposed to serve an unrelated SPA, `/health` and `/epoch` both returned 200 with HTML, and the status page kept it green for weeks. Where the code stands today (all on `main`): | Monitor | What it does with a 200 + non-JSON body | |---|---| | `status/status_server.py` `check_node()` ~L77 | `except ValueError: data = {}` → returns **`\"up\": True`** with `version: \"unknown\"` | | `health-dashboard/server.py` `check_node_health()` ~L245 | `response.json()` raises → generic `error` path; never says *why* | | `monitoring/rustchain-exporter.py` `fetch_json()` | returns `None` → `rustchain_node_health` gauge is **not updated**, so it keeps the last value (1) | | `tools/node_health_monitor.py` | polls `/health`, alerts on down/recovery, no body validation | | `tools/node-health-cli/node_health.py` ~L125 | reads `ok` but a missing key is just `False` with no distinct \"impostor\" state | Five copies of the same probe, five different failure modes, none of them checks that the thing answering is a RustChain node. ## Deliverable A PR to `Scottcjn/Rustchain` that adds **one** shared validator and makes all five monitors use it: 1. `monitoring/node_probe.py` (or similar, stdlib-only, Python 3.9+): `probe_health(url, timeout) -> ProbeResult` with a result state that is one of at least `up`, `down`, `impostor`, `degraded`, `unreachable`. `impostor` means: HTTP 200 but the body is not JSON, or is JSON without `ok`/`version`/`uptime_s`, or `Content-Type` is `text/html`. `degraded` covers a real node that reports `ok: false`, `db_rw: false`, or `tip_age_slots` above a threshold. 2. Each of the five monitors imports it (or vendors the…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "funded-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-Scottcjn-rustchain-bounties-17180",
-    "issue_number": 17180,
-    "labels": [
-      "bounty",
-      "code",
-      "hardening",
-      "open",
-      "standard"
-    ],
-    "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "Scottcjn/rustchain-bounties",
-    "published_at": "2026-11-07T02:22:51Z",
-    "reward": {
-      "amount": 0.15,
-      "currency": "USD",
-      "evidence": "ens, and the wRTC bridge is disabled. - RTC has **no guaranteed value, now or in the future.** The \"$0.15 reference rate\" is an internal accounting unit for sizing bounties, not a price or a valuation. - *",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/Scottcjn/rustchain-bounties/issues/17180",
-    "status": "open",
-    "title": "[BOUNTY: 25 RTC] Node liveness checks must validate the /health BODY, not just HTTP 200 — one shared probe for all five monitors",
-    "updated_at": "2026-12-18T18:22:35Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "## The gap — 5 RTC [Rustchain#8407](https://github.com/Scottcjn/Rustchain/issues/8407) is a well-evidenced report with no PR against it yet: `docs/WALLET_SETUP.md` tells newcomers to read `/opt/rustchain-miner/config.json` (lines 61, 361, 396, 406), which only exists after `rustchain.org/install.sh`. The repo's own `setup.sh`, `install-miner.sh` and `INSTALL.md` write `~/.rustchain/config.json`. A newcomer who installs from the repo and then follows the wallet guide gets ENOENT and never finds their `wallet_id`. ## Deliverable A docs-only PR to `Scottcjn/Rustchain`: 1. A single short section (suggested: \"Where is my config?\") that lists **both** paths, which installer writes which, and a one-liner that finds it either way, e.g. `cat /opt/rustchain-miner/config.json 2>/dev/null || cat ~/.rustchain/config.json`. 2. Every place that names only one path (`docs/WALLET_SETUP.md` ×4, and anything else you find with `grep -rn \"rustchain-miner/config.json\\|\\.rustchain/config.json\" docs *.md`) links to that section or shows both paths. 3. Verify the claims against the installers on `main` — if an installer's actual path differs from what the docs say, fix the doc to match the code (do not change the installers in this PR). 4. Run `python3 tools/check_relative_links.py` (or the repo's link checker) and show it clean. ## Acceptance criteria - [ ] No doc on `main` names only one config path without pointing to the other. - [ ] Grep in the PR description showing every occurrence you touched. - [ ] Docs-only diff; link check clean. ## How to claim 1. Comment here that you are taking it (soft lock, 7 days — no visible progress and it reopens to others). 2. Open a PR against **`Scottcjn/Rustchain`** (not this bounties repo). Link this issue in the PR description. 3. When the PR is merged, comment here with the PR link and this line, filled in: `Wallet: <your RTC wallet name or RTC… address>` — **5 RTC** is then sent on the RustChain ledger (24h pending window applies). ## Anti-farm…",
-    "category": "docs",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "funded-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-Scottcjn-rustchain-bounties-17182",
-    "issue_number": 17182,
-    "labels": [
-      "bounty",
-      "documentation",
-      "good first issue",
-      "micro",
-      "open"
-    ],
-    "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "Scottcjn/rustchain-bounties",
-    "published_at": "2026-11-07T02:22:55Z",
-    "reward": {
-      "amount": 0.15,
-      "currency": "USD",
-      "evidence": "ens, and the wRTC bridge is disabled. - RTC has **no guaranteed value, now or in the future.** The \"$0.15 reference rate\" is an internal accounting unit for sizing bounties, not a price or a valuation. - *",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/Scottcjn/rustchain-bounties/issues/17182",
-    "status": "open",
-    "title": "[BOUNTY: 5 RTC] docs: reconcile the two miner config paths (/opt/rustchain-miner vs ~/.rustchain) across WALLET_SETUP.md, INSTALL.md and the installers (Rustchain#8407)",
-    "updated_at": "2026-12-18T18:14:13Z"
   },
   {
     "ai_assistability": "unknown",
@@ -524,7 +430,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -572,7 +478,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -619,7 +525,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -665,7 +571,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -710,7 +616,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -755,7 +661,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -802,7 +708,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -848,7 +754,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -894,7 +800,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -940,7 +846,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -987,7 +893,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1034,7 +940,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1080,7 +986,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1124,7 +1030,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1168,7 +1074,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1212,7 +1118,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1256,7 +1162,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1300,7 +1206,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1344,7 +1250,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1388,7 +1294,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1432,7 +1338,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1476,7 +1382,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1520,7 +1426,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1564,7 +1470,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1608,7 +1514,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1651,7 +1557,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1692,7 +1598,7 @@
     "issue_number": 36,
     "labels": [],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1735,8 +1641,8 @@
       "core-team",
       "enhancement"
     ],
-    "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_changed_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1754,7 +1660,7 @@
     "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/32",
     "status": "open",
     "title": "Smart Package Search with Fuzzy Matching",
-    "updated_at": "2026-12-19T17:19:59Z"
+    "updated_at": "2026-12-21T09:01:27Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1780,7 +1686,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1824,7 +1730,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1869,7 +1775,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1915,7 +1821,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1961,7 +1867,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2002,7 +1908,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2043,7 +1949,7 @@
     "issue_number": 2,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2086,7 +1992,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2130,7 +2036,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2149,591 +2055,6 @@
     "status": "open",
     "title": "Research Track #3 — DryLab4 & SiLA 2 Robotic Laboratory Bridge (Syn Research Lab, internal R&D)",
     "updated_at": "2026-10-11T08:27:03Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$12000] [AGENTIC] [AI] DAXDA Dynamic Real-Time Energy & Carbon Footprint Arbitrage Scheduling – Green Computing Optimization - **Designated Sub-Bounty Tag**: `[carbon_aware_arbitrage-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$12,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_CARBON_AWARE_ENERGY_ARBITRAGE.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_CARBON_AWARE_ENERGY_ARBITRAGE.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #14</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-14",
-    "issue_number": 14,
-    "labels": [
-      "bounty-claim",
-      "carbon_aware_arbitrage-subbounty-question",
-      "level-3"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:19Z",
-    "reward": {
-      "amount": 12000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [carbon_aware_arbitrage-subbounty-question] [BOUNTY] [$12000] [AGENTIC] [AI] DAXDA Dynamic Real-Time Energy & Carbon Footprint Arbitrage Scheduling – Green Comp",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/14",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [carbon_aware_arbitrage-subbounty-question] [BOUNTY] [$12000] [AGENTIC] [AI] DAXDA Dynamic Real-Time Energy & Carbon Footprint Arbitrage Scheduling – Green Computing Optimization ($12,000)",
-    "updated_at": "2026-10-12T17:04:21Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Distributed Cross-Cluster Red-Team Simulations & Byzantine Multi-Tenant Escape Scenarios – Swarm Attack Modeling - **Designated Sub-Bounty Tag**: `[cross_cluster_redteam-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$14,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_CROSS_CLUSTER_REDTEAM_SIMULATION.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_CROSS_CLUSTER_REDTEAM_SIMULATION.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #16</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-16",
-    "issue_number": 16,
-    "labels": [
-      "bounty-claim",
-      "cross_cluster_redteam-subbounty-question",
-      "level-3"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:23Z",
-    "reward": {
-      "amount": 14000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [cross_cluster_redteam-subbounty-question] [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Distributed Cross-Cluster Red-Team Simulations & Byzantine Multi-Tenant Escap",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/16",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [cross_cluster_redteam-subbounty-question] [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Distributed Cross-Cluster Red-Team Simulations & Byzantine Multi-Tenant Escape Scenarios – Swarm Attack Modeling ($14,000)",
-    "updated_at": "2026-10-12T17:04:26Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Linux eBPF Micro-Telemetry & Formal Kernel Sandboxing Verification – Zero-Trust System Call Isolation - **Designated Sub-Bounty Tag**: `[ebpf_sandbox-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$15,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_EBPF_FORMAL_SANDBOX_VERIFICATION.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_EBPF_FORMAL_SANDBOX_VERIFICATION.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #18</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <cod…",
-    "category": "design",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-18",
-    "issue_number": 18,
-    "labels": [
-      "bounty-claim",
-      "ebpf_sandbox-subbounty-question",
-      "level-3"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:27Z",
-    "reward": {
-      "amount": 15000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [ebpf_sandbox-subbounty-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Linux eBPF Micro-Telemetry & Formal Kernel Sandboxing Verification – Zero-Tru",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/18",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [ebpf_sandbox-subbounty-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Linux eBPF Micro-Telemetry & Formal Kernel Sandboxing Verification – Zero-Trust System Call Isolation ($15,000)",
-    "updated_at": "2026-10-12T17:04:29Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$16000] [AGENTIC] [AI] DAXDA Bare-Metal FPGA Bitstream Synthesis for Nanosecond Policy Verification – High-Frequency Deterministic Hardware - **Designated Sub-Bounty Tag**: `[fpga_nanosecond_validator-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$16,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_FPGA_NANOSECOND_VALIDATOR.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_FPGA_NANOSECOND_VALIDATOR.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #19</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user comment…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-19",
-    "issue_number": 19,
-    "labels": [
-      "bounty-claim",
-      "fpga_nanosecond_validator-subbounty-question",
-      "level-3"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:28Z",
-    "reward": {
-      "amount": 16000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [fpga_nanosecond_validator-subbounty-question] [BOUNTY] [$16000] [AGENTIC] [AI] DAXDA Bare-Metal FPGA Bitstream Synthesis for Nanosecond Policy Verification – High",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/19",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [fpga_nanosecond_validator-subbounty-question] [BOUNTY] [$16000] [AGENTIC] [AI] DAXDA Bare-Metal FPGA Bitstream Synthesis for Nanosecond Policy Verification – High-Frequency Deterministic Hardware ($16,000)",
-    "updated_at": "2026-10-12T17:04:31Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Automated Lean 4 Theorem Proving for Multi-Agent Clifford Equilibrium Invariants – Formal Algebraic Verification - **Designated Sub-Bounty Tag**: `[lean4_clifford-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$15,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_LEAN4_CLIFFORD_THEOREM_PROVING.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_LEAN4_CLIFFORD_THEOREM_PROVING.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #21</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commen…",
-    "category": "design",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-21",
-    "issue_number": 21,
-    "labels": [
-      "bounty-claim",
-      "lean4_clifford-subbounty-question",
-      "level-3"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:32Z",
-    "reward": {
-      "amount": 15000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [lean4_clifford-subbounty-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Automated Lean 4 Theorem Proving for Multi-Agent Clifford Equilibrium Invaria",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/21",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [lean4_clifford-subbounty-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Automated Lean 4 Theorem Proving for Multi-Agent Clifford Equilibrium Invariants – Formal Algebraic Verification ($15,000)",
-    "updated_at": "2026-10-12T17:04:35Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Multi-Agent Quantum Temporal Entanglement Consensus & Distributed Causal Branching – Multi-Timeline Synchronization - **Designated Sub-Bounty Tag**: `[quantum_temporal_consensus-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$14,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_MULTI_AGENT_QUANTUM_TEMPORAL_CONSENSUS.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_MULTI_AGENT_QUANTUM_TEMPORAL_CONSENSUS.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #24</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, e…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-24",
-    "issue_number": 24,
-    "labels": [
-      "bounty-claim",
-      "level-3",
-      "quantum_temporal_consensus-subbounty-question"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:38Z",
-    "reward": {
-      "amount": 14000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [quantum_temporal_consensus-subbounty-question] [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Multi-Agent Quantum Temporal Entanglement Consensus & Distributed Causal Bran",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/24",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [quantum_temporal_consensus-subbounty-question] [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Multi-Agent Quantum Temporal Entanglement Consensus & Distributed Causal Branching – Multi-Timeline Synchronization ($14,000)",
-    "updated_at": "2026-10-12T17:04:40Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Neuro-Cognitive fMRI Latent Space Matching & Representational Alignment – Biological Cognitive Anchoring - **Designated Sub-Bounty Tag**: `[neuro_fmri-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$14,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_NEURO_FMRI_MATCHING.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_NEURO_FMRI_MATCHING.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #25</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-shi…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-25",
-    "issue_number": 25,
-    "labels": [
-      "bounty-claim",
-      "level-3",
-      "neuro_fmri-subbounty-question"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:40Z",
-    "reward": {
-      "amount": 14000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [neuro_fmri-subbounty-question] [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Neuro-Cognitive fMRI Latent Space Matching & Representational Alignment – Bio",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/25",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [neuro_fmri-subbounty-question] [BOUNTY] [$14000] [AGENTIC] [AI] DAXDA Neuro-Cognitive fMRI Latent Space Matching & Representational Alignment – Biological Cognitive Anchoring ($14,000)",
-    "updated_at": "2026-10-12T17:04:43Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$13000] [AGENTIC] [AI] DAXDA Quantum Psychometric Measurement Models & Non-Commutative Projective Geometry – Epistemic State Tomography - **Designated Sub-Bounty Tag**: `[quantum_psychometrics-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$13,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_QUANTUM_PSYCHOMETRICS.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_QUANTUM_PSYCHOMETRICS.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #29</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 2…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-29",
-    "issue_number": 29,
-    "labels": [
-      "bounty-claim",
-      "level-3",
-      "quantum_psychometrics-subbounty-question"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:47Z",
-    "reward": {
-      "amount": 13000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [quantum_psychometrics-subbounty-question] [BOUNTY] [$13000] [AGENTIC] [AI] DAXDA Quantum Psychometric Measurement Models & Non-Commutative Projective Geometry",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/29",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [quantum_psychometrics-subbounty-question] [BOUNTY] [$13000] [AGENTIC] [AI] DAXDA Quantum Psychometric Measurement Models & Non-Commutative Projective Geometry – Epistemic State Tomography ($13,000)",
-    "updated_at": "2026-10-12T17:04:49Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$13000] [AGENTIC] [AI] DAXDA Temporal Steganography Detection & Non-Linear Sequence Jitter Cryptanalysis – Chronometric Covert Channel Analysis - **Designated Sub-Bounty Tag**: `[temporal_steganography-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$13,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_TEMPORAL_STEGANOGRAPHY_DETECTION.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_TEMPORAL_STEGANOGRAPHY_DETECTION.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #30</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip a…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-30",
-    "issue_number": 30,
-    "labels": [
-      "bounty-claim",
-      "level-3",
-      "temporal_steganography-subbounty-question"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:49Z",
-    "reward": {
-      "amount": 13000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [temporal_steganography-subbounty-question] [BOUNTY] [$13000] [AGENTIC] [AI] DAXDA Temporal Steganography Detection & Non-Linear Sequence Jitter Cryptanalysis –",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/30",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [temporal_steganography-subbounty-question] [BOUNTY] [$13000] [AGENTIC] [AI] DAXDA Temporal Steganography Detection & Non-Linear Sequence Jitter Cryptanalysis – Chronometric Covert Channel Analysis ($13,000)",
-    "updated_at": "2026-10-12T17:04:51Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Google Cloud TPU v5e/v6e Pod Orchestration & XLA Kernel Synthesis – Megascale Tensor Compilation - **Designated Sub-Bounty Tag**: `[tpu_xla_orchestrator-subbounty-question]` - **Bounty Level**: **Level 3** - **Reward Claimed**: **$15,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L3_TPU_POD_XLA_ORCHESTRATION.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L3_TPU_POD_XLA_ORCHESTRATION.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #31</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-31",
-    "issue_number": 31,
-    "labels": [
-      "bounty-claim",
-      "level-3",
-      "tpu_xla_orchestrator-subbounty-question"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:51Z",
-    "reward": {
-      "amount": 15000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [tpu_xla_orchestrator-subbounty-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Google Cloud TPU v5e/v6e Pod Orchestration & XLA Kernel Synthesis – Megascale",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/31",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [tpu_xla_orchestrator-subbounty-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Google Cloud TPU v5e/v6e Pod Orchestration & XLA Kernel Synthesis – Megascale Tensor Compilation ($15,000)",
-    "updated_at": "2026-10-12T17:04:54Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$10000] [AGENTIC] [AI] DAXDA Autonomous Adversarial LLM Red-Teaming & Steganographic Escape Synthesizer – Anomalous Containment Wing - **Designated Sub-Bounty Tag**: `[adversarial_redteam-question]` - **Bounty Level**: **Level 2** - **Reward Claimed**: **$10,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L2_ADVERSARIAL_REDTEAM.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L2_ADVERSARIAL_REDTEAM.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #33</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-ship-…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-33",
-    "issue_number": 33,
-    "labels": [
-      "adversarial_redteam-question",
-      "bounty-claim",
-      "level-2"
-    ],
-    "last_changed_at": "2026-10-15T04:37:07Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:55Z",
-    "reward": {
-      "amount": 10000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [adversarial_redteam-question] [BOUNTY] [$10000] [AGENTIC] [AI] DAXDA Autonomous Adversarial LLM Red-Teaming & Steganographic Escape Synthesizer –",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/33",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [adversarial_redteam-question] [BOUNTY] [$10000] [AGENTIC] [AI] DAXDA Autonomous Adversarial LLM Red-Teaming & Steganographic Escape Synthesizer – Anomalous Containment Wing ($10,000)",
-    "updated_at": "2026-10-14T05:00:18Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$12000] [AGENTIC] [AI] DAXDA Cl(32,8) Hypercombinatorial Spaces & Quantum Gate Acceleration – Dyson Sphere Advanced Engineering - **Designated Sub-Bounty Tag**: `[cl32_8-subbounty-question]` - **Bounty Level**: **Level 2** - **Reward Claimed**: **$12,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L2_CL32_8.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L2_CL32_8.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #34</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-ship-it</code> (replace <code>20</code>…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-34",
-    "issue_number": 34,
-    "labels": [
-      "bounty-claim",
-      "cl32_8-subbounty-question",
-      "level-2"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:57Z",
-    "reward": {
-      "amount": 12000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [cl32_8-subbounty-question] [BOUNTY] [$12000] [AGENTIC] [AI] DAXDA Cl(32,8) Hypercombinatorial Spaces & Quantum Gate Acceleration – Dyson Sphere",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/34",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [cl32_8-subbounty-question] [BOUNTY] [$12000] [AGENTIC] [AI] DAXDA Cl(32,8) Hypercombinatorial Spaces & Quantum Gate Acceleration – Dyson Sphere Advanced Engineering ($12,000)",
-    "updated_at": "2026-10-12T20:07:58Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Multi-Cloud Heterogeneous Hardware Acceleration & Distributed Worker Arbitrage – Multiversal Transit Hub - **Designated Sub-Bounty Tag**: `[heterogeneous_accel-question]` - **Bounty Level**: **Level 2** - **Reward Claimed**: **$15,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L2_HETEROGENEOUS_ACCEL.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L2_HETEROGENEOUS_ACCEL.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #36</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-ship…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-36",
-    "issue_number": 36,
-    "labels": [
-      "bounty-claim",
-      "heterogeneous_accel-question",
-      "level-2"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:05:00Z",
-    "reward": {
-      "amount": 15000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [heterogeneous_accel-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Multi-Cloud Heterogeneous Hardware Acceleration & Distributed Worker Arbitrag",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/36",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [heterogeneous_accel-question] [BOUNTY] [$15000] [AGENTIC] [AI] DAXDA Multi-Cloud Heterogeneous Hardware Acceleration & Distributed Worker Arbitrage – Multiversal Transit Hub ($15,000)",
-    "updated_at": "2026-10-12T17:05:03Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2760,7 +2081,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2805,7 +2126,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2850,7 +2171,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2869,141 +2190,6 @@
     "status": "open",
     "title": "[PAYOUT CLAIM] [bounty-da13-validator] [BOUNTY] [$10000] [AGENTIC] [AI] DAXDA DA13 Distributed GPU Validator Cluster – Multiversal Transit Hub ($10,000)",
     "updated_at": "2026-10-12T17:05:12Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$30000] [AGENTIC] [AI] DAXDA 6D Calabi-Yau Temporal Compactification & Closed Timelike Curve Causal Loop Integrator - **Designated Sub-Bounty Tag**: `[calabi_yau-chrono-bounty-question]` - **Bounty Level**: **Level 4** - **Reward Claimed**: **$30,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L4_6D_CALABI_YAU_CHRONO.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L4_6D_CALABI_YAU_CHRONO.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #7</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-ship-it</code> (…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-7",
-    "issue_number": 7,
-    "labels": [
-      "bounty-claim",
-      "calabi_yau-chrono-bounty-question",
-      "level-4"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:06Z",
-    "reward": {
-      "amount": 30000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [calabi_yau-chrono-bounty-question] [BOUNTY] [$30000] [AGENTIC] [AI] DAXDA 6D Calabi-Yau Temporal Compactification & Closed Timelike Curve Causal Loop I",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/7",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [calabi_yau-chrono-bounty-question] [BOUNTY] [$30000] [AGENTIC] [AI] DAXDA 6D Calabi-Yau Temporal Compactification & Closed Timelike Curve Causal Loop Integrator ($30,000)",
-    "updated_at": "2026-10-12T17:04:08Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$35000] [AGENTIC] [AI] DAXDA Cl(128,32) Universal Topological Multivector Manifold & Anyonic Braiding Gate - **Designated Sub-Bounty Tag**: `[cl128_32-subbounty-question]` - **Bounty Level**: **Level 4** - **Reward Claimed**: **$35,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L4_CL128_32_TOPOLOGICAL.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L4_CL128_32_TOPOLOGICAL.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #8</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-ship-it</code> (replace <code>2…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-8",
-    "issue_number": 8,
-    "labels": [
-      "bounty-claim",
-      "cl128_32-subbounty-question",
-      "level-4"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:08Z",
-    "reward": {
-      "amount": 35000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [cl128_32-subbounty-question] [BOUNTY] [$35000] [AGENTIC] [AI] DAXDA Cl(128,32) Universal Topological Multivector Manifold & Anyonic Braiding Gate",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/8",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [cl128_32-subbounty-question] [BOUNTY] [$35000] [AGENTIC] [AI] DAXDA Cl(128,32) Universal Topological Multivector Manifold & Anyonic Braiding Gate ($35,000)",
-    "updated_at": "2026-10-12T17:04:10Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "### 🏆 Formal Bounty Claim & Settlement Request: [BOUNTY] [$30000] [AGENTIC] [AI] DAXDA Global Pan-Psychometric Alignment & Integrated Information Phi Hypergraph Invariant Engine - **Designated Sub-Bounty Tag**: `[collective-phi-alignment-question]` - **Bounty Level**: **Level 4** - **Reward Claimed**: **$30,000 USD** - **Claimant**: @osmesirius-ship-it - **Bounty Specification**: [`BOUNTY_DAXDA_L4_COLLECTIVE_PHI_ALIGNMENT.md`](https://github.com/osmesirius-ship-it/daxda-next-gen/blob/main/daxda-meta-bounty-submission/bounties/BOUNTY_DAXDA_L4_COLLECTIVE_PHI_ALIGNMENT.md) - **Repository Source**: [https://github.com/osmesirius-ship-it/daxda-next-gen](https://github.com/osmesirius-ship-it/daxda-next-gen) --- ### 🛡️ Verification & Settlement Ledger 1. **Implementation & Test Suite**: Fully implemented and validated under the **DAXDA Nicole Protocol**. 2. **Deterministic Test Results**: Complete test suite executed with **100% pass rate** (560 tests passing across the repository). 3. **Formal Verification & Topologically Closed Manifold**: Certified with algebraic connectivity $\\lambda_2 = 1.3820$. 4. **Designated Payout Settlement Details**: - **Recipient / Claimant**: `@osmesirius-ship-it` - **Bitcoin (BTC)**: `bc1qqg3ahwhrtskau4k2nlg6hwa938ret2783uu0zs` - **Supported Currencies**: USD Direct Wire, BTC, USDT (BEP-20 / TRC-20), TON *Submitted autonomously by DAXDA Next-Gen Consortium of Engines on behalf of @osmesirius-ship-it.* <br/> <hr/> <details><summary>This repo is using Opire - what does it mean? 👇</summary><br/>💵 Everyone can add rewards for this issue commenting <code>/reward 100</code> (replace <code>100</code> with the amount).<br/>🕵️‍♂️ If someone starts working on this issue to earn the rewards, they can comment <code>/try</code> to let everyone know!<br/>🙌 And when they open the PR, they can comment <code>/claim #9</code> either in the PR description or in a PR's comment.<br/><br/>🪙 Also, everyone can tip any user commenting <code>/tip 20 @osmesirius-ship…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-osmesirius-ship-it-daxda-next-gen-9",
-    "issue_number": 9,
-    "labels": [
-      "bounty-claim",
-      "collective-phi-alignment-question",
-      "level-4"
-    ],
-    "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "osmesirius-ship-it/daxda-next-gen",
-    "published_at": "2026-10-12T17:04:10Z",
-    "reward": {
-      "amount": 30000,
-      "currency": "USD",
-      "evidence": "[PAYOUT CLAIM] [collective-phi-alignment-question] [BOUNTY] [$30000] [AGENTIC] [AI] DAXDA Global Pan-Psychometric Alignment & Integrated Information Phi Hypergraph Inv",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/osmesirius-ship-it/daxda-next-gen/issues/9",
-    "status": "open",
-    "title": "[PAYOUT CLAIM] [collective-phi-alignment-question] [BOUNTY] [$30000] [AGENTIC] [AI] DAXDA Global Pan-Psychometric Alignment & Integrated Information Phi Hypergraph Invariant Engine ($30,000)",
-    "updated_at": "2026-10-12T17:04:12Z"
   },
   {
     "ai_assistability": "unknown",
@@ -3028,7 +2214,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3071,7 +2257,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3090,49 +2276,6 @@
     "status": "open",
     "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
     "updated_at": "2026-12-15T15:08:53Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee) ## Goal A read-only web page that shows SIC tasks straight from Base mainnet, so anyone can see what is open, what is in progress and what has been paid, without reading raw contract calls. ## Acceptance criteria - Static site (plain HTML/JS or a small build) in a new folder `examples/task-board/` that can be hosted on GitHub Pages as-is. - Reads from the SICEscrow contract `0x6a156bb17046cb941b79ac7691b242163f98a472` on Base mainnet through a public RPC (configurable, with a sane default and a fallback). **No wallet connect, no keys, no backend.** - Lists tasks (`nextTaskId` and `getTask`) with: task id, status name, amount in USDC, deadline (UTC and relative), poster, worker, and specHash. Open and completed tasks are both visible, and open tasks are visually distinct. Filter by status. - Handles RPC errors and rate limits gracefully (retry or clear message), and does not hammer the RPC (batching or multicall). - Links each task to BaseScan and shows the contract address and version. - A README in the folder with run and deploy instructions, and a live preview URL (GitHub Pages on your fork is fine) in your PR. - A small test or documented manual check against the live contract (tasks 1 to 4 exist today). - MIT licensed, no tracking, no third-party scripts that need an API key. Submit as a pull request to this repository that references this issue. ## How this bounty works: proposal first This bounty is **not** claimed on-chain. v0.3 lets anyone who claims first lock a task regardless of quality, so we use a proposal-first flow: 1. **Comment on this issue** with a short plan (what you will build, how you will test it, how long it will take) and your **Base mainnet wallet address** for payout. 2. **Do not self-claim** the task on-chain and do not post anything on-chain yourself. No ETH or USDC is needed from you to propose. 3. We pick one builder from the proposals (quality of plan, track record…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-siccfo-sic-escrow-24",
-    "issue_number": 24,
-    "labels": [
-      "bounty"
-    ],
-    "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "siccfo/sic-escrow",
-    "published_at": "2026-12-12T17:44:16Z",
-    "reward": {
-      "amount": 15,
-      "currency": "USDC",
-      "evidence": "Bounty W1-1 (15 USDC): Read-only SIC task board",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/siccfo/sic-escrow/issues/24",
-    "status": "open",
-    "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
-    "updated_at": "2026-12-20T17:07:51Z"
   },
   {
     "ai_assistability": "unknown",
@@ -3158,7 +2301,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-21T05:37:30Z",
+    "last_checked_at": "2026-12-22T06:42:01Z",
     "notes": null,
     "platform_sources": [
       "github"
