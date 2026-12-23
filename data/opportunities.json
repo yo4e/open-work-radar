@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +240,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +287,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +382,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -430,7 +430,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -478,7 +478,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -525,7 +525,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -571,7 +571,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -616,7 +616,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -661,7 +661,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -708,7 +708,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -754,7 +754,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -800,7 +800,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -846,7 +846,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -893,7 +893,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -940,7 +940,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -986,7 +986,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1030,7 +1030,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1074,7 +1074,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1118,7 +1118,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1162,7 +1162,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1206,7 +1206,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1250,7 +1250,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1294,7 +1294,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1338,7 +1338,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1382,7 +1382,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1426,7 +1426,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1470,7 +1470,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1514,7 +1514,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1557,7 +1557,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1598,7 +1598,7 @@
     "issue_number": 36,
     "labels": [],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1622,7 +1622,7 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "MEMBER",
-    "body_excerpt": "## Description Intelligent search that understands typos, synonyms, and natural language queries. ## Requirements - Fuzzy string matching - Synonym detection - Natural language understanding - Search result ranking - Category filtering - Search history ## Acceptance Criteria - [ ] Fuzzy matching algorithm - [ ] Handles typos and misspellings - [ ] Understands synonyms - [ ] Natural language queries - [ ] Ranked results - [ ] Search suggestions - [ ] Unit tests included (>80% coverage) - [ ] Documentation with search examples ## Example Usage ```bash $ cortex search \"web server\" Results: 1. nginx (web server) 2. apache2 (web server) 3. caddy (web server) $ cortex search \"postgress\" # typo Did you mean: postgresql? 1. postgresql (database) 2. postgis (postgres extension) ``` **Skills:** Python, fuzzy matching, NLP, search algorithms **Bounty:** $25 upon merge **Priority:** Medium",
+    "body_excerpt": "## Problem (Pain Point cortexlinux/cortex#7 - HIGH) GRUB disappearing after Windows updates is the **#1 help request** from new dual-boot users. **Current Reality:** - Windows updates overwrite the bootloader - Linux partition becomes inaccessible - Fix requires advanced CLI knowledge - Many users give up and reinstall Windows ## Solution Build a boot repair wizard that: 1. **Detects boot state** (GRUB present, Windows-only, broken) 2. **Finds Linux partitions** automatically 3. **Repairs GRUB** with single command 4. **Validates boot entries** after repair 5. **Works from live USB** or installed system ## Bounty: $75 (+ $75 bonus after funding) Paid on merge to main. --- *Based on Linux Pain Points Research 2025-2026*",
     "category": "unknown",
     "competition": {
       "attempts": null,
@@ -1632,79 +1632,34 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "docs-bounty"
+      "bounty"
     ],
     "github_state": "open",
-    "id": "github-cxlinux-ai-cx-distro-32",
-    "issue_number": 32,
+    "id": "github-cxlinux-ai-cx-distro-22",
+    "issue_number": 22,
     "labels": [
-      "core-team",
-      "enhancement"
+      "core-team"
     ],
-    "last_changed_at": "2026-12-22T06:42:01Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_changed_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
     ],
     "project": "cxlinux-ai/cx-distro",
-    "published_at": "2025-11-12T02:28:51Z",
+    "published_at": "2026-01-03T05:28:42Z",
     "reward": {
-      "amount": 25,
+      "amount": 75,
       "currency": "USD",
-      "evidence": "**Bounty:** $25 upon merge",
+      "evidence": "## Bounty: $75 (+ $75 bonus after funding)",
       "provenance": "stated",
       "verified": false
     },
     "source": "github",
-    "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/32",
+    "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/22",
     "status": "open",
-    "title": "Smart Package Search with Fuzzy Matching",
-    "updated_at": "2026-12-21T09:01:27Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "MEMBER",
-    "body_excerpt": "## Description Suggest alternative packages when requested package unavailable. ## Requirements - Detect unavailable packages - Find similar alternatives - Compare features - Show compatibility - AI-powered suggestions - User ratings integration ## Acceptance Criteria - [ ] Detect unavailable packages - [ ] Find alternative packages - [ ] Feature comparison - [ ] Compatibility checking - [ ] LLM-powered suggestions - [ ] Rating/popularity data - [ ] Unit tests included (>80% coverage) - [ ] Documentation with suggestion examples ## Example Usage ```bash $ cortex install apache-server ❌ Package 'apache-server' not found 💡 Did you mean: 1. apache2 (recommended) - Same functionality - 50M+ downloads - Rating: 4.7/5 2. nginx - Modern alternative - Better performance - Rating: 4.9/5 Install apache2 instead? [Y/n]: ``` **Skills:** Python, similarity matching, AI/LLM **Bounty:** $25 upon merge **Priority:** Medium",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "docs-bounty"
-    ],
-    "github_state": "open",
-    "id": "github-cxlinux-ai-cx-distro-33",
-    "issue_number": 33,
-    "labels": [
-      "core-team",
-      "enhancement"
-    ],
-    "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "cxlinux-ai/cx-distro",
-    "published_at": "2025-11-12T02:20:58Z",
-    "reward": {
-      "amount": 25,
-      "currency": "USD",
-      "evidence": "**Bounty:** $25 upon merge",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/33",
-    "status": "open",
-    "title": "Alternative Package Suggestions",
-    "updated_at": "2026-12-20T23:08:41Z"
+    "title": "GRUB/Boot Repair Wizard",
+    "updated_at": "2026-12-23T02:17:19Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1730,7 +1685,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1775,7 +1730,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1821,7 +1776,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1867,7 +1822,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1908,7 +1863,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1949,7 +1904,7 @@
     "issue_number": 2,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1992,7 +1947,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2036,7 +1991,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2081,7 +2036,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2126,7 +2081,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2171,7 +2126,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2190,6 +2145,90 @@
     "status": "open",
     "title": "[PAYOUT CLAIM] [bounty-da13-validator] [BOUNTY] [$10000] [AGENTIC] [AI] DAXDA DA13 Distributed GPU Validator Cluster – Multiversal Transit Hub ($10,000)",
     "updated_at": "2026-10-12T17:05:12Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "### 📌 Project Title Interactive Slap Mobile Web App (Paid Bounty Project) ### 📝 Project Description Develop a responsive mobile web app where users can interact with a cartoon-like figure on the screen. The figure will have the ability to take on various appearances, including at least 10 different faces of whoever you prefer. The main interactive feature will be: **Slap Action:** Users can drag their finger across the screen in a slap-like motion, and the figure will react accordingly. The strength of the slap will determine the intensity of the figure's reaction, including animations like falling to the floor. The app should have a gamelike feel with responsive and smooth animations that accurately reflect the intensity of user interactions. It should be designed primarily for _Mobile Use_, ensuring full responsiveness and optimization for touch interactions. ### 🔧 Project Type Desktop App ### 🔧 Suggested Tech Stack - Frontend: React.js, Three.js (if needed for 3D animations), or any suitable web framework for responsive mobile interaction. - Animations: CSS/JS Animations, WebGL for more complex effects. ### 🚀 Complexity Intermediate ### ⏳ Estimated Time Required 1 week ### 📎 Additional Notes - **Bounty Range:** $300 - $800. - **Bonus Feature:** An additional bonus will be awarded for implementing a pat on head feature where a simple pat on the figure's head makes it smile and show a happy expression.",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-osnHQ-community-proposals-11",
+    "issue_number": 11,
+    "labels": [],
+    "last_changed_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "osnHQ/community-proposals",
+    "published_at": "2024-08-10T04:50:49Z",
+    "reward": {
+      "amount": 300,
+      "currency": "USD",
+      "evidence": "- **Bounty Range:** $300 - $800.",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/osnHQ/community-proposals/issues/11",
+    "status": "open",
+    "title": "Interactive Slap Mobile Web App (Paid Bounty Project)",
+    "updated_at": "2026-12-23T05:40:53Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "### Entry name make.fun — token launch radar bounty (token-radar-01): escrow on Solana mainnet, 8 of 10 places paid with tx signatures ### Official URL of the service https://make.fun/ ### Evidence kind Public chain transaction (tx) ### Third-party verification URL (required) https://make.fun/bounty/token-radar-01 ### Date observed (YYYY-MM-DD) 2026-12-23 ### Observed fact Observed 2026-12-23 ~01:05–01:15 UTC (10:05–10:15 KST) from public pages, public JSON and the Solana mainnet RPC; no login. 1) Bounty record. https://make.fun/api/competitions/token-radar-01 (public JSON): id token-radar-01, title \"Build the best token launch radar\", status \"resolved\", deadline 2026-12-14T10:00:00.000Z, submissionCount 94356, potUsd \"1325.00\", entryFeesUsd \"0.00\", entryFeePayers 0, paidPlaces 10. prizeBands: 1st $1,000, 2nd–5th $50 each, 6th–10th $25 each. resultsOut true, walletPaid false, placementsHeld false. winner: placement 1, handle \"irvan-motion\", amountUsd \"1000.00\". The same JSON has escrowLifecycle {state \"claimable\", resultsPosted true, payoutRootPosted true, settled true, challenge startsAt = endsAt 2026-12-14T23:08:30.000Z, attestEndsAt null} and escrowLock {cluster \"mainnet\", amount_base_units 1325000000, claimed_base_units 1175000000, held_base_units 50000000, funded_at 2026-11-14T02:08:36.790Z, status \"claimable\"} on mint EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v (USDC). Note the list endpoint https://make.fun/api/competitions reports prizesPaid false for this id while the detail JSON reports prizesPaid true; the page and the chain show 8 of 10 places paid. 2) Page text. https://make.fun/bounty/token-radar-01: \"$1,325.00 has been claimed\" — \"Reward escrow: $1,175.00 of $1,325.00 has been claimed from it, and make.fun paid $100.00 more directly from its reward wallet.\" \"Paid rewards — 8 rewards paid in USDC on Solana, each listed with its transaction signature. 8 of 10 places paid; a place is listed once its winner claims its reward.\" Rows: 1st $1,000.00 @irvan…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-remtion-payout-skip-index-6",
+    "issue_number": 6,
+    "labels": [
+      "evidence-submission"
+    ],
+    "last_changed_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "remtion/payout-skip-index",
+    "published_at": "2026-12-23T01:12:42Z",
+    "reward": {
+      "amount": 1275,
+      "currency": "USD",
+      "evidence": "[PAYOUT][make.fun] token-radar-01 escrow: 8/10 places paid $1,275 on Solana mainnet, $50 held (2026-12-23)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/remtion/payout-skip-index/issues/6",
+    "status": "open",
+    "title": "[PAYOUT][make.fun] token-radar-01 escrow: 8/10 places paid $1,275 on Solana mainnet, $50 held (2026-12-23)",
+    "updated_at": "2026-12-23T01:23:15Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2214,7 +2253,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2257,7 +2296,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2301,7 +2340,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-22T06:42:01Z",
+    "last_checked_at": "2026-12-23T05:58:27Z",
     "notes": null,
     "platform_sources": [
       "github"
