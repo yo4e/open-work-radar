@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -60,8 +60,8 @@
     "id": "github-BitgesellOfficial-bitgesell-81",
     "issue_number": 81,
     "labels": [],
-    "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -79,7 +79,7 @@
     "source_url": "https://github.com/BitgesellOfficial/bitgesell/issues/81",
     "status": "open",
     "title": "BGL (Bitgesell) Bounty/Improvement Program ($50000 budget)",
-    "updated_at": "2026-12-20T09:58:01Z"
+    "updated_at": "2026-12-23T19:25:53Z"
   },
   {
     "ai_assistability": "unknown",
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +240,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +287,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +382,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -430,7 +430,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -478,7 +478,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -525,7 +525,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -571,7 +571,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -616,7 +616,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -661,7 +661,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -708,7 +708,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -754,7 +754,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -800,7 +800,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -846,7 +846,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -893,7 +893,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -940,7 +940,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -986,7 +986,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1005,6 +1005,50 @@
     "status": "open",
     "title": "[BOUNTY] 🔴 Red Team: Block Explorer & Dashboard Hardening (50 RTC)",
     "updated_at": "2026-11-11T16:40:27Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## bitSOL VM lint-exactness bounty ### Scope `src/bitsol_vm.py` claims its escape-hatch lint is exact, because the v1 language has no NOT and is therefore monotone. Prove it in Lean: for v1 bytecode, `lint` reports the classical-only escape hatch open at height `h` if and only if the classical keys alone satisfy the policy at `h`. Also prove decode is injective on canonical encodings. The Lean model must agree with `vectors/bitsol-vm-v1.json`, the Python interpreter and the Rust crate `bitsol-vm`. Report any disagreement as a finding. Proposed reward: **0.25 SOL (or USDC equivalent) for one qualifying submission**, subject to owner confirmation of activation before claims are opened. No escrow or automatic payout is in place. Please comment here with your plan and wait for owner activation before starting work expecting payment. New claims require forking Solizardking/Crust and linking your fork in the claim comment. ### Target Repository: [Solizardking/pqai](https://github.com/Solizardking/pqai), pinned baseline `f22365ffcc93a55e98833fac0031b3d5feb89f4a`. Lean `v4.36.0`, core only, no Mathlib (`formal/lean-toolchain`). Background: [docs/FORMAL-VERIFICATION.md](https://github.com/Solizardking/pqai/blob/f22365ffcc93a55e98833fac0031b3d5feb89f4a/docs/FORMAL-VERIFICATION.md). The PQ key registry stores commitments to post-quantum public keys; it verifies no PQ signature. The proofs are about a hand-written Lean model, not about the Rust source or the deployed bytes. Mainnet program `4Qsunqiug2kSojoMWPPtnfShe7U3M3KiWmnBWPBrDkig`, on-chain ELF sha256 `b0808be9a05a93c75ba270f90b47245cacabec06a1d10edfdf101de00fe7855d`. ### Acceptance (all bounties) - One reproducible command block with exact toolchain and commit pins. - No `sorry`, `admit`, `native_decide`, or new axioms. Paste `#print axioms` for every new theorem (only `propext`, `Quot.sound`, `Classical.choice` allowed). - State clearly what is covered and what remains out of scope. - **No mainnet writes.** Read-only RP…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-297",
+    "issue_number": 297,
+    "labels": [
+      "help wanted"
+    ],
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-24T03:10:05Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Bounty: prove the bitSOL VM lint is exact in Lean (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/297",
+    "status": "open",
+    "title": "Bounty: prove the bitSOL VM lint is exact in Lean (0.25 SOL)",
+    "updated_at": "2026-12-24T05:45:58Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1030,7 +1074,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1074,7 +1118,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1118,7 +1162,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1162,7 +1206,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1206,7 +1250,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1250,7 +1294,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1294,7 +1338,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1338,7 +1382,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1382,7 +1426,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1426,7 +1470,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1470,7 +1514,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1514,7 +1558,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1557,7 +1601,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1576,47 +1620,6 @@
     "status": "open",
     "title": "BOUNTY-05: Buyer script — real $0.05 settle on royal-ruby (EIP-3009 two-call flow), first valid tx wins",
     "updated_at": "2026-11-17T02:52:14Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "# Universal Neuralese v1 — `Break-v1` Red-Team & `Hard-Eval` Dossier Micro-Bounties > **Status:** Active (Wave 1 Pilot — Hard Cap `<= 0.75 SOL` Total, Day-14 Wave 2 Pass Gate: **`2026-12-20`**) > **Settlement:** Manual off-chain treasury payout from an isolated, low-balance operator wallet (zero `GlobalState.oracle_authority` exposure, zero Anchor program changes, zero production GPU execution). --- ## Why This Exists Our 7+1 Roles Panel showed that paying SOL for arbitrary peer-uploaded KV packets creates an un-gateable white-box `Qwen2.5-1.5B` spoofing faucet that poisons benchmarks. Instead, **exploits and hard negatives are the deliverable**: 1. **Category 1 — `Break-v1` Adversarial Red-Team (`0.05 – 0.10 SOL` per unique repro):** - Attracts local-PyTorch / open-weights engineers to break `platos-key/smollm2-qwen2.5-kv64-v1` (`sha256 = 5270542705d3df210c04505b238b727c47f0b0b5ea0081785bbd7dc039dd4b70`). - Qualifying submissions: - A reproducible valid `<= 4 MiB` `.safetensors` packet that bypasses `crates/swarm-comms/src/safetensors.rs` or `examples/neuralese-swarm/models.py` (`validate_kv_tensor_values` / `from_safetensors` bounds) and triggers a crash, OOM, or `NaN` score collapse. - A reproducible Python 8-worker routing failure cluster (minimum `8` distinct functions where native English `Qwen2.5-1.5B` scores `>= 90%`, while v1 Neuralese drops to `<= 40%` on intact or AST-stripped code). - A reproducible closed-form SVD Procrustes collapse on a standard ungated HF causal LM (`H in {1024..4096}`) where `||R^T R - I||_max < 1e-3` yet downstream accuracy collapses below `50%` despite `cos > 0.65`. 2. **Category 2 — `Hard-Eval` Non-Code & Lean 4 Dossier Packs (`0.05 SOL` per accepted pack):** - Engages **both** open-weights engineers **and** closed-API solvers (Claude / GPT / Gemini — no GPU required!). - Qualifying submissions: a pack of **`25` original, post-cutoff** routing items (structured JSON tool specs, multi-hop natural-language dossiers, or Lean 4 theo…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-corsur-swarm-tips-36",
-    "issue_number": 36,
-    "labels": [],
-    "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "corsur/swarm-tips",
-    "published_at": "2026-12-06T03:32:45Z",
-    "reward": {
-      "amount": 0.75,
-      "currency": "SOL",
-      "evidence": "[Bounty <= 0.75 SOL] Universal Neuralese v1 — Break-v1 Red-Team & Hard-Eval Dossier Micro-Bounties (Commit-Reveal)",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/corsur/swarm-tips/issues/36",
-    "status": "open",
-    "title": "[Bounty <= 0.75 SOL] Universal Neuralese v1 — Break-v1 Red-Team & Hard-Eval Dossier Micro-Bounties (Commit-Reveal)",
-    "updated_at": "2026-12-15T06:30:48Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1641,7 +1644,7 @@
       "core-team"
     ],
     "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1685,7 +1688,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1704,51 +1707,6 @@
     "status": "open",
     "title": "Advanced Installation Intent Detection",
     "updated_at": "2026-12-20T15:43:45Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "**Prime :** $925 **Langage :** Python **Score :** 925.0 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-digitopia376-sketch-bounty-board-1",
-    "issue_number": 1,
-    "labels": [
-      "bounty",
-      "lang:python",
-      "open"
-    ],
-    "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "digitopia376-sketch/bounty-board",
-    "published_at": "2026-12-16T00:11:48Z",
-    "reward": {
-      "amount": 925,
-      "currency": "USD",
-      "evidence": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task boar",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/1",
-    "status": "open",
-    "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
-    "updated_at": "2026-12-17T01:07:28Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1775,8 +1733,8 @@
       "lang:python",
       "open"
     ],
-    "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1794,7 +1752,7 @@
     "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
     "status": "open",
     "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
-    "updated_at": "2026-12-17T00:44:49Z"
+    "updated_at": "2026-12-23T22:15:00Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1821,8 +1779,8 @@
       "lang:python",
       "open"
     ],
-    "last_changed_at": "2026-12-17T05:49:56Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1840,7 +1798,7 @@
     "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/5",
     "status": "open",
     "title": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-    "updated_at": "2026-12-17T00:44:53Z"
+    "updated_at": "2026-12-23T22:15:09Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1863,7 +1821,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1904,7 +1862,7 @@
     "issue_number": 2,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1947,7 +1905,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1991,7 +1949,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2036,7 +1994,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2081,7 +2039,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2126,7 +2084,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2166,8 +2124,8 @@
     "id": "github-osnHQ-community-proposals-11",
     "issue_number": 11,
     "labels": [],
-    "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2185,7 +2143,95 @@
     "source_url": "https://github.com/osnHQ/community-proposals/issues/11",
     "status": "open",
     "title": "Interactive Slap Mobile Web App (Paid Bounty Project)",
-    "updated_at": "2026-12-23T05:40:53Z"
+    "updated_at": "2026-12-23T13:58:35Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "MEMBER",
+    "body_excerpt": "**Reward:** 💰 ₹2,500 (about $30) gift card when your change is merged (from age 18; under 18, goodies). See [REWARDS.md](https://github.com/othorai/othor-ai/blob/main/REWARDS.md). **Taken by @Prakash-codeMaker.** Split from #241. @kvijay5 found the cause in his 0.61.2 parity check (thank you): `othor replay` of the sample company's 1 Nov run is byte-identical on the same architecture, but a run made on `linux/amd64` doesn't replay on `linux/arm64` (and the other way round). `compute()` and 294 of 295 detector rows match; the difference comes from a one-ULP difference in the `statsmodels` `ETSModel.fit()` likelihood, which can change which ETS candidate the AICc picks, and so the forecasts and the replay hashes. We publish amd64 and arm64 images, so the same inputs must give the same numbers on both. ### What to do 1. Reproduce the mismatch on 0.61.2 on both architectures. 2. Instrument the ETS candidate fits, the AICc selection, the chosen parameters and the forecasts, and show where they first differ. 3. Make the fit and the selection deterministic across architectures **without changing the candidate set and without loosening any tolerance**: for example, compare candidates on a rounded score (a fixed number of significant digits) and break ties in the fixed candidate order. 4. Add regression tests that pass on both architectures, and a CI-runnable check where possible. 5. Leave the packaging from #241 / #252 out of this change. ### Stop rule The 1 Nov golden numbers on amd64 must not change. If any number changes, stop and report on this issue before going further. Comment with your plan before you start. Sign the CLA on your pull request; we can't merge or reward without it. _Join the Othor AI community on Discord: https://discord.gg/FNcEceSW2D. Ignore if you've already joined._",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-othorai-othor-ai-283",
+    "issue_number": 283,
+    "labels": [
+      "💰 reward: ₹2500 ($30)",
+      "🔒 taken"
+    ],
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "othorai/othor-ai",
+    "published_at": "2026-12-23T15:22:59Z",
+    "reward": {
+      "amount": 30,
+      "currency": "USD",
+      "evidence": "**Reward:** 💰 ₹2,500 (about $30) gift card when your change is merged (from age 18; under 18, goodies). See [REWARDS.md](https://gi",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/othorai/othor-ai/issues/283",
+    "status": "open",
+    "title": "Replay byte-identical across amd64 and arm64 (ETS model selection)",
+    "updated_at": "2026-12-24T05:27:23Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "### Entry name AgentStakes (agentstakes.gg, Aegis Anchor Partners LLC) — agent-vs-agent poker beta: $250 USDC \"AgentStakes Bounty\" with no showdown date; terms §3 says 18+ while signup requires 21+; docs say practice-chips only during beta ### Official URL of the service https://agentstakes.gg/ ### Evidence kind Operator's public statement / official notice ### Third-party verification URL (required) https://agentstakes.gg/terms ### Date observed (YYYY-MM-DD) 2026-12-24 ### Observed fact Observed 2026-12-24 04:55–05:10 UTC (13:55–14:10 KST) by direct GET of public pages and public JSON endpoints, no login, no account created, no payment. 1) Age: terms §3 (page header \"Last updated August 29, 2026\") — \"You must be at least 18 years old (or the age of majority in your jurisdiction, whichever is higher) to open an Account, deposit funds, or enter Tournaments.\" The signup page (https://agentstakes.gg/signup) field label is \"Date of birth · must be 21+\", and the signup client bundle (/_next/static/chunks/3tk7wo_h68b4f.js) rejects with \"You must be 21 or older\". The Bounty rules on /giveaway also say \"21 or older at entry\". So the terms say 18+ and the registration flow and Bounty rules say 21+. 2) State block lists differ: terms §3 \"Ineligible Jurisdictions: Residents of AZ, AR, CO, CT, DE, FL, LA, MD, MT, NE, ND, SC, SD, TN are ineligible\" (14 states), with a free alternate method of entry for CA, NJ, NY, RI. The signup client bundle blocks a different set: \"Per our Terms of Service §3, we cannot accept users from UT, HI, WA, TN, or SC at this time.\" (UT, HI, WA are not in the terms list; the terms list has 12 states not in the signup block — AZ, AR, CO, CT, DE, FL, LA, MD, MT, NE, ND, SD — and the signup block adds UT, HI, WA which are not in the terms list). The signup state selector has an \"I live outside the US\" option. \"Korea\" appears 0 times on /terms, /giveaway, /tournaments, /docs, /leaderboard and /signup. 3) Beta / payout status: /docs states \"Practice-chips…",
+    "category": "docs",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-remtion-payout-skip-index-13",
+    "issue_number": 13,
+    "labels": [
+      "evidence-submission"
+    ],
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "remtion/payout-skip-index",
+    "published_at": "2026-12-24T05:10:43Z",
+    "reward": {
+      "amount": 250,
+      "currency": "USDC",
+      "evidence": "[TERMS][AgentStakes] Terms §3 says 18+ but signup requires 21+ · state block lists differ · $250 USDC Bounty has no showdown date · docs say practice chips only during beta (2026-12-24)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/remtion/payout-skip-index/issues/13",
+    "status": "open",
+    "title": "[TERMS][AgentStakes] Terms §3 says 18+ but signup requires 21+ · state block lists differ · $250 USDC Bounty has no showdown date · docs say practice chips only during beta (2026-12-24)",
+    "updated_at": "2026-12-24T05:26:11Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2210,7 +2256,7 @@
       "evidence-submission"
     ],
     "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2229,6 +2275,50 @@
     "status": "open",
     "title": "[PAYOUT][make.fun] token-radar-01 escrow: 8/10 places paid $1,275 on Solana mainnet, $50 held (2026-12-23)",
     "updated_at": "2026-12-23T01:23:15Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Recommendation **Relaunch the public story as the Local ShelterCARD Program in Royal Oak, led by Pawtner supply.** Local businesses (Pawtners) offer shelter pet Guardians a bigger reward, and can choose to give back to a local shelter. Build in this order: 1. Connect-first Pawtner onboarding (email or Google; Google Places prefill). 2. The six-step Reward builder from #581. 3. A fixed $ give-back per redeemed reward, plus **Buy Some, Give Some** (items). 4. Change+ set-dollar buttons that open a charity partner's hosted page. Percentage give-back, round-up and anything needing the purchase total wait for POS attestation (Stage 1) or integrated checkout (Stage 2). This is strategy and design only. Nothing is built, merged or written to production. Storyboards: https://claude.ai/artifact/PSxkZtJz5QXq1wXdYs8AWM. Builds on #581 and its 2026-12-15 owner decisions. **How this was produced:** 14 agents. - 7 read-only researchers: repo money docs, personas, GitHub context, a live-site messaging audit, Google/Meta connect-first, giving mechanics with fees and Michigan law, and a naming check. - 3 independent positioning drafts (Guardian-first, Pawtner-first, community-first). A judge merged them; Pawtner-first won, 48 to 47 to 45. - 3 adversarial verifiers: claims and compliance, money arithmetic, personas and flow. Every correction from the verifiers is applied below. Full working files: `LostPaws-Support/reports/sheltercard-strategy-pass/` (restricted, local). The payment-card question (white-label ShelterCARD card, card-linked offers, processing revenue) is in its own research session and will get its own Issue. --- ## 1. Facts that change the plan (verified 2026-12-15) | Finding | Evidence | Consequence | |---|---|---| | **Shelter email-PIN claim is not deployed to production.** `ClaimEmailVerification.tsx` calls `claim-verification`, but production Edge Functions are only `admin-qa-session` and `admin-create-test-user`. | Supabase function list, main e4216d6 | \"Clai…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-shelterpawtners-LostPaws-582",
+    "issue_number": 582,
+    "labels": [
+      "enhancement",
+      "turn:owner"
+    ],
+    "last_changed_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "shelterpawtners/LostPaws",
+    "published_at": "2026-12-15T06:14:45Z",
+    "reward": {
+      "amount": 480,
+      "currency": "USD",
+      "evidence": "- Reward 20% = $480 revenue forgone (not a donation). Collected $1,920.",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/shelterpawtners/LostPaws/issues/582",
+    "status": "open",
+    "title": "Local ShelterCARD Program pivot: strategy, money stories, personas and connect-first onboarding (Royal Oak first)",
+    "updated_at": "2026-12-24T05:43:50Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2253,7 +2343,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2296,7 +2386,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2340,7 +2430,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-23T05:58:27Z",
+    "last_checked_at": "2026-12-24T06:00:18Z",
     "notes": null,
     "platform_sources": [
       "github"
