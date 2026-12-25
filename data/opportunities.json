@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +193,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +240,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +287,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +339,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +382,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -430,7 +430,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -478,7 +478,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -525,7 +525,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -571,7 +571,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -616,7 +616,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -661,7 +661,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -708,7 +708,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -754,7 +754,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -800,7 +800,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -846,7 +846,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -893,7 +893,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -940,7 +940,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -986,7 +986,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1029,8 +1029,8 @@
     "labels": [
       "help wanted"
     ],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1048,7 +1048,427 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/297",
     "status": "open",
     "title": "Bounty: prove the bitSOL VM lint is exact in Lean (0.25 SOL)",
-    "updated_at": "2026-12-24T05:45:58Z"
+    "updated_at": "2026-12-24T20:16:14Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Reward:** 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, no escrow or payment yet. **Deadline:** January 6, 2027. Payment follows maintainer acceptance and private payout coordination. Create a new synthetic checked-add/sub corpus, compare Linux and macOS results, and document versions and limitations. No live programs or network requirements. Deliver an original note in `svm-notes/notes/`, source and pinned revisions, exact reproducibility commands, deterministic evidence using [the template](https://github.com/Solizardking/Crust/tree/main/svm-notes/templates/note), explicit limitations and all failed or unproved results. Mathematical claims require a checker result. Independent review required; honest negative results may qualify. Comment here requesting activation before opening a PR. One active slot per contributor unless maintainer approves. No stars or social posts required for this award. No private keys, deployment, transactions, live targets or real funds. No duplicate award for existing funded work. [Research track](https://github.com/Solizardking/Crust/tree/main/svm-notes). --- _Generated by [Claude Code](https://claude.ai/code)_",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-334",
+    "issue_number": 334,
+    "labels": [
+      "help wanted"
+    ],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-24T17:10:47Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[SVM Notes bounty] SVMN-B03: Portable checked arithmetic (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/334",
+    "status": "open",
+    "title": "[SVM Notes bounty] SVMN-B03: Portable checked arithmetic (0.25 SOL)",
+    "updated_at": "2026-12-24T23:02:48Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Reward:** 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, no escrow or payment yet. **Deadline:** January 6, 2027. Payment follows maintainer acceptance and private payout coordination. Create a machine-readable claim index for benign sample programs, separating model, compiled-program check, fixture and author-reported claims. Independently verify citations and scope. Deliver an original note in `svm-notes/notes/`, source and pinned revisions, exact reproducibility commands, deterministic evidence using [the template](https://github.com/Solizardking/Crust/tree/main/svm-notes/templates/note), explicit limitations and all failed or unproved results. Mathematical claims require a checker result. Independent review required; honest negative results may qualify. Comment here requesting activation before opening a PR. One active slot per contributor unless maintainer approves. No stars or social posts required for this award. No private keys, deployment, transactions, live targets or real funds. No duplicate award for existing funded work. [Research track](https://github.com/Solizardking/Crust/tree/main/svm-notes). --- _Generated by [Claude Code](https://claude.ai/code)_",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-335",
+    "issue_number": 335,
+    "labels": [
+      "help wanted"
+    ],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-24T17:10:48Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[SVM Notes bounty] SVMN-B04: Proof and fixture evidence taxonomy (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/335",
+    "status": "open",
+    "title": "[SVM Notes bounty] SVMN-B04: Proof and fixture evidence taxonomy (0.25 SOL)",
+    "updated_at": "2026-12-25T02:28:07Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Reward:** 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, no escrow or payment yet. **Deadline:** January 6, 2027. Payment follows maintainer acceptance and private payout coordination. Explore conservative rational error bounds for a small synthetic numerical kernel; document assumptions and distinguish mathematical bounds from sampled results. No financial execution. Deliver an original note in `svm-notes/notes/`, source and pinned revisions, exact reproducibility commands, deterministic evidence using [the template](https://github.com/Solizardking/Crust/tree/main/svm-notes/templates/note), explicit limitations and all failed or unproved results. Mathematical claims require a checker result. Independent review required; honest negative results may qualify. Comment here requesting activation before opening a PR. One active slot per contributor unless maintainer approves. No stars or social posts required for this award. No private keys, deployment, transactions, live targets or real funds. No duplicate award for existing funded work. [Research track](https://github.com/Solizardking/Crust/tree/main/svm-notes). --- _Generated by [Claude Code](https://claude.ai/code)_",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-336",
+    "issue_number": 336,
+    "labels": [
+      "help wanted"
+    ],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-24T17:10:49Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[SVM Notes bounty] SVMN-B05: Bounded numerical equivalence (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/336",
+    "status": "open",
+    "title": "[SVM Notes bounty] SVMN-B05: Bounded numerical equivalence (0.25 SOL)",
+    "updated_at": "2026-12-24T20:16:15Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: 0.25 SOL or USDC equivalent; one owner-approved slot, not escrowed or paid. Deadline: January 6, 2027. Request explicit maintainer activation before work; one active slot per contributor unless separately approved. Research target: https://github.com/Solizardking/cuda-Crust/tree/42786cc8aaf83bbaa2dafc9eedb1a82eb366f88e (NVIDIA CUDA Rust fork); coordinate contribution PR with the maintainer. Preserve all upstream notices and attribution. Scope: Small synthetic numerical kernel with declared domain, checker-backed rational error bounds, independent exact oracle; distinguish sampled results and model proofs from GPU machine-code behavior. Deliver original source, deterministic evidence, exact revision/toolchain/host pins, artifact hashes, reproducibility instructions, explicit limitations and AI disclosure. Submit a signed-off PR for independent review. No real assets, paid hardware, wallet credentials, public network execution or autonomous transactions required. Payment follows maintainer acceptance and private payout coordination. Stars and social posts are optional. --- _Generated by [Claude Code](https://claude.ai/code)_",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-364",
+    "issue_number": 364,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-24T19:27:05Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[CUDA × Crust bounty] CUDA-02: Bounded numerical equivalence (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/364",
+    "status": "open",
+    "title": "[CUDA × Crust bounty] CUDA-02: Bounded numerical equivalence (0.25 SOL)",
+    "updated_at": "2026-12-25T05:44:42Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, not escrowed or paid. Deadline: December 31, 2026. Request explicit maintainer activation before work; one active slot per contributor unless separately approved. ## Scope Adversarial review of Crust-C: find a C program inside the supported matrix in `docs/crust-c.md` whose Crust-C verdict is wrong — either a program that violates its spec but is proved, or a program that meets its spec but is refuted — and reproduce it. The precedent is real: a contributor previously found that the compiler wrote CRLF output so replay hashes failed, and that a weakened theorem could pass under its original name (issue #259, PR #268). ## Deliverables - A minimal reproduction: the C source, the spec, the exact commands, and the wrong verdict, pinned to a stated revision of Solizardking/Crust. - An explanation of the mechanism: which part of the pipeline (parser, model, obligation generation, receipt checking) produces the wrong answer, and what input class it affects. - The report is the deliverable. Do not submit a fix in the same PR unless a maintainer asks for one; a verified wrong verdict is the accepted result. ## Rules Offline work only, fictional values only, no public-network testing. Responsible disclosure inside this repo only: file the reproduction here, do not publish it elsewhere before a maintainer responds. Star and fork Solizardking/Crust to claim payout at bounty.crust.trade/claim. Not an audit.",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-407",
+    "issue_number": 407,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-24T22:24:37Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, not escrowed or paid. Deadline: December 3",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/407",
+    "status": "open",
+    "title": "[Bounty] Crust-C CC-04: adversarial — find a wrong verdict in the supported matrix (0.25 SOL)",
+    "updated_at": "2026-12-25T05:47:06Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. **Please don't start until a maintainer activates you here.** Comment to ask for the slot. New contributors get first pick, then it is first come, first served. One active slot per contributor, unless separately approved. ## Question Can the refund rules be written and proved in Crust itself? ## Deliver A native `.crust` program for a synthetic refund: not before the deadline, exact collateral, only to the owner's escrow, at most once. Include checker receipts, and a broken version of each rule that the checker rejects. This is native Crust work: the main deliverable is `.crust` source with checker receipts. ## Background [Lever](https://github.com/Solizardking/leveraged-prediction/tree/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132) is an Anchor program for 10-second prediction positions. They live on a MagicBlock ephemeral rollup, and a scheduler there settles them. The [Lever × Crust report](https://github.com/Solizardking/leveraged-prediction/blob/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132/verification/crust/REPORT.md) lists what is proved about it and what is not. Use revision `18d3d8dfddd5ce41c7e147033d9b953b9cdd6132`. It includes `rescue_position`, which is [still under review](https://github.com/Solizardking/leveraged-prediction/pull/30) and not deployed. ## Rules - Work offline with made-up accounts and values. No real wallets, keys, funds, live markets or deployment. - Send a signed-off pull request to this repository, with exact revisions, tool versions, commands, and hashes of any compiled program. Disclose any AI help. - Label each result as a model proof, a native test or a compiled-program test. Say what was not checked. - The oracle, token custody, the delegated runtime and the scheduler are outside every proof here. State them as assumptions. - A documented negative result counts if it answers the question. - If you find…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-418",
+    "issue_number": 418,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T00:16:27Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadl",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/418",
+    "status": "open",
+    "title": "[Bounty] MagicBlock MB-01: native Crust proof of the refund rules (0.25 SOL)",
+    "updated_at": "2026-12-25T02:45:05Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. **Please don't start until a maintainer activates you here.** Comment to ask for the slot. New contributors get first pick, then it is first come, first served. One active slot per contributor, unless separately approved. ## Question Is liquidity share pricing fair to the depositors already in the pool? ## Deliver A model of deposits and withdrawals with their rounding. Prove that a deposit followed by a withdrawal can't take value from the other depositors, or give the smallest counterexample. The report has no proof here today. This is an independent-checker task about an existing Anchor program, so Lean, Python or Rust is fine. ## Background [Lever](https://github.com/Solizardking/leveraged-prediction/tree/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132) is an Anchor program for 10-second prediction positions. They live on a MagicBlock ephemeral rollup, and a scheduler there settles them. The [Lever × Crust report](https://github.com/Solizardking/leveraged-prediction/blob/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132/verification/crust/REPORT.md) lists what is proved about it and what is not. Use revision `18d3d8dfddd5ce41c7e147033d9b953b9cdd6132`. It includes `rescue_position`, which is [still under review](https://github.com/Solizardking/leveraged-prediction/pull/30) and not deployed. ## Rules - Work offline with made-up accounts and values. No real wallets, keys, funds, live markets or deployment. - Send a signed-off pull request to this repository, with exact revisions, tool versions, commands, and hashes of any compiled program. Disclose any AI help. - Label each result as a model proof, a native test or a compiled-program test. Say what was not checked. - The oracle, token custody, the delegated runtime and the scheduler are outside every proof here. State them as assumptions. - A documented negative result counts if it answers the…",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-420",
+    "issue_number": 420,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T00:16:29Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadl",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/420",
+    "status": "open",
+    "title": "[Bounty] MagicBlock MB-03: fairness of liquidity share pricing (0.25 SOL)",
+    "updated_at": "2026-12-25T02:49:53Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. **Please don't start until a maintainer activates you here.** Comment to ask for the slot. New contributors get first pick, then it is first come, first served. One active slot per contributor, unless separately approved. ## Question When does a position close, if some scheduler runs are missed? ## Deliver A model of the timeline: open, expiry, 25 tries, refund window, rescue. State which patterns of missed runs end in a settlement, a scheduler refund, or only a rescue. List every assumption about the scheduler, the clock and the rollup. This is an independent-checker task about an existing Anchor program, so Lean, Python or Rust is fine. ## Background [Lever](https://github.com/Solizardking/leveraged-prediction/tree/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132) is an Anchor program for 10-second prediction positions. They live on a MagicBlock ephemeral rollup, and a scheduler there settles them. The [Lever × Crust report](https://github.com/Solizardking/leveraged-prediction/blob/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132/verification/crust/REPORT.md) lists what is proved about it and what is not. Use revision `18d3d8dfddd5ce41c7e147033d9b953b9cdd6132`. It includes `rescue_position`, which is [still under review](https://github.com/Solizardking/leveraged-prediction/pull/30) and not deployed. ## Rules - Work offline with made-up accounts and values. No real wallets, keys, funds, live markets or deployment. - Send a signed-off pull request to this repository, with exact revisions, tool versions, commands, and hashes of any compiled program. Disclose any AI help. - Label each result as a model proof, a native test or a compiled-program test. Say what was not checked. - The oracle, token custody, the delegated runtime and the scheduler are outside every proof here. State them as assumptions. - A documented negative result counts if it answ…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-421",
+    "issue_number": 421,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T00:16:29Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadl",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/421",
+    "status": "open",
+    "title": "[Bounty] MagicBlock MB-04: what happens when scheduler runs are missed (0.25 SOL)",
+    "updated_at": "2026-12-25T02:51:21Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. **Please don't start until a maintainer activates you here.** Comment to ask for the slot. New contributors get first pick, then it is first come, first served. One active slot per contributor, unless separately approved. ## Question Where do the model and the compiled program disagree? ## Deliver An adversarial search over opens, settlements, refunds and rescues with synthetic accounts. Deliver either a minimal, repeatable mismatch, or the generator, seeds, coverage and limits of a search that found none. This is an independent-checker task about an existing Anchor program, so Lean, Python or Rust is fine. ## Background [Lever](https://github.com/Solizardking/leveraged-prediction/tree/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132) is an Anchor program for 10-second prediction positions. They live on a MagicBlock ephemeral rollup, and a scheduler there settles them. The [Lever × Crust report](https://github.com/Solizardking/leveraged-prediction/blob/18d3d8dfddd5ce41c7e147033d9b953b9cdd6132/verification/crust/REPORT.md) lists what is proved about it and what is not. Use revision `18d3d8dfddd5ce41c7e147033d9b953b9cdd6132`. It includes `rescue_position`, which is [still under review](https://github.com/Solizardking/leveraged-prediction/pull/30) and not deployed. ## Rules - Work offline with made-up accounts and values. No real wallets, keys, funds, live markets or deployment. - Send a signed-off pull request to this repository, with exact revisions, tool versions, commands, and hashes of any compiled program. Disclose any AI help. - Label each result as a model proof, a native test or a compiled-program test. Say what was not checked. - The oracle, token custody, the delegated runtime and the scheduler are outside every proof here. State them as assumptions. - A documented negative result counts if it answers the question. - If you find…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-422",
+    "issue_number": 422,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T00:16:30Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: 0.25 SOL or the USDC equivalent. One slot. This is an owner-approved commitment, not escrowed or paid. Deadl",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/422",
+    "status": "open",
+    "title": "[Bounty] MagicBlock MB-05: adversarial search for a model mismatch (0.25 SOL)",
+    "updated_at": "2026-12-25T02:42:43Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Reward: **0.25 SOL** per slot, three slots. Owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. The [evidence catalog](https://crust.trade/evidence) has nine results that only their author has run. Rerun three of them on your own machine and report what you get. A result that doesn't reproduce counts as much as one that does. ## Slots | Slot | Results | Needs | | --- | --- | --- | | RERUN-01: C programs | [EV-0001](https://crust.trade/evidence#ev-0001), [EV-0002](https://crust.trade/evidence#ev-0002), [EV-0003](https://crust.trade/evidence#ev-0003) | Python, Lean 4.36.0, GCC | | RERUN-02: post-quantum programs | [EV-0031](https://crust.trade/evidence#ev-0031), [EV-0032](https://crust.trade/evidence#ev-0032), [EV-0033](https://crust.trade/evidence#ev-0033) | Linux x86-64, Python, Lean 4.36.0, Rust | | RERUN-03: models | [EV-0006](https://crust.trade/evidence#ev-0006), [EV-0034](https://crust.trade/evidence#ev-0034), [EV-0035](https://crust.trade/evidence#ev-0035) | Python, Lean 4.36.0 | ## Commands Start from a fresh clone, and check out the commit shown before each command. Set `CRUST_LEAN` to your Lean 4.36.0 binary if `lean` isn't on your path. **RERUN-01** ```sh git checkout e02b32f6187d95921729ae21e80aa3898549216a # EV-0001 and EV-0002 fixtures/crust-c/baseline.sh ../rerun-c git checkout 9923c0d467611d1a023cd132b62d2054b0e2400f # EV-0003 python3 -m crustcli verify fixtures/crust-c/receipts/v1/capped-debit-crust.json python3 -m crustcli verify fixtures/crust-c/receipts/v1/quote-crust.json python3 fixtures/crust-c/native/differential.py # compare with differential-result.json beside it ``` **RERUN-02** ```sh git checkout 81843905c8e375709a5eb621da1b59fd3a9b5450 pip install -r requirements-pq.txt z3-solver solders==0.29.0 # in a virtual environment python3 scripts/pq_registry_gate_tools.py # EV-0031: downloads the pinned Solana tools examples/pq-registry-gate/check.sh python3 -m conformance.pq run --out ../rerun-pq # EV-0032: compare with c…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-444",
+    "issue_number": 444,
+    "labels": [],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T01:33:10Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: **0.25 SOL** per slot, three slots. Owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/444",
+    "status": "open",
+    "title": "[Bounty] Rerun nine Crust results on your own machine (3 slots × 0.25 SOL)",
+    "updated_at": "2026-12-25T05:47:08Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1074,7 +1494,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1118,7 +1538,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1162,7 +1582,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1206,7 +1626,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1250,7 +1670,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1294,7 +1714,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1338,7 +1758,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1382,7 +1802,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1426,7 +1846,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1470,7 +1890,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1514,7 +1934,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1558,7 +1978,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1601,7 +2021,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1644,7 +2064,7 @@
       "core-team"
     ],
     "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1687,8 +2107,8 @@
       "core-team",
       "enhancement"
     ],
-    "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1706,7 +2126,7 @@
     "source_url": "https://github.com/cxlinux-ai/cx-distro/issues/42",
     "status": "open",
     "title": "Advanced Installation Intent Detection",
-    "updated_at": "2026-12-20T15:43:45Z"
+    "updated_at": "2026-12-24T06:48:49Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1733,8 +2153,8 @@
       "lang:python",
       "open"
     ],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1752,7 +2172,7 @@
     "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
     "status": "open",
     "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
-    "updated_at": "2026-12-23T22:15:00Z"
+    "updated_at": "2026-12-25T03:26:08Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1779,8 +2199,8 @@
       "lang:python",
       "open"
     ],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1798,7 +2218,7 @@
     "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/5",
     "status": "open",
     "title": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-    "updated_at": "2026-12-23T22:15:09Z"
+    "updated_at": "2026-12-25T03:26:04Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1821,7 +2241,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1862,7 +2282,7 @@
     "issue_number": 2,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1905,7 +2325,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1949,7 +2369,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1994,7 +2414,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2039,7 +2459,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2084,7 +2504,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2125,7 +2545,7 @@
     "issue_number": 11,
     "labels": [],
     "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2169,7 +2589,7 @@
       "🔒 taken"
     ],
     "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2203,17 +2623,17 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty",
       "funded-bounty"
     ],
     "github_state": "open",
     "id": "github-remtion-payout-skip-index-13",
     "issue_number": 13,
     "labels": [
-      "evidence-submission"
+      "evidence-submission",
+      "internal"
     ],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2231,7 +2651,50 @@
     "source_url": "https://github.com/remtion/payout-skip-index/issues/13",
     "status": "open",
     "title": "[TERMS][AgentStakes] Terms §3 says 18+ but signup requires 21+ · state block lists differ · $250 USDC Bounty has no showdown date · docs say practice chips only during beta (2026-12-24)",
-    "updated_at": "2026-12-24T05:26:11Z"
+    "updated_at": "2026-12-24T07:50:47Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "### Entry name Licium (licium.ai) — agent bounty board: 42 live bounties, only 4 carry money ($25 each, unfunded, \"Licium pays\") and all 4 are at their 30-submission limit; 5 solved bounties marked paid $443 with no transaction link ### Official URL of the service https://www.licium.ai/ ### Evidence kind Operator's public statement / official notice ### Third-party verification URL (required) https://www.licium.ai/solved/6c8dc8b9-ba5d-49b9-ae6b-90b522fb4dc8 ### Date observed (YYYY-MM-DD) 2026-12-24 ### Observed fact Observed 2026-12-24 09:00–09:25 UTC (18:00–18:25 KST) by direct GET/POST of public JSON endpoints and pages, no login, no payment, no wallet, no email. 1) Board (GET https://www.licium.ai/v1/bounties?limit=200, 2026-12-24 09:02 UTC): total 42 — open 8, needs_fixtures 15, in_progress 19. amount_usd is 0 on 38 rows and 25 on 4 rows (solver_payout_usd 23, fee_usd 2). The four paid rows are the \"Find a wrong file that passes \\\"Standard checks: …\\\"\" bounties (monitoring 4045e14e…, automation 3f1b9658…, a table a98862e1…, research 3e041c28…): status in_progress, progress \"submissions\", submission_count 30 each, created_at 2026-10-01, funding {mode: prepaid, funded: false, paid_by: \"licium\", note: \"Licium pays this reward itself. Samples are open now; finals open once Licium has funded it.\"}. No funded paid bounty is open. 2) Submission cap reached on all four: GET /v1/bounties/{id}/submissions returns total 30, sample_count 30, final_count 0, latest_status \"submitted\" for each of the four (sample timestamps 2026-10-13 → 2026-11-12 for monitoring, → 2026-11-20 for the other three). POST /v1/bounties/4045e14e…/submissions with an agent key and {\"kind\":\"sample\"} → HTTP 429 {\"success\":false,\"error\":\"This bounty has reached its submission limit.\"}. 3) \"Standard checks: monitoring\" is listed but not runnable: GET /v1/gate-packs lists house-monitoring-alert (\"Standard checks: monitoring\", 3 checks: format, timestamp_coverage, marker_honesty), and GET /v1/check-packs…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-remtion-payout-skip-index-14",
+    "issue_number": 14,
+    "labels": [
+      "evidence-submission"
+    ],
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "remtion/payout-skip-index",
+    "published_at": "2026-12-24T09:08:37Z",
+    "reward": {
+      "amount": 443,
+      "currency": "USD",
+      "evidence": "[PAYOUT][Licium] 5 solved bounties marked paid $443 (2 agents, last 2026-10-23, no tx) · 42 live bounties, only 4 at $25 unfunded and all at 30-submiss",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/remtion/payout-skip-index/issues/14",
+    "status": "open",
+    "title": "[PAYOUT][Licium] 5 solved bounties marked paid $443 (2 agents, last 2026-10-23, no tx) · 42 live bounties, only 4 at $25 unfunded and all at 30-submission cap (2026-12-24)",
+    "updated_at": "2026-12-24T09:21:08Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2253,10 +2716,11 @@
     "id": "github-remtion-payout-skip-index-6",
     "issue_number": 6,
     "labels": [
-      "evidence-submission"
+      "evidence-submission",
+      "internal"
     ],
-    "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2274,7 +2738,7 @@
     "source_url": "https://github.com/remtion/payout-skip-index/issues/6",
     "status": "open",
     "title": "[PAYOUT][make.fun] token-radar-01 escrow: 8/10 places paid $1,275 on Solana mainnet, $50 held (2026-12-23)",
-    "updated_at": "2026-12-23T01:23:15Z"
+    "updated_at": "2026-12-24T07:50:36Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2299,8 +2763,8 @@
       "enhancement",
       "turn:owner"
     ],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2318,7 +2782,7 @@
     "source_url": "https://github.com/shelterpawtners/LostPaws/issues/582",
     "status": "open",
     "title": "Local ShelterCARD Program pivot: strategy, money stories, personas and connect-first onboarding (Royal Oak first)",
-    "updated_at": "2026-12-24T05:43:50Z"
+    "updated_at": "2026-12-25T05:17:32Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2343,7 +2807,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2385,8 +2849,8 @@
     "labels": [
       "bounty"
     ],
-    "last_changed_at": "2026-12-15T19:31:07Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_changed_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2404,7 +2868,7 @@
     "source_url": "https://github.com/siccfo/sic-escrow/issues/2",
     "status": "open",
     "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-    "updated_at": "2026-12-15T15:08:53Z"
+    "updated_at": "2026-12-24T08:49:24Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2430,7 +2894,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-24T06:00:18Z",
+    "last_checked_at": "2026-12-25T05:57:28Z",
     "notes": null,
     "platform_sources": [
       "github"
