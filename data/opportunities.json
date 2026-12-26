@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -85,6 +85,186 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "OWNER",
+    "body_excerpt": "**Prime :** $3000 **Langage :** Python **Score :** 5937.5 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4436 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Bx1-dev-bounty-board-22",
+    "issue_number": 22,
+    "labels": [
+      "bounty",
+      "lang:python",
+      "open"
+    ],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Bx1-dev/bounty-board",
+    "published_at": "2026-12-16T05:06:42Z",
+    "reward": {
+      "amount": 3000,
+      "currency": "USD",
+      "evidence": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [W",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Bx1-dev/bounty-board/issues/22",
+    "status": "open",
+    "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
+    "updated_at": "2026-12-26T02:10:13Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Prime :** $3000 **Langage :** Python **Score :** 5937.5 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4437 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Bx1-dev-bounty-board-23",
+    "issue_number": 23,
+    "labels": [
+      "bounty",
+      "lang:python",
+      "open"
+    ],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Bx1-dev/bounty-board",
+    "published_at": "2026-12-16T05:06:44Z",
+    "reward": {
+      "amount": 3000,
+      "currency": "USD",
+      "evidence": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-p",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Bx1-dev/bounty-board/issues/23",
+    "status": "open",
+    "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
+    "updated_at": "2026-12-26T02:10:10Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Prime :** $3000 **Langage :** Python **Score :** 5937.5 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4435 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Bx1-dev-bounty-board-24",
+    "issue_number": 24,
+    "labels": [
+      "bounty",
+      "lang:python",
+      "open"
+    ],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Bx1-dev/bounty-board",
+    "published_at": "2026-12-16T05:06:45Z",
+    "reward": {
+      "amount": 3000,
+      "currency": "USD",
+      "evidence": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-p",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Bx1-dev/bounty-board/issues/24",
+    "status": "open",
+    "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
+    "updated_at": "2026-12-26T02:10:07Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Prime :** $3000 **Langage :** Python **Score :** 750.0 **Lien :** https://github.com/alfrexo95/bounty-bot/issues/132 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Bx1-dev-bounty-board-5",
+    "issue_number": 5,
+    "labels": [
+      "bounty",
+      "lang:python",
+      "open"
+    ],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Bx1-dev/bounty-board",
+    "published_at": "2026-12-16T00:11:57Z",
+    "reward": {
+      "amount": 3000,
+      "currency": "USD",
+      "evidence": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Bx1-dev/bounty-board/issues/5",
+    "status": "open",
+    "title": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+    "updated_at": "2026-12-26T02:10:20Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
     "body_excerpt": "This is a **synthetic release canary** for Squash's hardened/v2 runner and hosted payment flow. It is not an upstream OSS bug report. `double(value)` should multiply a number by two. The initial implementation in `src/index.mjs` adds two instead. Acceptance is defined by the committed `.squash/contract.json`: positive, zero and negative numeric inputs, built with the committed npm lockfile into `dist/index.mjs`. The frozen base must fail before funding; a solver's exact delivered commit must pass the same contract. The planned solver bounty is **$5.00**, paid through Squash after a valid claim, passing grade and payout-eligibility checks. The funder completes hosted card checkout separately. Do not start paid work until Squash confirms this issue is funded and you hold the claim. Solvers need GitHub identity, the visible linked Squash profile badge and an eligible Stripe payout account. The funder cannot also be the payee. Setup: https://app.squash.ci/setup After the bounty is funded, use `/claim` here, then `/deliver <full-commit-SHA> <public-fork-URL>` from the eligible claimant's account. Squash keeps payment and verification records; no direct or off-platform payment is requested.",
     "category": "unknown",
     "competition": {
@@ -102,7 +282,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +323,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -193,7 +373,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -240,7 +420,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -287,7 +467,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -339,7 +519,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -382,7 +562,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -430,7 +610,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -478,7 +658,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -525,7 +705,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -571,7 +751,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -616,7 +796,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -661,7 +841,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -708,7 +888,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -754,7 +934,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -800,7 +980,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -846,7 +1026,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -893,7 +1073,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -940,7 +1120,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -986,7 +1166,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1005,6 +1185,47 @@
     "status": "open",
     "title": "[BOUNTY] 🔴 Red Team: Block Explorer & Dashboard Hardening (50 RTC)",
     "updated_at": "2026-11-11T16:40:27Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Run Percolator Evidence Check on your own machine **This one is special: it's for Toly.** Percolator is [his project](https://github.com/aeyakovenko/percolator-antt), and we plan to show him the accepted report, including anything that fails. He hasn't reviewed or endorsed this bounty. Proposed reward: **0.25 SOL (or USDC equivalent) for each qualifying independent report**, two slots, 0.5 SOL in total. Both are now activated: @TANGJIE-0212 (native macOS arm64) and @mrbuho-O (native Windows 11). No escrow or automatic payout is in place. Please don't start work expecting payment unless a maintainer has activated you here. [Evidence Check](https://github.com/Solizardking/percolator-crust/blob/fceb99c1284a0ecb1b16f02372f13e649ba22f12/crust/evidence_check.py) is one local command that cross-checks Percolator's withdrawal-queue model with Crust and Lean. Nobody outside the project has reproduced it yet. We want to know whether it works for you, how long it takes you, and what is unclear. **A well-documented failure qualifies too.** This is separate from #244, which covered the AnTT proofs and ABI fixtures at an earlier commit. ### Scope Pinned commit: [`fceb99c1284a0ecb1b16f02372f13e649ba22f12`](https://github.com/Solizardking/percolator-crust/commit/fceb99c1284a0ecb1b16f02372f13e649ba22f12) of `Solizardking/percolator-crust`. You need Python 3.11+, git and Lean 4.36.0. 1. From a fresh clone, run `python3 crust/evidence_check.py --out report.md`. Include the full report and exit code. 2. Record your own time from opening the instructions to the finished report, and every place you got stuck or had to guess. 3. In a scratch copy, make at least three changes of your own that should be caught, such as a wrong rule in the Lean model or an edited fixture. Report what happened, especially if one was **not** caught. 4. Read the nine rules in [SPEC.md](https://github.com/Solizardking/percolator-crust/blob/fceb99c1284a0ecb1b16f02372f13e649ba22f12/crust/evidence/SPEC.md) and…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-259",
+    "issue_number": 259,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-23T23:28:46Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Independent reproduction bounty: Percolator Evidence Check (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/259",
+    "status": "open",
+    "title": "Independent reproduction bounty: Percolator Evidence Check (0.25 SOL)",
+    "updated_at": "2026-12-26T04:27:44Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1029,8 +1250,8 @@
     "labels": [
       "help wanted"
     ],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1048,7 +1269,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/297",
     "status": "open",
     "title": "Bounty: prove the bitSOL VM lint is exact in Lean (0.25 SOL)",
-    "updated_at": "2026-12-24T20:16:14Z"
+    "updated_at": "2026-12-25T22:32:53Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1072,8 +1293,8 @@
     "labels": [
       "help wanted"
     ],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1091,7 +1312,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/334",
     "status": "open",
     "title": "[SVM Notes bounty] SVMN-B03: Portable checked arithmetic (0.25 SOL)",
-    "updated_at": "2026-12-24T23:02:48Z"
+    "updated_at": "2026-12-25T14:29:06Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1107,7 +1328,6 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty",
       "funded-bounty"
     ],
     "github_state": "open",
@@ -1116,8 +1336,8 @@
     "labels": [
       "help wanted"
     ],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1160,7 +1380,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1201,8 +1421,8 @@
     "id": "github-Solizardking-Crust-364",
     "issue_number": 364,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1220,7 +1440,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/364",
     "status": "open",
     "title": "[CUDA × Crust bounty] CUDA-02: Bounded numerical equivalence (0.25 SOL)",
-    "updated_at": "2026-12-25T05:44:42Z"
+    "updated_at": "2026-12-25T16:45:29Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1243,8 +1463,8 @@
     "id": "github-Solizardking-Crust-407",
     "issue_number": 407,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1262,7 +1482,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/407",
     "status": "open",
     "title": "[Bounty] Crust-C CC-04: adversarial — find a wrong verdict in the supported matrix (0.25 SOL)",
-    "updated_at": "2026-12-25T05:47:06Z"
+    "updated_at": "2026-12-25T23:08:27Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1284,8 +1504,8 @@
     "id": "github-Solizardking-Crust-418",
     "issue_number": 418,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1303,7 +1523,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/418",
     "status": "open",
     "title": "[Bounty] MagicBlock MB-01: native Crust proof of the refund rules (0.25 SOL)",
-    "updated_at": "2026-12-25T02:45:05Z"
+    "updated_at": "2026-12-25T22:52:15Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1325,8 +1545,8 @@
     "id": "github-Solizardking-Crust-420",
     "issue_number": 420,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1344,7 +1564,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/420",
     "status": "open",
     "title": "[Bounty] MagicBlock MB-03: fairness of liquidity share pricing (0.25 SOL)",
-    "updated_at": "2026-12-25T02:49:53Z"
+    "updated_at": "2026-12-25T22:52:34Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1366,8 +1586,8 @@
     "id": "github-Solizardking-Crust-421",
     "issue_number": 421,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1385,7 +1605,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/421",
     "status": "open",
     "title": "[Bounty] MagicBlock MB-04: what happens when scheduler runs are missed (0.25 SOL)",
-    "updated_at": "2026-12-25T02:51:21Z"
+    "updated_at": "2026-12-25T22:52:52Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1407,8 +1627,8 @@
     "id": "github-Solizardking-Crust-422",
     "issue_number": 422,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1426,7 +1646,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/422",
     "status": "open",
     "title": "[Bounty] MagicBlock MB-05: adversarial search for a model mismatch (0.25 SOL)",
-    "updated_at": "2026-12-25T02:42:43Z"
+    "updated_at": "2026-12-26T03:00:31Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1449,8 +1669,8 @@
     "id": "github-Solizardking-Crust-444",
     "issue_number": 444,
     "labels": [],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1468,7 +1688,419 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/444",
     "status": "open",
     "title": "[Bounty] Rerun nine Crust results on your own machine (3 slots × 0.25 SOL)",
-    "updated_at": "2026-12-25T05:47:08Z"
+    "updated_at": "2026-12-26T05:32:09Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-02 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/image-rs/imageproc/tree/f28465ed1dcf35c55f9a7ebf2b22033bed168354 Research scope: geometry and pixel-value transformations on synthetic fixtures. Blood Anything reports 198/504 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this slot. Use ht…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-513",
+    "issue_number": 513,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:10:58Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/513",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-02: image-rs/imageproc automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:39:44Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-03 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/rust-itertools/itertools/tree/1cfc0a7e9a18dc223a61af9edcb010337df59165 Research scope: pure iterator arithmetic and bounded sequences. Blood Anything reports 437/914 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this slot. Use https://boun…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-514",
+    "issue_number": 514,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:10:59Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/514",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-03: rust-itertools/itertools automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:40:08Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-04 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/dtolnay/itoa/tree/9339ca99a43c550b5ee36e2afe524d1c90413461 Research scope: integer formatting and output bounds. Blood Anything reports 6/26 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this slot. Use https://bounty.crust.trade/claim priv…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-515",
+    "issue_number": 515,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:00Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-04: dtolnay/itoa automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/515",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-04: dtolnay/itoa automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:40:16Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-05 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/dtolnay/ryu/tree/75f9e707e77c89717ffb9c2a01fe2c28a016cc82 Research scope: floating-point formatting with explicit rounding semantics. Blood Anything reports 28/40 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this slot. Use https://bounty.…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-516",
+    "issue_number": 516,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:01Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-05: dtolnay/ryu automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/516",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-05: dtolnay/ryu automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:40:30Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-06 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/rust-lang/regex/tree/fde4946d4a3cb367338a21493ec91ec7106a12b4 Research scope: benign local string-processing and public API value semantics. Blood Anything reports 33/311 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this slot. Use https:/…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "reward",
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-517",
+    "issue_number": 517,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:02Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-06: rust-lang/regex automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/517",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-06: rust-lang/regex automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-26T05:07:59Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-07 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/rust-lang/log/tree/38d4dd42bac93ebca745e1d5e935205275ae8861 Research scope: pure level/filter and metadata transformations. Blood Anything reports 36/81 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this slot. Use https://bounty.crust.trad…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-518",
+    "issue_number": 518,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:03Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-07: rust-lang/log automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/518",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-07: rust-lang/log automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:40:56Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-08 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/serde-rs/json/tree/fb0e0849a5f39efdf2847519d762fd130ec9f290 Research scope: bounded synthetic JSON scalar and collection semantics; reuse CQ when compatible. Blood Anything reports 492/1009 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond thi…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-519",
+    "issue_number": 519,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:03Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-08: serde-rs/json automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/519",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-08: serde-rs/json automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:41:06Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-09 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/image-rs/image/tree/e70e9fe5073f4b298a33b72993847241a8eaaca6 Research scope: pure pixel layouts, dimension and sample arithmetic on local synthetic data. Blood Anything reports 584/1441 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this sl…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-520",
+    "issue_number": 520,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:04Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-09: image-rs/image automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/520",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-09: image-rs/image automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:41:13Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Anything — CA-10 Reward: **0.25 SOL** for one accepted contribution; owner-approved commitment, not escrowed or paid. Deadline: January 6, 2027. One active slot per contributor. Comment with a plan and wait for maintainer activation before starting. Pinned source: https://github.com/rust-lang/libm/tree/8f7436d260f000f054042545bb6e4c0d99fe35b2 Research scope: scoped numerical translation and bit/ULP comparison with explicit FP policy. Blood Anything reports 1020/1033 generated active bodies on its own pinned profile; these are reference counts, not Crust results. See [Crust Anything bootstrap #511](https://github.com/Solizardking/Crust/pull/511) and [reference methodology](https://github.com/cmdr-chara/blood-anything/blob/main/docs/status.md). This independent research is not affiliated with or endorsed by Blood Anything or upstream maintainers. ### Deliverable - Inventory active function bodies using a pinned Rust toolchain/target/features, stable source identifiers, dependencies and license attribution. Preserve blocked bodies in the denominator. - Implement or improve automatic lowering for a documented, meaningful subset to actual .crust source. Record generated, type-checked, executable, runtime-tested and formally proved counts separately. Include supported and blocked reason counts against the pinned inventory; no hand-ported bodies counted as automatic. - Provide deterministic Rust/Crust differential comparisons for benign local synthetic inputs, boundaries and explicit arithmetic/error semantics. No live systems, production targets, vulnerability research, wallet keys, signing, deployment or transactions. No unreviewed build scripts or macros; use an isolated environment. - Submit a signed-off PR with pinned revisions, tool versions, reproducible commands, artifact hashes, all failures/limits, and AI assistance disclosure. Review is required; full-library translation is a stretch goal, not a requirement for acceptance. No extra reward beyond this s…",
+    "category": "translation",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "translation-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-521",
+    "issue_number": 521,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-25T16:11:05Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Anything bounty] CA-10: rust-lang/libm automatic translation (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/521",
+    "status": "open",
+    "title": "[Crust Anything bounty] CA-10: rust-lang/libm automatic translation (0.25 SOL)",
+    "updated_at": "2026-12-25T22:43:10Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "Owner-approved Crust Bot bounty: one slot, 0.25 SOL upon documented maintainer acceptance. Deadline: January 6, 2027. **Crust Bot requirement.** This slot must be requested and delivered on GitHub by a user running Crust Bot (https://x.ai/bot/ndRfSS3Jj4l3F8qHm-5KO). The request comment and the delivery must include the Crust Bot run disclosure. ### Scope With Crust Bot, make public read-only checks of the Crust surfaces that agents use, and compare what they publish with the repository at a pinned revision. ### Checks 1. `curl -sS https://crust.trade/.well-known/oauth-protected-resource/mcp`: record status and JSON. Note that `https://crust.trade/.well-known/oauth-authorization-server` may return 404 and that the authorization server metadata is published by the authorization server named in the protected-resource document. 2. One unauthenticated POST to `https://crust.trade/mcp` with `{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}`: record the status. It should refuse without a token. Do not sign in, and do not paste any token. 3. Compare the tool names in SKILL.md with `python3 tools/skill_sync.py`. 4. `curl -sS https://bounty.crust.trade/api/bounties`: record status, `totals`, `ledger_updated_at`, `payout_channel` and `claims_open`, and compare slot counts with `bounties/ledger.json` at the pinned revision. 5. `curl -sS https://crust.trade/SKILL.md` and compare its SHA-256 with `SKILL.md` and `site/SKILL.md` in the checkout. 6. Studio: compare the program list that Studio shows with `site/programs.json` (`schema` `crust/site-programs/v1`) and `examples/programs/*.crust`. Record any endpoint that returns 404 rather than guessing a replacement. ### Deliverables Exact curl commands, HTTP status codes, response SHA-256 values, a parity table (match, mismatch, not available), and a small PR for any documented mismatch. No load testing, no repeated polling, no authenticated calls, no writes (no Hub registration or receipt publication). ### Requirements Original work,…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-666",
+    "issue_number": 666,
+    "labels": [],
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T04:39:39Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Bot bounty] BOT-03: Crust Bot MCP, bounty API and Studio read-only surface verification (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/666",
+    "status": "open",
+    "title": "[Crust Bot bounty] BOT-03: Crust Bot MCP, bounty API and Studio read-only surface verification (0.25 SOL)",
+    "updated_at": "2026-12-26T05:44:58Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1494,7 +2126,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1538,7 +2170,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1582,7 +2214,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1626,7 +2258,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1670,7 +2302,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1714,7 +2346,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1758,7 +2390,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1802,7 +2434,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1846,7 +2478,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1890,7 +2522,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1934,7 +2566,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1978,7 +2610,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2021,7 +2653,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2064,7 +2696,7 @@
       "core-team"
     ],
     "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2108,7 +2740,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2132,98 +2764,6 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "OWNER",
-    "body_excerpt": "**Prime :** $3000 **Langage :** Python **Score :** 5937.5 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4435 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-digitopia376-sketch-bounty-board-24",
-    "issue_number": 24,
-    "labels": [
-      "bounty",
-      "claimed",
-      "lang:python",
-      "open"
-    ],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "digitopia376-sketch/bounty-board",
-    "published_at": "2026-12-16T05:06:45Z",
-    "reward": {
-      "amount": 3000,
-      "currency": "USD",
-      "evidence": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-p",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
-    "status": "open",
-    "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
-    "updated_at": "2026-12-25T03:26:08Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "**Prime :** $3000 **Langage :** Python **Score :** 750.0 **Lien :** https://github.com/alfrexo95/bounty-bot/issues/132 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %.",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-digitopia376-sketch-bounty-board-5",
-    "issue_number": 5,
-    "labels": [
-      "bounty",
-      "claimed",
-      "lang:python",
-      "open"
-    ],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "digitopia376-sketch/bounty-board",
-    "published_at": "2026-12-16T00:11:57Z",
-    "reward": {
-      "amount": 3000,
-      "currency": "USD",
-      "evidence": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/digitopia376-sketch/bounty-board/issues/5",
-    "status": "open",
-    "title": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-    "updated_at": "2026-12-25T03:26:04Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
     "body_excerpt": "If you find some bugs on my website, I will pay $1000 bounty",
     "category": "unknown",
     "competition": {
@@ -2241,7 +2781,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2282,7 +2822,7 @@
     "issue_number": 2,
     "labels": [],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2325,7 +2865,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2369,7 +2909,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2414,7 +2954,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2459,7 +2999,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2504,7 +3044,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2544,8 +3084,8 @@
     "id": "github-osnHQ-community-proposals-11",
     "issue_number": 11,
     "labels": [],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2563,7 +3103,7 @@
     "source_url": "https://github.com/osnHQ/community-proposals/issues/11",
     "status": "open",
     "title": "Interactive Slap Mobile Web App (Paid Bounty Project)",
-    "updated_at": "2026-12-23T13:58:35Z"
+    "updated_at": "2026-12-25T13:08:01Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2588,8 +3128,8 @@
       "💰 reward: ₹2500 ($30)",
       "🔒 taken"
     ],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_changed_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2607,7 +3147,7 @@
     "source_url": "https://github.com/othorai/othor-ai/issues/283",
     "status": "open",
     "title": "Replay byte-identical across amd64 and arm64 (ETS model selection)",
-    "updated_at": "2026-12-24T05:27:23Z"
+    "updated_at": "2026-12-25T08:02:58Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2633,7 +3173,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2676,7 +3216,7 @@
       "evidence-submission"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2720,7 +3260,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2764,7 +3304,7 @@
       "turn:owner"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2807,7 +3347,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2850,7 +3390,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2894,7 +3434,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-25T05:57:28Z",
+    "last_checked_at": "2026-12-26T05:50:36Z",
     "notes": null,
     "platform_sources": [
       "github"
