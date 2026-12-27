@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -60,8 +60,8 @@
     "id": "github-BitgesellOfficial-bitgesell-81",
     "issue_number": 81,
     "labels": [],
-    "last_changed_at": "2026-12-24T06:00:18Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -79,7 +79,7 @@
     "source_url": "https://github.com/BitgesellOfficial/bitgesell/issues/81",
     "status": "open",
     "title": "BGL (Bitgesell) Bounty/Improvement Program ($50000 budget)",
-    "updated_at": "2026-12-23T19:25:53Z"
+    "updated_at": "2026-12-27T05:37:20Z"
   },
   {
     "ai_assistability": "unknown",
@@ -106,7 +106,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -151,7 +151,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -196,7 +196,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -241,7 +241,7 @@
       "open"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -282,7 +282,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -323,7 +323,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -373,7 +373,7 @@
       "🤖 Bot-Tier-2: Template-Sybil [S:21-40]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -420,7 +420,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -467,7 +467,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -519,7 +519,7 @@
       "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]"
     ],
     "last_changed_at": "2026-11-11T06:14:58Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -562,7 +562,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -610,7 +610,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-20T04:57:16Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -658,7 +658,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -705,7 +705,7 @@
       "major"
     ],
     "last_changed_at": "2026-11-04T06:19:10Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -751,7 +751,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -796,7 +796,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -841,7 +841,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -888,7 +888,7 @@
       "propagation"
     ],
     "last_changed_at": "2026-12-02T21:37:17Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -934,7 +934,7 @@
       "open"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -980,7 +980,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1026,7 +1026,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1073,7 +1073,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1120,7 +1120,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1166,7 +1166,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1206,8 +1206,8 @@
     "id": "github-Solizardking-Crust-259",
     "issue_number": 259,
     "labels": [],
-    "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1225,7 +1225,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/259",
     "status": "open",
     "title": "Independent reproduction bounty: Percolator Evidence Check (0.25 SOL)",
-    "updated_at": "2026-12-26T04:27:44Z"
+    "updated_at": "2026-12-26T06:20:48Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1251,7 +1251,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1294,7 +1294,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1337,7 +1337,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1380,7 +1380,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1421,8 +1421,8 @@
     "id": "github-Solizardking-Crust-364",
     "issue_number": 364,
     "labels": [],
-    "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1440,7 +1440,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/364",
     "status": "open",
     "title": "[CUDA × Crust bounty] CUDA-02: Bounded numerical equivalence (0.25 SOL)",
-    "updated_at": "2026-12-25T16:45:29Z"
+    "updated_at": "2026-12-26T06:20:44Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1464,7 +1464,7 @@
     "issue_number": 407,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1505,7 +1505,7 @@
     "issue_number": 418,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1546,7 +1546,7 @@
     "issue_number": 420,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1587,7 +1587,7 @@
     "issue_number": 421,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1628,7 +1628,7 @@
     "issue_number": 422,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1669,8 +1669,8 @@
     "id": "github-Solizardking-Crust-444",
     "issue_number": 444,
     "labels": [],
-    "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1688,7 +1688,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/444",
     "status": "open",
     "title": "[Bounty] Rerun nine Crust results on your own machine (3 slots × 0.25 SOL)",
-    "updated_at": "2026-12-26T05:32:09Z"
+    "updated_at": "2026-12-26T14:07:51Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1711,7 +1711,7 @@
     "issue_number": 513,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1752,7 +1752,7 @@
     "issue_number": 514,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1793,7 +1793,7 @@
     "issue_number": 515,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1834,7 +1834,7 @@
     "issue_number": 516,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1868,16 +1868,14 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "bounty",
-      "reward",
       "translation-bounty"
     ],
     "github_state": "open",
     "id": "github-Solizardking-Crust-517",
     "issue_number": 517,
     "labels": [],
-    "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1895,7 +1893,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/517",
     "status": "open",
     "title": "[Crust Anything bounty] CA-06: rust-lang/regex automatic translation (0.25 SOL)",
-    "updated_at": "2026-12-26T05:07:59Z"
+    "updated_at": "2026-12-26T06:20:46Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1918,7 +1916,7 @@
     "issue_number": 518,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1959,7 +1957,7 @@
     "issue_number": 519,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2000,7 +1998,7 @@
     "issue_number": 520,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2041,7 +2039,7 @@
     "issue_number": 521,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2081,8 +2079,8 @@
     "id": "github-Solizardking-Crust-666",
     "issue_number": 666,
     "labels": [],
-    "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2100,7 +2098,670 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/666",
     "status": "open",
     "title": "[Crust Bot bounty] BOT-03: Crust Bot MCP, bounty API and Studio read-only surface verification (0.25 SOL)",
-    "updated_at": "2026-12-26T05:44:58Z"
+    "updated_at": "2026-12-27T02:26:40Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "> Crust is undertaking an independent review of Percolator's published proof and toolchain evidence. Our goal is to improve reproducibility and clarity about formal assurance, not to imply an audit or official affiliation. **[R17-01] documentation of assurance scope. One slot, 0.25 SOL for accepted work; deadline 2027-01-06.** A commitment is not escrow and not a payment. This is independent research, not an audit and not an official affiliation with Percolator or its authors. ### Scope Write a short reader note quoting the published \"not audited\" wording and the conditional assumptions stated in the pinned published documents (`aeyakovenko/percolator-lean` `54c7ebe` and `8504f03c9f`, `aeyakovenko/percolator-cli` `9aa6ff63b8`), without protocol behavior instructions. Documentation only. ### Deliverables 1. Quote, rather than paraphrase, the published wording, for example percolator-lean README \"Research software. No independent production audit is claimed.\" and percolator-cli README \"For education only. Not audited: proofs in Lean are not an audit.\" 2. List the conditional assumptions those documents state, each tied to repository, revision and file. 3. Keep the note readable for a newcomer and do not add protocol behavior instructions. 4. Name every source by repository, revision and file, include commands, toolchain versions and SHA-256 values where artifacts are produced, state limits, and report build, runtime replay (LiteSVM/Agave), scoped proof, Lean exact-ELF proof and deployment each as passed, failed or not run. ### Published document pins (documents only; no cluster queried) - [`aeyakovenko/percolator-lean` @ `54c7ebe`](https://github.com/aeyakovenko/percolator-lean/tree/54c7ebe641d4ea6b3f3f0e343fb0c023d74c83cd) - [`aeyakovenko/percolator-lean` @ `8504f03c9f`](https://github.com/aeyakovenko/percolator-lean/tree/8504f03c9fceba94c1f2bf6dcb0d2b74b3236329) - [`aeyakovenko/percolator-cli` @ `9aa6ff63b8`](https://github.com/aeyakovenko/percolator-cli/tree/9aa6f…",
+    "category": "docs",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "docs-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-712",
+    "issue_number": 712,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T15:29:20Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Round 17 bounty] R17-01: documentation of assurance scope (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/712",
+    "status": "open",
+    "title": "[Round 17 bounty] R17-01: documentation of assurance scope (0.25 SOL)",
+    "updated_at": "2026-12-26T19:01:35Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "> Crust is undertaking an independent review of Percolator's published proof and toolchain evidence. Our goal is to improve reproducibility and clarity about formal assurance, not to imply an audit or official affiliation. **[R17-02] checksum and version provenance table. One slot, 0.25 SOL for accepted work; deadline 2027-01-06.** A commitment is not escrow and not a payment. This is independent research, not an audit and not an official affiliation with Percolator or its authors. ### Scope Build a revision table of document pins, toolchain pins and published size/hash manifests at `aeyakovenko/percolator-lean` `54c7ebe` and at later published HEAD `8504f03c9f`, each row labeled by revision. Published documents only; no live deployment comparison. ### Deliverables 1. One row per pin or manifest entry: repository, revision, file, value (toolchain, dependency pin, size or hash), and the revision label. 2. Record the `lean-toolchain`, `lakefile.toml`, `lake-manifest.json` and README pins at each revision, including the `lean-svm` pins. 3. Record published size/hash manifest entries where the documents publish them. Do not compare against any live deployment. 4. Name every source by repository, revision and file, include commands, toolchain versions and SHA-256 values where artifacts are produced, state limits, and report build, runtime replay (LiteSVM/Agave), scoped proof, Lean exact-ELF proof and deployment each as passed, failed or not run. ### Published document pins (documents only; no cluster queried) - [`aeyakovenko/percolator-lean` @ `54c7ebe`](https://github.com/aeyakovenko/percolator-lean/tree/54c7ebe641d4ea6b3f3f0e343fb0c023d74c83cd) - [`aeyakovenko/percolator-lean` @ `8504f03c9f`](https://github.com/aeyakovenko/percolator-lean/tree/8504f03c9fceba94c1f2bf6dcb0d2b74b3236329) - [`aeyakovenko/percolator-cli` @ `9aa6ff63b8`](https://github.com/aeyakovenko/percolator-cli/tree/9aa6ff63b80e403426ba4390a1e23ddefb0c7159) Track spec: `research/round-17/README.md` in…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "docs-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-713",
+    "issue_number": 713,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T15:29:22Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Round 17 bounty] R17-02: checksum and version provenance table (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/713",
+    "status": "open",
+    "title": "[Round 17 bounty] R17-02: checksum and version provenance table (0.25 SOL)",
+    "updated_at": "2026-12-27T02:27:00Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "> Crust is undertaking an independent review of Percolator's published proof and toolchain evidence. Our goal is to improve reproducibility and clarity about formal assurance, not to imply an audit or official affiliation. **[R17-03] TCB evidence taxonomy glossary. One slot, 0.25 SOL for accepted work; deadline 2027-01-06.** A commitment is not escrow and not a payment. This is independent research, not an audit and not an official affiliation with Percolator or its authors. ### Scope Write a glossary separating **Documented**, **Model-level proof**, **Compiled-code certificate**, **Reproduced**, and **Independent audit**, with one published example per label and a note on what each label does not establish. ### Deliverables 1. Define each of the five labels in plain language. 2. Give one published example per label, cited by repository, revision and file. 3. For each label, state what it does not establish (for example, a matching hash or passing receipt is not a proof, and a Lean model theorem is not an exact-ELF proof). 4. Name every source by repository, revision and file, include commands, toolchain versions and SHA-256 values where artifacts are produced, state limits, and report build, runtime replay (LiteSVM/Agave), scoped proof, Lean exact-ELF proof and deployment each as passed, failed or not run. ### Published document pins (documents only; no cluster queried) - [`aeyakovenko/percolator-lean` @ `54c7ebe`](https://github.com/aeyakovenko/percolator-lean/tree/54c7ebe641d4ea6b3f3f0e343fb0c023d74c83cd) - [`aeyakovenko/percolator-lean` @ `8504f03c9f`](https://github.com/aeyakovenko/percolator-lean/tree/8504f03c9fceba94c1f2bf6dcb0d2b74b3236329) - [`aeyakovenko/percolator-cli` @ `9aa6ff63b8`](https://github.com/aeyakovenko/percolator-cli/tree/9aa6ff63b80e403426ba4390a1e23ddefb0c7159) Track spec: `research/round-17/README.md` in draft PR #710. ### Guardrails (apply to this slot) - Strictly offline, documentation, provenance and reproducibility work only. - No mai…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "docs-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-714",
+    "issue_number": 714,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T15:29:24Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Round 17 bounty] R17-03: TCB evidence taxonomy glossary (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/714",
+    "status": "open",
+    "title": "[Round 17 bounty] R17-03: TCB evidence taxonomy glossary (0.25 SOL)",
+    "updated_at": "2026-12-26T19:01:38Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "> Crust is undertaking an independent review of Percolator's published proof and toolchain evidence. Our goal is to improve reproducibility and clarity about formal assurance, not to imply an audit or official affiliation. **[R17-05] cross-document consistency note. One slot, 0.25 SOL for accepted work; deadline 2027-01-06.** A commitment is not escrow and not a payment. This is independent research, not an audit and not an official affiliation with Percolator or its authors. ### Scope Record, as documents, that the `aeyakovenko/percolator-cli` README at `9aa6ff63b8` still cites percolator-lean `54c7ebe` and `TypedCertifiedIndex`, while later percolator-lean HEAD `8504f03c9f` cites `programs.json` and says no theorem currently ties a promise to the bytes. No deployment inference. ### Deliverables 1. Quote the CLI README passages that cite percolator-lean `54c7ebe` and `TypedCertifiedIndex`, with file and revision. 2. Quote the percolator-lean `8504f03c9f` passages that cite `programs.json` and state what is currently proved, with file and revision. 3. Describe the difference as a documentation observation only. Do not infer which bytes are deployed from a document revision. 4. Name every source by repository, revision and file, include commands, toolchain versions and SHA-256 values where artifacts are produced, state limits, and report build, runtime replay (LiteSVM/Agave), scoped proof, Lean exact-ELF proof and deployment each as passed, failed or not run. ### Published document pins (documents only; no cluster queried) - [`aeyakovenko/percolator-lean` @ `54c7ebe`](https://github.com/aeyakovenko/percolator-lean/tree/54c7ebe641d4ea6b3f3f0e343fb0c023d74c83cd) - [`aeyakovenko/percolator-lean` @ `8504f03c9f`](https://github.com/aeyakovenko/percolator-lean/tree/8504f03c9fceba94c1f2bf6dcb0d2b74b3236329) - [`aeyakovenko/percolator-cli` @ `9aa6ff63b8`](https://github.com/aeyakovenko/percolator-cli/tree/9aa6ff63b80e403426ba4390a1e23ddefb0c7159) Track spec: `research/round…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "docs-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-716",
+    "issue_number": 716,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T15:29:26Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Round 17 bounty] R17-05: cross-document consistency note (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/716",
+    "status": "open",
+    "title": "[Round 17 bounty] R17-05: cross-document consistency note (0.25 SOL)",
+    "updated_at": "2026-12-26T19:01:40Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Native Builder Challenge · Beginner **BUILD-01 · one slot · 0.25 SOL on documented acceptance · submission deadline January 6, 2027.** Owner-approved commitment, not escrowed or paid. Our goal is original native Crust programs that help developers learn and build. Original fictional inventory counter, capacity and reservation consistency. ### Deliverables - Original native .crust source, readable explanation, pinned compiler/tool versions, exact reproducible local commands and separate expected results. - Ordinary synthetic valid and invalid-input tests; scoped rules where supported, reported compiler output and SHA-256 hashes. State explicitly what was not run or proved. - An independent reference or comparison where meaningful; do not copy existing submissions or claim unsupported completeness. - DCO Signed-off-by, license compliance, AI assistance disclosure, and a focused PR linking this issue. ### Participation Star and fork Solizardking/Crust before requesting activation. Comment with a short plan and wait for a maintainer to activate you. One active slot per stable GitHub account; finish previous work first. No reward for unactivated work. New terms apply to this slot only; earlier awards retain original terms. Acceptance follows evidence review, not just submission. Claim via https://crust.trade/claim once universally open, no DMs or payout details in public. No further rewards implied. ### Scope Strictly local, fictional examples; no real funds, wallets, transaction signing, broadcasts, live APIs or deployment. No exploitation, vulnerability reproduction or third-party targeting. Report limits honestly; avoid weakening checks for performance.",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-725",
+    "issue_number": 725,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T16:11:57Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Bounty] BUILD-01: Bounded inventory counter (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/725",
+    "status": "open",
+    "title": "[Bounty] BUILD-01: Bounded inventory counter (0.25 SOL)",
+    "updated_at": "2026-12-27T01:41:35Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Native Builder Challenge · Beginner **BUILD-02 · one slot · 0.25 SOL on documented acceptance · submission deadline January 6, 2027.** Owner-approved commitment, not escrowed or paid. Our goal is original native Crust programs that help developers learn and build. Original fictional points calculator, exact integer rounding and nonnegative bounded totals. ### Deliverables - Original native .crust source, readable explanation, pinned compiler/tool versions, exact reproducible local commands and separate expected results. - Ordinary synthetic valid and invalid-input tests; scoped rules where supported, reported compiler output and SHA-256 hashes. State explicitly what was not run or proved. - An independent reference or comparison where meaningful; do not copy existing submissions or claim unsupported completeness. - DCO Signed-off-by, license compliance, AI assistance disclosure, and a focused PR linking this issue. ### Participation Star and fork Solizardking/Crust before requesting activation. Comment with a short plan and wait for a maintainer to activate you. One active slot per stable GitHub account; finish previous work first. No reward for unactivated work. New terms apply to this slot only; earlier awards retain original terms. Acceptance follows evidence review, not just submission. Claim via https://crust.trade/claim once universally open, no DMs or payout details in public. No further rewards implied. ### Scope Strictly local, fictional examples; no real funds, wallets, transaction signing, broadcasts, live APIs or deployment. No exploitation, vulnerability reproduction or third-party targeting. Report limits honestly; avoid weakening checks for performance.",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "reward"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-726",
+    "issue_number": 726,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T16:11:57Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Bounty] BUILD-02: Points and rewards calculator (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/726",
+    "status": "open",
+    "title": "[Bounty] BUILD-02: Points and rewards calculator (0.25 SOL)",
+    "updated_at": "2026-12-27T05:37:49Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Crust Native Builder Challenge · Beginner **BUILD-04 · one slot · 0.25 SOL on documented acceptance · submission deadline January 6, 2027.** Owner-approved commitment, not escrowed or paid. Our goal is original native Crust programs that help developers learn and build. Original fictitious quota and usage bookkeeping model; no authentication or billing service integration. ### Deliverables - Original native .crust source, readable explanation, pinned compiler/tool versions, exact reproducible local commands and separate expected results. - Ordinary synthetic valid and invalid-input tests; scoped rules where supported, reported compiler output and SHA-256 hashes. State explicitly what was not run or proved. - An independent reference or comparison where meaningful; do not copy existing submissions or claim unsupported completeness. - DCO Signed-off-by, license compliance, AI assistance disclosure, and a focused PR linking this issue. ### Participation Star and fork Solizardking/Crust before requesting activation. Comment with a short plan and wait for a maintainer to activate you. One active slot per stable GitHub account; finish previous work first. No reward for unactivated work. New terms apply to this slot only; earlier awards retain original terms. Acceptance follows evidence review, not just submission. Claim via https://crust.trade/claim once universally open, no DMs or payout details in public. No further rewards implied. ### Scope Strictly local, fictional examples; no real funds, wallets, transaction signing, broadcasts, live APIs or deployment. No exploitation, vulnerability reproduction or third-party targeting. Report limits honestly; avoid weakening checks for performance.",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-728",
+    "issue_number": 728,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T16:11:59Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Bounty] BUILD-04: Subscription usage ledger (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/728",
+    "status": "open",
+    "title": "[Bounty] BUILD-04: Subscription usage ledger (0.25 SOL)",
+    "updated_at": "2026-12-27T01:41:37Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Crust Perps — PERPS-01: Record schema and provenance **PERPS-01 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. Spec: [`research/crust-perps/tracks/PERPS-01.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/PERPS-01.md) · tracks overview: [`research/crust-perps/tracks/README.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/README.md) · research pack: [`research/crust-perps/`](https://github.com/Solizardking/Crust/tree/main/research/crust-perps) (introduced in #723). ### Scope Tighten the fictional record schema so every synthetic tape, event and receipt carries explicit provenance: schema id, source hashes, model label, and artifact label. Keep those three labels distinct. Offline synthetic fixtures only. Starting files: [`schemas/event.schema.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/schemas/event.schema.json), [`schemas/replay.schema.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/schemas/replay.schema.json), [`schemas/receipt.schema.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/schemas/receipt.schema.json), [`replay.py`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/replay.py). ### Acceptance criteria - [ ] Every accepted tape uses `crust-perps-replay/v1`, `synthetic-offline`, and a `FICT:` market id. - [ ] Receipts record source hashes, a model label, and an artifact hash. - [ ] Unknown fields, wrong types, and oversized inputs are rejected with a structured failure. - [ ] A receipt never sets `live_router`, `quote_validity`, `custody`, `returns`, or `deployed_code_proof` to true. - [ ] Replay commands, toolchain versions, and SHA-256 values are included. - [ ] DCO sign-off and AI disclosure are present. ### Replay ```sh…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-759",
+    "issue_number": 759,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:10Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Perps bounty] PERPS-01: Record schema and provenance (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/759",
+    "status": "open",
+    "title": "[Crust Perps bounty] PERPS-01: Record schema and provenance (0.25 SOL)",
+    "updated_at": "2026-12-27T00:41:33Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Crust Perps — PERPS-02: Fictional accounting parity **PERPS-02 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. Spec: [`research/crust-perps/tracks/PERPS-02.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/PERPS-02.md) · tracks overview: [`research/crust-perps/tracks/README.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/README.md) · research pack: [`research/crust-perps/`](https://github.com/Solizardking/Crust/tree/main/research/crust-perps) (introduced in #723). ### Scope Extend or independently replay the fictional fee and funding accounting so the Crust model and the integer reference agree on named cases and a bounded sweep. Remainders stay unallocated. Conservation of the closed fictional book holds. Starting files: [`models/accounting.crust`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/models/accounting.crust), [`reference/integer_ref.py`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/reference/integer_ref.py), [`parity.py`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/parity.py), [`fixtures/accounting_cases.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/fixtures/accounting_cases.json). ### Acceptance criteria - [ ] Checked `u64` arithmetic; overflow and underflow refuse rather than wrap. - [ ] Fee and funding use stated floor rounding and remainder numerators. - [ ] Named fixtures match both engines, including rejection codes. - [ ] A bounded exhaustive or documented sweep reports zero mismatches. - [ ] The integer reference still does not import Crust. - [ ] No claim about real positions, margin, liquidation, or venue correctness. - [ ] Replay commands, versions, hashes, DCO and AI disclosure. ### Replay ```sh python3 -m compiler…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-760",
+    "issue_number": 760,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:11Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Perps bounty] PERPS-02: Fictional accounting parity (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/760",
+    "status": "open",
+    "title": "[Crust Perps bounty] PERPS-02: Fictional accounting parity (0.25 SOL)",
+    "updated_at": "2026-12-26T21:19:32Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Crust Perps — PERPS-03: Replay receipts **PERPS-03 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. Spec: [`research/crust-perps/tracks/PERPS-03.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/PERPS-03.md) · tracks overview: [`research/crust-perps/tracks/README.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/README.md) · research pack: [`research/crust-perps/`](https://github.com/Solizardking/Crust/tree/main/research/crust-perps) (introduced in #723). ### Scope Make fictional event replay independently repeatable: same tape, same receipt bytes after canonical serialization, and the same structured rejection codes for negative tapes. Starting files: [`models/events.crust`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/models/events.crust), [`replay.py`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/replay.py), [`fixtures/synthetic_tape.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/fixtures/synthetic_tape.json), [`fixtures/negative_tapes.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/fixtures/negative_tapes.json). ### Acceptance criteria - [ ] Sequence numbers are strictly `previous + 1`; timestamps never move backwards. - [ ] Equal timestamps are allowed; reversed timestamps are rejected. - [ ] Event count, timestamp and input size bounds are enforced. - [ ] Each negative case reports `ok: false` and the expected failure code. - [ ] Two fresh replays of the positive tape produce the same final book and source hashes. - [ ] Receipts keep source, model and artifact labels distinct. - [ ] Replay commands, versions, hashes, DCO and AI disclosure. ### Replay ```sh python3 research/crust-perps/replay.py > /tmp/perps-replay-1.json python3 re…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-761",
+    "issue_number": 761,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:11Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Perps bounty] PERPS-03: Replay receipts (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/761",
+    "status": "open",
+    "title": "[Crust Perps bounty] PERPS-03: Replay receipts (0.25 SOL)",
+    "updated_at": "2026-12-26T18:07:00Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Crust Perps — PERPS-04: Host performance **PERPS-04 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. Spec: [`research/crust-perps/tracks/PERPS-04.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/PERPS-04.md) · tracks overview: [`research/crust-perps/tracks/README.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/README.md) · research pack: [`research/crust-perps/`](https://github.com/Solizardking/Crust/tree/main/research/crust-perps) (introduced in #723). ### Scope Measure parsing, arithmetic and serialization of the identical local synthetic workload, with compile timing reported separately from replay timing. Results are host observations, not a ranking and not a Solana CU claim. Host observations only; no public trading endpoint. Starting files: [`bench.py`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/bench.py), [`fixtures/synthetic_tape.json`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/fixtures/synthetic_tape.json). ### Acceptance criteria - [ ] The same tape is used for parse, arithmetic, replay and serialize timings. - [ ] Compile/load time is reported separately from replay time. - [ ] The harness never opens a network connection or calls a public trading endpoint. - [ ] The report includes iteration count, toolchain versions, and a statement of limits. - [ ] Correctness still holds: the replayed book matches the pinned synthetic result. - [ ] Replay commands, hashes, DCO and AI disclosure. ### Replay ```sh python3 research/crust-perps/bench.py --smoke python3 research/crust-perps/replay.py ``` ### Out of scope Mainnet CU, public RPC, live routers, and any comparison that implies a live venue ranking. ### Participation and rules - This slot is **funded and open for activation** at *…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-762",
+    "issue_number": 762,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:12Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Perps bounty] PERPS-04: Host performance (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/762",
+    "status": "open",
+    "title": "[Crust Perps bounty] PERPS-04: Host performance (0.25 SOL)",
+    "updated_at": "2026-12-27T01:24:15Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Crust Perps — PERPS-05: Independent review **PERPS-05 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. Spec: [`research/crust-perps/tracks/PERPS-05.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/PERPS-05.md) · tracks overview: [`research/crust-perps/tracks/README.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/tracks/README.md) · research pack: [`research/crust-perps/`](https://github.com/Solizardking/Crust/tree/main/research/crust-perps) (introduced in #723). ### Scope Independently rerun the offline Crust Perps checks from a clean checkout, compare receipts with the published hashes, and report disagreements, limits, and any label mix-up between source, model and artifact. No security challenge or exploit replay. Starting files: [`README.md`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/README.md), [`check.sh`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/check.sh), [`evidence/index.html`](https://github.com/Solizardking/Crust/blob/main/research/crust-perps/evidence/index.html). ### Acceptance criteria - [ ] Reviewer did not author the implementation under review. - [ ] `sh research/crust-perps/check.sh` is rerun; passed, failed and not-run items are listed. - [ ] Positive replay, negative replay, parity and bench smoke are each reported. - [ ] The static evidence page is inspected and confirmed to label everything synthetic/offline. - [ ] The review states what the receipts do not show: live router, quote validity, custody, returns, deployed-code proof. - [ ] No security challenge or exploit replay is added. - [ ] Commands, versions, hashes, DCO and AI disclosure. ### Replay ```sh sh research/crust-perps/check.sh ``` ### Out of scope Activating slots, signing, broadcast, deployment, trade pla…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-763",
+    "issue_number": 763,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:13Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust Perps bounty] PERPS-05: Independent review (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/763",
+    "status": "open",
+    "title": "[Crust Perps bounty] PERPS-05: Independent review (0.25 SOL)",
+    "updated_at": "2026-12-26T18:10:14Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Imperial × Crust — IMP-01: Documentation and version matrix **IMP-01 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. This is independent, paper-only Imperial × Crust interface research. It does **not** claim affiliation or partnership with Imperial. Lane spec: [`research/imperial-crust/lanes/IMP-01.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/lanes/IMP-01.md) · submission template: [`research/imperial-crust/issue-templates/IMP-01.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/issue-templates/IMP-01.md) · research pack: [`research/imperial-crust/`](https://github.com/Solizardking/Crust/tree/main/research/imperial-crust) (introduced in #724). ### Scope Catalogue Imperial's current documented public data interfaces, semantics, units, nullable fields, source dates, and unavailable or retired routes. Documentation only. No live trading and no live API calls. Read official documentation strictly as published documents. ### Acceptance criteria - [ ] Signed-off source with DCO. - [ ] Tool versions and exact commands. - [ ] Independent reference: official docs URLs and fetch hashes. - [ ] Pass/fail/not-run table. - [ ] Limitations and AI disclosure. - [ ] Unavailable pages recorded even when HTTP status is 200. - [ ] Historical adapter encodings marked unverified unless current official docs restate them. ### Required artifacts Updated [`SOURCES.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/SOURCES.md), fetch log, and limitations. ### Replay (from the repository root, Python 3.10+) ```sh python3 research/imperial-crust/python/replay.py python3 research/imperial-crust/python/replay.py --check python3 research/imperial-crust/tests/test_imp.py -v ``` ### Participation and rules - This slot is **funded and open for activa…",
+    "category": "docs",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "docs-bounty",
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-764",
+    "issue_number": 764,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:14Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Imperial × Crust bounty] IMP-01: Documentation and version matrix (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/764",
+    "status": "open",
+    "title": "[Imperial × Crust bounty] IMP-01: Documentation and version matrix (0.25 SOL)",
+    "updated_at": "2026-12-27T02:27:21Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Imperial × Crust — IMP-02: Fictional market-record normalization **IMP-02 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. This is independent, paper-only Imperial × Crust interface research. It does **not** claim affiliation or partnership with Imperial. Lane spec: [`research/imperial-crust/lanes/IMP-02.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/lanes/IMP-02.md) · submission template: [`research/imperial-crust/issue-templates/IMP-02.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/issue-templates/IMP-02.md) · research pack: [`research/imperial-crust/`](https://github.com/Solizardking/Crust/tree/main/research/imperial-crust) (introduced in #724). ### Scope Pin an original fixture schema, compile native Crust checked numeric conversions, and verify parity against an independent decimal/integer reference for stated units and missing/nullable fields. ### Acceptance criteria - [ ] Original schema, not a copied third-party OpenAPI file. - [ ] Absent, null, and present zero stay distinct. - [ ] Crust checked conversions compile and match the independent reference on the pinned fixtures. - [ ] Overflow and non-canonical decimals fail closed. - [ ] Pass/fail/not-run table, commands, versions, hashes, limitations, AI disclosure, DCO. ### Out of scope Live markets, live quotes, and unverified historical wire scales presented as current fact. ### Replay (from the repository root, Python 3.10+) ```sh python3 research/imperial-crust/python/replay.py python3 research/imperial-crust/python/replay.py --check python3 research/imperial-crust/tests/test_imp.py -v ``` ### Participation and rules - This slot is **funded and open for activation** at **0.25 SOL** in [`bounties/ledger.json`](https://github.com/Solizardking/Crust/blob/main/bounties/ledger.json). It…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-765",
+    "issue_number": 765,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:14Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Imperial × Crust bounty] IMP-02: Fictional market-record normalization (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/765",
+    "status": "open",
+    "title": "[Imperial × Crust bounty] IMP-02: Fictional market-record normalization (0.25 SOL)",
+    "updated_at": "2026-12-26T22:58:11Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "## Imperial × Crust — IMP-05: Static paper-only evidence view **IMP-05 · one slot · 0.25 SOL on documented maintainer acceptance · submission deadline January 6, 2027.** Owner-approved commitment, unpaid and not escrowed. **Funded and open for activation** in `bounties/ledger.json`. This is independent, paper-only Imperial × Crust interface research. It does **not** claim affiliation or partnership with Imperial. Lane spec: [`research/imperial-crust/lanes/IMP-05.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/lanes/IMP-05.md) · submission template: [`research/imperial-crust/issue-templates/IMP-05.md`](https://github.com/Solizardking/Crust/blob/main/research/imperial-crust/issue-templates/IMP-05.md) · research pack: [`research/imperial-crust/`](https://github.com/Solizardking/Crust/tree/main/research/imperial-crust) (introduced in #724). ### Scope Static/paper-only evidence showcase comparing fictional fixtures and reporting schema completeness, source pins, and deterministic SHA-256 hashes. ### Acceptance criteria - [ ] Replay reproduces hashes aside from measured local latency. - [ ] Evidence view states no affiliation, no orders, and no personalized recommendations. - [ ] Independent checker path documented. - [ ] Commands, versions, pass/fail/not-run, limitations, AI disclosure, DCO. ### Replay (from the repository root, Python 3.10+) ```sh python3 research/imperial-crust/python/replay.py python3 research/imperial-crust/python/replay.py --check python3 research/imperial-crust/tests/test_imp.py -v ``` ### Participation and rules - This slot is **funded and open for activation** at **0.25 SOL** in [`bounties/ledger.json`](https://github.com/Solizardking/Crust/blob/main/bounties/ledger.json). It is not assigned. Comment with a short plan and wait for **explicit maintainer activation** before starting paid work. No reward for unactivated work. - **One active slot per account** across the Crust ecosystem. - **Prospective star/fork require…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "funded-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-768",
+    "issue_number": 768,
+    "labels": [],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-26T17:05:17Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Imperial × Crust bounty] IMP-05: Static paper-only evidence view (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/768",
+    "status": "open",
+    "title": "[Imperial × Crust bounty] IMP-05: Static paper-only evidence view (0.25 SOL)",
+    "updated_at": "2026-12-26T20:06:50Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "## Scope Reconcile #777 position accounting limits. Demonstrate fictional pro-rata fees, rewards and accrual/withdrawal accounting using deterministic local test fixtures and scoped receipts. No real custody or transfer. Part of the owner-approved Crust DeFAI Round 1 proposal #810. Research only: no real funds, signing, broadcasting, production deployment, exploitation, or autonomous execution. Use benign synthetic/local evidence and published official documentation. ## Reward and activation 0.25 SOL or USDC equivalent; owner-approved commitment, not escrowed or paid. Comment with your plan and confirm you have starred and forked Solizardking/Crust. One active bounty per GitHub account; complete current assignments first. Wait for explicit maintainer activation; no automatic assignment. Target submission deadline January 6, 2027, consistent with the current fellowship cohort; coordinate with maintainers if more time is needed. ## Acceptance Signed-off PR; pinned inputs/tools, reproducible commands, evidence hashes, scope/limitations and independent maintainer review. Existing accepted work and original eligibility terms remain unchanged. No duplicate rewards. Claims only via https://crust.trade/claim under published terms once open; no DMs or public wallet details. Roadmap: https://github.com/Solizardking/Crust/pull/810",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty",
+      "docs-bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-814",
+    "issue_number": 814,
+    "labels": [
+      "bounty"
+    ],
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-27T01:03:23Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "[Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/814",
+    "status": "open",
+    "title": "[Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL)",
+    "updated_at": "2026-12-27T03:32:49Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2126,7 +2787,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2170,7 +2831,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2214,7 +2875,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2258,7 +2919,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2302,7 +2963,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2346,7 +3007,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2390,7 +3051,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2434,7 +3095,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2478,7 +3139,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2522,7 +3183,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2566,7 +3227,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2610,7 +3271,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2653,7 +3314,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2696,7 +3357,7 @@
       "core-team"
     ],
     "last_changed_at": "2026-12-23T05:58:27Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2740,7 +3401,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2781,7 +3442,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2821,8 +3482,8 @@
     "id": "github-intuition-box-Liquid-Democracy-2",
     "issue_number": 2,
     "labels": [],
-    "last_changed_at": "2026-12-21T05:37:30Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2840,7 +3501,7 @@
     "source_url": "https://github.com/intuition-box/Liquid-Democracy/issues/2",
     "status": "open",
     "title": "Mission 11: ERC-7710 Liquid Democracy — Production Implementation",
-    "updated_at": "2026-12-20T08:41:03Z"
+    "updated_at": "2026-12-26T09:01:04Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2865,7 +3526,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2909,7 +3570,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2954,7 +3615,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2999,7 +3660,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3044,7 +3705,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3085,7 +3746,7 @@
     "issue_number": 11,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3129,7 +3790,7 @@
       "🔒 taken"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3173,7 +3834,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3213,10 +3874,11 @@
     "id": "github-remtion-payout-skip-index-14",
     "issue_number": 14,
     "labels": [
-      "evidence-submission"
+      "evidence-submission",
+      "internal"
     ],
-    "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_changed_at": "2026-12-27T05:42:18Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3234,7 +3896,7 @@
     "source_url": "https://github.com/remtion/payout-skip-index/issues/14",
     "status": "open",
     "title": "[PAYOUT][Licium] 5 solved bounties marked paid $443 (2 agents, last 2026-10-23, no tx) · 42 live bounties, only 4 at $25 unfunded and all at 30-submission cap (2026-12-24)",
-    "updated_at": "2026-12-24T09:21:08Z"
+    "updated_at": "2026-12-26T23:32:08Z"
   },
   {
     "ai_assistability": "unknown",
@@ -3260,7 +3922,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3304,7 +3966,7 @@
       "turn:owner"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3347,7 +4009,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3390,7 +4052,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3434,7 +4096,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-26T05:50:36Z",
+    "last_checked_at": "2026-12-27T05:42:18Z",
     "notes": null,
     "platform_sources": [
       "github"
