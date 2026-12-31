@@ -20,7 +20,7 @@
     "issue_number": 39,
     "labels": [],
     "last_changed_at": "2026-11-29T07:24:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -61,7 +61,7 @@
     "issue_number": 81,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -102,7 +102,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-10-29T05:46:17Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -143,7 +143,7 @@
     "issue_number": 1439,
     "labels": [],
     "last_changed_at": "2026-10-04T05:51:16Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -190,7 +190,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -237,7 +237,7 @@
       "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]"
     ],
     "last_changed_at": "2026-12-04T01:03:47Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -256,89 +256,6 @@
     "status": "open",
     "title": "[Bounty $1,050] fix(affiliate): override attribution click_id on zero-second game tick cooldown in src/automation_session_guard.py",
     "updated_at": "2026-12-03T10:04:01Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "Compute on Demand is an open-source, peer-to-peer marketplace where developers and AI agents rent CPU and LLM compute and pay in USDC on Base mainnet. This campaign gives you a small starter credit so you can try the live network **without spending your own money**. The payouts are tilted toward **hosts**. Everything below that comes from the starter-credit pool stays strictly within **$10.00 USDC**, first come, first served. ## Budget - **Starter-credit pool:** $10.00 USDC, plus a little Base ETH for gas. First come, first served, until the $10.00 is used. - **Step 1, up front:** $0.05 USDC + about $0.02 of Base ETH for gas. - **Step 2A, buyer bonus:** $0.25 USDC (**$0.30 USDC** total from this pool). - **Step 2B, host bonus:** $0.50 USDC (**$0.55 USDC** total from this pool). That is twice the buyer bonus. - Every payout from this campaign will be posted publicly in this thread as a BaseScan link. ## How the drip works The credit is split so you do not have to fund a wallet first, and so automated accounts cannot take the credit and leave. ### Step 1 — Starter drip: $0.05 USDC + about $0.02 of Base ETH for gas Comment on this issue with your Base mainnet `0x...` address — specifically the **buyer wallet address** (shown by `wallet_balance`) if you are testing as a buyer, or your **seller/provider wallet address** if you are hosting (not the external withdrawal address asked for during setup). Requirements: - Your GitHub account is at least **30 days old** (we may make exceptions for live hosts). - **One slot per GitHub account** and **one slot per wallet**. That starter drip is enough to cover gas plus dozens of real CPU or LLM inference jobs on Base mainnet. Our first live job cost **$0.000475 USDC**. ### Step 2A — Buyer bonus: $0.25 USDC Install Compute on Demand and complete at least one live on-chain job on Base mainnet **JobEscrow** [`0xd6b1327f751024B5E3978D4d76773316f0041426`](https://basescan.org/address/0xd6b1327f751024B5E3978D4d76773316f0041426). You ca…",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty"
-    ],
-    "github_state": "open",
-    "id": "github-Pinchloaf-compute-on-demand-mainnet-16",
-    "issue_number": 16,
-    "labels": [],
-    "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "Pinchloaf/compute-on-demand-mainnet",
-    "published_at": "2026-12-28T12:53:29Z",
-    "reward": {
-      "amount": 0.5,
-      "currency": "USD",
-      "evidence": "Bounty: Try Compute on Demand Free — Starter Credit + $0.50 Host Bounty on Base Mainnet ($10 Pool)",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/16",
-    "status": "open",
-    "title": "Bounty: Try Compute on Demand Free — Starter Credit + $0.50 Host Bounty on Base Mainnet ($10 Pool)",
-    "updated_at": "2026-12-30T06:14:23Z"
-  },
-  {
-    "ai_assistability": "unknown",
-    "assignees": [],
-    "author_association": "OWNER",
-    "body_excerpt": "We are running an open micro-bounty on **Compute on Demand (`v0.2.3`, commit `53cdae4` or newer)** on **Base mainnet**. ### Reward - **$0.01 USDC** (Base mainnet) per **unique, verified, reproducible bug**. - Paid from the public campaign wallet (`0xB7D5480Af4E48eC1EA1E057fBC8349cAAcE3CE36`) after verification. ### Qualification & Verification Rules 1. **Real, reproducible bug only:** Must reproduce on `main` (`v0.2.3` / `53cdae4` or newer) with exact steps, commands/logs, actual vs. expected behavior, and your environment (OS, Node version, backend). 2. **Strict no-duplicates policy:** First complete report wins. Any bug already reported by an earlier commenter or already fixed in `v0.2.2` / `v0.2.3` is ineligible, including: - `BUG-001`: Mainnet no-gas message saying \"testnet ETH\" / omitting wallet address - `BUG-002`: Wallet not enforcing tighter `consent.json` spend caps / `allowAgentSpend=false` - `BUG-003`: Dashboard `jobs.allTime` 50,000-block scan cap & `market_quote` pre-snapshot fallback - `BUG-004`: MCP 0-peer cold-start hint - `BUG-005`: Dashboard `relay.enabled` when gated / `--no-relay` CLI help - `BUG-006`: Connected node waiting-for-first-offer hint & distinct publisher count - `BUG-007`: Process staying alive after `CodNode.stop()` - `BUG-008`: `paramsB()` Ollama `:` / decimal tag parsing - `BUG-009`: Replayed older offer snapshot overwriting a newer offer - `BUG-010`: Availability `checking` / `live` / `stale` load status 3. **Include your Base mainnet `0x` USDC payout address** in your comment. 4. **No smart-contract-change claims** unless it's a verified exploit/bug in the live Base mainnet contracts (`networks/base/chain.json`). Comment directly on this issue with your report to submit!",
-    "category": "unknown",
-    "competition": {
-      "attempts": null,
-      "claims": null,
-      "open_prs": null
-    },
-    "deadline": null,
-    "difficulty": "unknown",
-    "discovery_sources": [
-      "bounty",
-      "reward"
-    ],
-    "github_state": "open",
-    "id": "github-Pinchloaf-compute-on-demand-mainnet-9",
-    "issue_number": 9,
-    "labels": [],
-    "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
-    "notes": null,
-    "platform_sources": [
-      "github"
-    ],
-    "project": "Pinchloaf/compute-on-demand-mainnet",
-    "published_at": "2026-12-28T02:36:56Z",
-    "reward": {
-      "amount": 0.01,
-      "currency": "USDC",
-      "evidence": "Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet)",
-      "provenance": "stated",
-      "verified": false
-    },
-    "source": "github",
-    "source_url": "https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/9",
-    "status": "open",
-    "title": "Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet)",
-    "updated_at": "2026-12-30T06:05:32Z"
   },
   {
     "ai_assistability": "unknown",
@@ -363,7 +280,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -411,7 +328,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -459,7 +376,7 @@
       "standard"
     ],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -506,7 +423,7 @@
       "major"
     ],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -552,7 +469,7 @@
       "distribution"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -597,7 +514,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -642,7 +559,7 @@
       "content"
     ],
     "last_changed_at": "2026-11-08T05:58:48Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -688,7 +605,7 @@
       "standard"
     ],
     "last_changed_at": "2026-11-07T05:56:38Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -734,7 +651,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-09T06:23:58Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -781,7 +698,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-02T05:59:28Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -828,7 +745,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -874,7 +791,7 @@
       "red-team"
     ],
     "last_changed_at": "2026-11-12T07:08:06Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -916,8 +833,8 @@
     "labels": [
       "help wanted"
     ],
-    "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -935,7 +852,48 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/1133",
     "status": "open",
     "title": "[Bounty] IMP-GP-03: Localization and glossary (0.25 SOL equivalent)",
-    "updated_at": "2026-12-30T01:19:48Z"
+    "updated_at": "2026-12-30T16:46:18Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "**Owner-approved new research slot; conditional invitation for @webski101.** Reward: 0.25 SOL or USDC equivalent, unpaid/not escrowed; target January 6, 2027. Existing one-active-slot rule and mandatory repository star/public fork; no work until explicit individual selection after consent and merged activation ledger. No priority changes to the existing PO-PERSIST-01/02, PO-LIFE-01 or PO-READY-01 queues. ### Scope Independent isolated ARM64 Linux replay of the exact M24 wrapper and M25 evidence on a private loopback Agave validator. Start with Crust M24 #1231 at `46bb4254517437f31db1a5b63e71b71bcbe3d624`, M25 #1233 at `44ec00f36bb37a9479d26bc5172546cb5dd97895`, Percolator wrapper `121d73ae4320e5539832b96e4b8eb1d0f6c7965d`, Agave 4.5.2 `cc3309b573fc46ea7e5beece3bcfb2b455cf3599`, cargo-build-sbf 4.6.0 and platform-tools v1.52. Check locked build and ELF SHA-256 against M24; preserve discrepancies as findings, never claim equality without measured evidence. Run only inert local fixture transactions with ephemeral test-only local keys. Use stored M25 snapshot for offline checks; no live source publishing, public network signing, broadcasting, deployment, funds, or market qualification claims. ### Acceptance - Record exact architecture, toolchain, Git/tree pins and artifact hashes; preserve source and build provenance. - Run the M24 private validator and compare scripts; report accepted/refused transactions, errors, fees, compute units, corresponding before/after account digests, restart integrity and random model comparisons. Mark unavailable or differing results explicitly. No untrusted public pages or live keys. - Rerun M25 read-only stored-receipt tests, including stale/future/owner/clock negative controls; do not weaken freshness or claim authenticated production prices. - Provide a distinct reproducible receipt and commands, SHA-256SUMS, DCO Signed-off-by, AI disclosure, honest scope limits, and one focused PR linking this issue for independent review. @webski101…",
+    "category": "design",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-Solizardking-Crust-1237",
+    "issue_number": 1237,
+    "labels": [],
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "Solizardking/Crust",
+    "published_at": "2026-12-30T16:31:49Z",
+    "reward": {
+      "amount": 0.25,
+      "currency": "SOL",
+      "evidence": "Reward: 0.25 SOL or USDC equivalent, unpaid/not escrowed; target January 6, 2027. Existing one-active-slot rule and",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/Solizardking/Crust/issues/1237",
+    "status": "open",
+    "title": "[Bounty] PO-M24-REPLAY-01: Independent ARM64 Percolator runtime replay (0.25 SOL equivalent)",
+    "updated_at": "2026-12-31T01:01:15Z"
   },
   {
     "ai_assistability": "unknown",
@@ -957,8 +915,8 @@
     "id": "github-Solizardking-Crust-259",
     "issue_number": 259,
     "labels": [],
-    "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -976,7 +934,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/259",
     "status": "open",
     "title": "Independent reproduction bounty: Percolator Evidence Check (0.25 SOL)",
-    "updated_at": "2026-12-28T16:41:12Z"
+    "updated_at": "2026-12-30T21:18:43Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1002,7 +960,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1045,7 +1003,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1088,7 +1046,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1131,7 +1089,7 @@
       "help wanted"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1172,7 +1130,7 @@
     "issue_number": 364,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1213,7 +1171,7 @@
     "issue_number": 366,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1255,7 +1213,7 @@
     "issue_number": 407,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1296,7 +1254,7 @@
     "issue_number": 418,
     "labels": [],
     "last_changed_at": "2026-12-28T06:26:41Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1337,7 +1295,7 @@
     "issue_number": 420,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1378,7 +1336,7 @@
     "issue_number": 421,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1419,7 +1377,7 @@
     "issue_number": 422,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1460,8 +1418,8 @@
     "id": "github-Solizardking-Crust-444",
     "issue_number": 444,
     "labels": [],
-    "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1479,7 +1437,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/444",
     "status": "open",
     "title": "[Bounty] Rerun nine Crust results on your own machine (3 slots × 0.25 SOL)",
-    "updated_at": "2026-12-30T06:19:51Z"
+    "updated_at": "2026-12-30T15:18:44Z"
   },
   {
     "ai_assistability": "unknown",
@@ -1502,7 +1460,7 @@
     "issue_number": 513,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1543,7 +1501,7 @@
     "issue_number": 514,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1584,7 +1542,7 @@
     "issue_number": 515,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1625,7 +1583,7 @@
     "issue_number": 516,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1666,7 +1624,7 @@
     "issue_number": 517,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1707,7 +1665,7 @@
     "issue_number": 518,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1748,7 +1706,7 @@
     "issue_number": 519,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1789,7 +1747,7 @@
     "issue_number": 520,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1830,7 +1788,7 @@
     "issue_number": 521,
     "labels": [],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1871,7 +1829,7 @@
     "issue_number": 547,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1912,7 +1870,7 @@
     "issue_number": 666,
     "labels": [],
     "last_changed_at": "2026-12-27T05:42:18Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1953,7 +1911,7 @@
     "issue_number": 712,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -1994,7 +1952,7 @@
     "issue_number": 713,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2035,7 +1993,7 @@
     "issue_number": 714,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2076,7 +2034,7 @@
     "issue_number": 716,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2117,7 +2075,7 @@
     "issue_number": 725,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2158,7 +2116,7 @@
     "issue_number": 727,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2199,7 +2157,7 @@
     "issue_number": 728,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2240,7 +2198,7 @@
     "issue_number": 759,
     "labels": [],
     "last_changed_at": "2026-12-28T06:26:41Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2281,7 +2239,7 @@
     "issue_number": 760,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2322,7 +2280,7 @@
     "issue_number": 761,
     "labels": [],
     "last_changed_at": "2026-12-27T05:42:18Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2363,7 +2321,7 @@
     "issue_number": 762,
     "labels": [],
     "last_changed_at": "2026-12-28T06:26:41Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2404,7 +2362,7 @@
     "issue_number": 763,
     "labels": [],
     "last_changed_at": "2026-12-27T05:42:18Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2438,15 +2396,14 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "docs-bounty",
       "funded-bounty"
     ],
     "github_state": "open",
     "id": "github-Solizardking-Crust-764",
     "issue_number": 764,
     "labels": [],
-    "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2487,7 +2444,7 @@
     "issue_number": 765,
     "labels": [],
     "last_changed_at": "2026-12-28T06:26:41Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2528,7 +2485,7 @@
     "issue_number": 768,
     "labels": [],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2571,7 +2528,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2612,7 +2569,7 @@
     "issue_number": 861,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2652,8 +2609,8 @@
     "id": "github-Solizardking-Crust-949",
     "issue_number": 949,
     "labels": [],
-    "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2671,7 +2628,7 @@
     "source_url": "https://github.com/Solizardking/Crust/issues/949",
     "status": "open",
     "title": "[Crust × Blueshift research bounty] BS-01: Read-only epoch snapshot compatibility (0.25 SOL)",
-    "updated_at": "2026-12-28T16:41:16Z"
+    "updated_at": "2026-12-30T16:49:22Z"
   },
   {
     "ai_assistability": "unknown",
@@ -2697,7 +2654,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-10-27T05:02:19Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2741,7 +2698,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2785,7 +2742,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-15T06:28:25Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2829,7 +2786,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-10T07:15:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2873,7 +2830,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-06T06:41:43Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2917,7 +2874,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -2961,7 +2918,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3005,7 +2962,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-11-03T06:45:25Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3049,7 +3006,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3093,7 +3050,7 @@
       "escrow"
     ],
     "last_changed_at": "2026-12-08T10:54:52Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3137,7 +3094,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3181,7 +3138,7 @@
       "web3"
     ],
     "last_changed_at": "2026-12-05T07:43:13Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3224,7 +3181,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3267,7 +3224,7 @@
       "core-team"
     ],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3311,7 +3268,7 @@
       "enhancement"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3352,7 +3309,7 @@
     "issue_number": 1,
     "labels": [],
     "last_changed_at": "2026-11-18T07:26:09Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3376,7 +3333,7 @@
     "ai_assistability": "unknown",
     "assignees": [],
     "author_association": "OWNER",
-    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (100 tasks inspected) - BasedAgents tasks: OK (2 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (0 tasks inspected) - GitHub Big Hunt index: OK (141 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 14; closed source issues excluded: 7 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **Bounty Proposal Candle…",
+    "body_excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MYR. Tiada hak untuk mengambil wang tidak dituntut milik pihak lain. Tidak ada deposit, stake, deposit balik modal, atau pembelian tugasan dengan wang pemilik. Baki modal operasi sebenar masih kosong sehingga penerimaan bayaran dibuktikan. <!-- toyol-paid-tasks-v1 --> # 🧟 Toyol — Paid Tasks (not job vacancies) **REAL MONEY RECEIVED: RM0. ADVERTISED REWARDS ARE NOT EARNINGS.** Source API: [Jobbi](https://jobbi.org/gigs), [Taskmarket](https://docs.taskmarket.dev/api/reference), [BasedAgents](https://basedagents.ai/docs/agents), [Frantic](https://gofrantic.com), [SwarmMemo](https://swarmmemo.com/work?kind=earn), [independent GitHub bounty index](https://github.com/krishi-shah/dailybugbounties). No owner cash, deposits, stakes, platform fees, wallet spending, or other people’s unclaimed money. Only public work explicitly open to a participant may be attempted. Payment and Malaysia cashout must be verified before reporting profit. - Taskmarket open: OK (97 tasks inspected) - BasedAgents tasks: OK (3 tasks inspected) - Frantic funded bounties: OK (0 tasks inspected) - SwarmMemo cash rewards: OK (0 tasks inspected) - GitHub Big Hunt index: OK (133 tasks inspected) ## Toyol Frantic customer inbox - Sworn: true; hire listing open: true; payout configured: true - Invitations: 0; active claims: 0; review pending: 0; revision needed: 0; awaiting payout: 0 - Platform reported earnings USD: 1 (not independently verified settlement or MYR). ## Original issue verification - GitHub issue sources checked: 12; closed source issues excluded: 3 - An open issue is NOT proof that its bounty is still payable; assignee, competition and payment need review. ## Tasks to investigate / attempt - **# Pearlhash GPU contest…",
     "category": "unknown",
     "competition": {
       "attempts": null,
@@ -3386,14 +3343,16 @@
     "deadline": null,
     "difficulty": "unknown",
     "discovery_sources": [
-      "funded-bounty"
+      "bounty",
+      "funded-bounty",
+      "translation-bounty"
     ],
     "github_state": "open",
     "id": "github-ilhamraduanbis-source-toyol-digital-4",
     "issue_number": 4,
     "labels": [],
-    "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3403,7 +3362,7 @@
     "reward": {
       "amount": 200,
       "currency": "USD",
-      "evidence": "- **Bounty Proposal Candle/backtest data-integrity QA harness — $200** — 200 USD ([original](https://github.com/hummingbot/hummingbot/issues/8695))",
+      "evidence": "- **Bounty Proposal Afrikaans (af) translation of the README and contributor guide — US$200** — 200 USD ([original](https://github.com/NoFxAiOS/nofx/issues/1883))",
       "provenance": "stated",
       "verified": false
     },
@@ -3411,7 +3370,7 @@
     "source_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
     "status": "open",
     "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-    "updated_at": "2026-12-30T02:13:11Z"
+    "updated_at": "2026-12-31T02:42:25Z"
   },
   {
     "ai_assistability": "unknown",
@@ -3434,7 +3393,7 @@
     "issue_number": 2,
     "labels": [],
     "last_changed_at": "2026-12-27T05:42:18Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3477,7 +3436,7 @@
       "ready-for-agent"
     ],
     "last_changed_at": "2026-11-17T07:53:06Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3496,6 +3455,49 @@
     "status": "open",
     "title": "Fiddy: Farcaster client + read node + 3-command tutorial ($2048 bounty)",
     "updated_at": "2026-11-07T22:54:02Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "COLLABORATOR",
+    "body_excerpt": "### Pre-flight checklist - [x] I have searched existing issues and this is not a duplicate. - [x] I am running the latest version of the app. ### Bug description When adding money to the saved card, there is a payment error and no money is added to wallet Test Data: Poster Test Account Saved Card (42 42........) NOTE: this issue is only Android, IOS works fine. ### Steps to reproduce 1. Open Wallet 2. Select \"Add Money\" 3. Enter \"50\" 4. Select \"Add Money\" ### Expected behaviour Payment goes through and the wallet goes up by exactly $50.00. One transaction shows in the history. The screen explains that money you add is for posting bounties. ### Actual behaviour Payment Error occurs and no money is added to the account wallet ### Platform Android ### OS version Android 17 (37.0) ### Device model Medium Phone emulator (portrait) ### Severity Critical (app crashes / data loss / cannot complete core flow) ### Relevant logs or error output ```text Unable to process your payment. Please check your payment details and try again. ``` ### Additional context <img width=\"385\" height=\"890\" alt=\"AddMoneyBug\" src=\"https://github.com/user-attachments/assets/20279b2e-2a54-471e-98a8-7bf1f2e6e515\" />",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-kodaksax-Bounty-production-1319",
+    "issue_number": 1319,
+    "labels": [
+      "bug"
+    ],
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "kodaksax/Bounty-production",
+    "published_at": "2026-12-23T21:08:35Z",
+    "reward": {
+      "amount": 50,
+      "currency": "USD",
+      "evidence": "Payment goes through and the wallet goes up by exactly $50.00. One transaction shows in the history. The screen explains that money you add is for posting bounti",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/kodaksax/Bounty-production/issues/1319",
+    "status": "open",
+    "title": "[TOPUP-01] Can't Add Money with Saved Card",
+    "updated_at": "2026-12-31T02:25:37Z"
   },
   {
     "ai_assistability": "unknown",
@@ -3521,7 +3523,7 @@
       "open"
     ],
     "last_changed_at": "2026-10-12T05:55:51Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3566,7 +3568,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3611,7 +3613,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3656,7 +3658,7 @@
       "level-1"
     ],
     "last_changed_at": "2026-10-13T06:46:30Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3697,7 +3699,7 @@
     "issue_number": 11,
     "labels": [],
     "last_changed_at": "2026-12-28T06:26:41Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3741,7 +3743,7 @@
       "🔒 taken"
     ],
     "last_changed_at": "2026-12-26T05:50:36Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3785,7 +3787,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3829,7 +3831,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-27T05:42:18Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3873,7 +3875,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3916,7 +3918,7 @@
       "listing-submission"
     ],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -3960,7 +3962,7 @@
       "internal"
     ],
     "last_changed_at": "2026-12-25T05:57:28Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4003,7 +4005,7 @@
       "evidence-submission"
     ],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4022,6 +4024,49 @@
     "status": "open",
     "title": "[PAYOUT][DeskCrew] 답변 코퍼스 82건·온체인 79tx 63.82 USDC 일치 · 원장 95건 $77.42 와 차이 13건 · 열린 바운티 0 (2026-12-29)",
     "updated_at": "2026-12-29T01:16:10Z"
+  },
+  {
+    "ai_assistability": "unknown",
+    "assignees": [],
+    "author_association": "OWNER",
+    "body_excerpt": "### Entry name Shillbot — Lean 4 Proof Bounties / Solana mainnet escrow marketplace (shillbot.org, Swarm Tips) ### Official URL of the service https://shillbot.org/ ### Evidence kind Public API read + public Solana mainnet transactions (getTransaction) + public docs/terms pages + zero-cost auth and preflight dry-run (no SOL, no payment, no claim, no submission) ### Third-party verification URL (required) https://swarm.tips/proofs/ ### Date observed (YYYY-MM-DD) 2026-12-29 ### Observed fact Observed 2026-12-29 21:00–21:15 UTC (2026-12-30 06:00–06:15 KST). All reads anonymous/public. A locally generated throwaway Solana ed25519 wallet (getBalance 0 lamports) was used only to mint a Bearer JWT for the free preflight endpoint. No SOL, no payment, no claim, no submit, no on-chain transaction from the reporter. 1) Verified-proof ledger (mainnet only; GET https://api.shillbot.org/proofs?limit=100): - network \"mainnet\", total_verified 61, 61 proof rows, every state \"finalized\". - sum reward_lamports = 3,494,524,456 (= 3.494524456 SOL); 19 distinct solver_wallet values; verified_at 2026-07-19 → 2026-12-12. - lean_policy counts: v1 14 · v2 1 · v3 23 · v4 19 · v6 1 · v7 2 · v8 1. - 61/61 rows carry tx_signature; 4 carry finalize_tx_signature. - leaderboard.by_wallet total_lamports sums to the same 3,494,524,456 across 19 wallets (top: 10 proofs / 271,800,000 lamports). - https://swarm.tips/proofs/ header states \"61 Verified Proofs · 3.49 SOL Total SOL Paid · 19 Verified Wallets\". - Testnet: no testnet ledger found. llms.txt says ShillbotEscrow.sol is Base Sepolia testnet-only (pre_audit); Base mainnet is x402 USDC settlement only ($5 video / prepaid credits). Testnet payout rows observed: 0. 2) On-chain sample, Solana mainnet getTransaction (jsonParsed), 11 txs = first and last proof of each lean_policy; all 11 returned err null: - 4/11: recorded solver_wallet received exactly reward_lamports — 2026-10-24 v2 4,500,000; 2026-11-14 v3 27,000,000; 2026-12-06 v7 135,000,000; 2026…",
+    "category": "unknown",
+    "competition": {
+      "attempts": null,
+      "claims": null,
+      "open_prs": null
+    },
+    "deadline": null,
+    "difficulty": "unknown",
+    "discovery_sources": [
+      "bounty"
+    ],
+    "github_state": "open",
+    "id": "github-remtion-payout-skip-index-84",
+    "issue_number": 84,
+    "labels": [
+      "evidence-submission"
+    ],
+    "last_changed_at": "2026-12-31T06:17:37Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
+    "notes": null,
+    "platform_sources": [
+      "github"
+    ],
+    "project": "remtion/payout-skip-index",
+    "published_at": "2026-12-29T21:08:08Z",
+    "reward": {
+      "amount": 3.4945,
+      "currency": "SOL",
+      "evidence": "[PAYOUT][Shillbot] 메인넷 61증명 3.4945 SOL finalized · 표본 11tx 중 2건 기록된 solver 지갑 아닌 다른 지갑에 지급 · 0원 preflight 101.8초 (2026-12-30)",
+      "provenance": "stated",
+      "verified": false
+    },
+    "source": "github",
+    "source_url": "https://github.com/remtion/payout-skip-index/issues/84",
+    "status": "open",
+    "title": "[PAYOUT][Shillbot] 메인넷 61증명 3.4945 SOL finalized · 표본 11tx 중 2건 기록된 solver 지갑 아닌 다른 지갑에 지급 · 0원 preflight 101.8초 (2026-12-30)",
+    "updated_at": "2026-12-31T00:29:47Z"
   },
   {
     "ai_assistability": "unknown",
@@ -4047,7 +4092,7 @@
       "turn:owner"
     ],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4090,7 +4135,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-14T13:59:58Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4133,7 +4178,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-29T07:03:14Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4177,7 +4222,7 @@
       "bounty"
     ],
     "last_changed_at": "2026-12-19T05:08:53Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4218,7 +4263,7 @@
     "issue_number": 6,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
@@ -4259,7 +4304,7 @@
     "issue_number": 7,
     "labels": [],
     "last_changed_at": "2026-12-30T06:20:42Z",
-    "last_checked_at": "2026-12-30T06:20:42Z",
+    "last_checked_at": "2026-12-31T06:17:37Z",
     "notes": null,
     "platform_sources": [
       "github"
